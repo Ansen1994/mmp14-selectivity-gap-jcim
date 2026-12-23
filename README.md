@@ -32,7 +32,7 @@ The scripts were run with Python 3.12 (numpy, pandas, scipy, scikit-learn, RDKit
 
 ## Citation and archive
 
-If you use this code or these derived tables, please cite the article and the Zenodo archive. Zenodo assigns a concept DOI to the archive and a version DOI to each release; a DOI will be added to the archival record on release.
+If you use this code or these derived tables, please cite the article and the Zenodo archive. The Zenodo concept DOI for all releases is https://doi.org/10.5281/zenodo.25564955; the current archived version is v1.0.2 (version DOI 10.5281/zenodo.25566490).
 
 ## License
 
