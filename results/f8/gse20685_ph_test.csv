@@ -1,0 +1,17 @@
+"endpoint","variable","n","chisq","df","p_ph","p_global"
+"os_event","invasion_ecm",327,1.777,1,0.183,0.243
+"os_event","emt",327,2.073,1,0.15,0.203
+"os_event","osteomimicry",327,4.542,1,0.0331,0.0562
+"os_event","proliferation",327,2.601,1,0.107,0.141
+"os_event","hypoxia",327,0.126,1,0.723,0.602
+"os_event","ifn_response",327,3.355,1,0.067,0.0999
+"os_event","basal_stem",327,0.912,1,0.339,0.387
+"os_event","MMP14_expr",327,0.005,1,0.944,0.673
+"mfs_event","invasion_ecm",327,0.179,1,0.673,0.446
+"mfs_event","emt",327,0.072,1,0.788,0.459
+"mfs_event","osteomimicry",327,0.011,1,0.917,0.5
+"mfs_event","proliferation",327,1.419,1,0.234,0.209
+"mfs_event","hypoxia",327,1.31,1,0.252,0.235
+"mfs_event","ifn_response",327,1.244,1,0.265,0.23
+"mfs_event","basal_stem",327,0.018,1,0.893,0.499
+"mfs_event","MMP14_expr",327,2.066,1,0.151,0.201

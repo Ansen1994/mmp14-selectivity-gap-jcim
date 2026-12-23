@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code or derived data, please cite the article and this archived release."
+type: software
+title: "The selectivity gap for MMP14 in breast-cancer bone metastasis: a single-cell and chemical-informatics audit"
+authors:
+  - family-names: Xu
+    given-names: Ansheng
+  - family-names: Chen
+    given-names: Cheng
+  - family-names: Yin
+    given-names: Guobing
+  - family-names: Luo
+    given-names: Jing
+    orcid: "https://orcid.org/0009-0007-5465-8122"
+version: 1.0.0
+date-released: 2026-12-23
+license: MIT
+repository-code: "https://github.com/Ansen1994/mmp14-selectivity-gap-jcim"
+keywords:
+  - MMP14
+  - breast cancer
+  - bone metastasis
+  - single-cell RNA-seq
+  - QSAR
+  - selectivity
+  - ChEMBL

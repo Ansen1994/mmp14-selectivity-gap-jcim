@@ -1,0 +1,65 @@
+F9d -- is the 42-compound shortlist biased towards pan-inhibitors?
+==========================================================================
+
+The shortlist was drawn by ranking on MMP14 potency, so a reviewer is
+entitled to ask whether its selectivity profile is representative. The
+raw comparison is confounded by anti-target coverage (see header), so
+three coverage-free analyses are reported instead.
+
+A. min-delta within strata of equal anti-target coverage
+
+  n_anti shortlist                  rest                       Mann-Whitney p
+  1      n=4   med -0.35            n=158 med -0.82            0.2821
+  2      n=15  med -0.93            n=228 med -1.18            0.2988
+  3      n=18  med -1.28            n=144 med -1.43            0.9405
+
+B. one anti-target only (MMP2, best covered) -- no min-of-k effect
+
+  MMP2   shortlist n=33  med -0.82  |  rest n=448 med -0.95  |  p=0.2181
+  MMP9   shortlist n=30  med -0.66  |  rest n=285 med -0.55  |  p=0.5355
+  MMP13  shortlist n=25  med -1.04  |  rest n=313 med -1.04  |  p=0.7066
+
+C. mean-delta over measured anti-targets (coverage-robust)
+
+  shortlist      n=37  median -0.84  IQR -1.03 .. -0.37
+  everything else n=530 median -0.85  IQR -1.58 .. -0.22
+  Mann-Whitney p = 0.2866
+
+D. every molecule clearing a 10-fold window over ALL measured primary
+   anti-targets, with the evidence behind each number
+
+  CHEMBL178590  pIC50(MMP14) 6.78  min-delta +1.88  shortlist no
+    MMP2   pIC50 4.90  delta +1.88  records 1  documents CHEMBL5113513
+    MMP9   pIC50 3.67  delta +3.11  records 1  documents CHEMBL5113513
+    MMP13  pIC50 4.00  delta +2.79  records 1  documents CHEMBL5113513
+    MMP1   pIC50 3.42  delta +3.36  records 1  documents CHEMBL5113513
+    SMILES O=C(O)CS(=O)(=O)c1ccc(-c2ccccc2)cc1
+  CHEMBL5402198  pIC50(MMP14) 6.62  min-delta +1.55  shortlist no
+    MMP2   pIC50 5.07  delta +1.55  records 1  documents CHEMBL5370641
+    MMP1   pIC50 4.04  delta +2.58  records 1  documents CHEMBL5370641
+    SMILES CC(C)C[C@H](NC(=O)CNC(=O)CC[C@H](NS(=O)(=O)c1ccc(Cl)c(C(F)(F)F)c1)C(=O)O)C(=O)N[C@H](C(=O)N1CCC[C@H]1CC(N)=O)C
+  CHEMBL5204457  pIC50(MMP14) 6.35  min-delta +1.39  shortlist no
+    MMP2   pIC50 4.96  delta +1.39  records 1  documents CHEMBL5104183
+    SMILES CC(C)C[C@H](NC(=O)CNC(=O)CC[C@H](NS(=O)(=O)c1ccc(Cl)c(C(F)(F)F)c1)C(=O)O)C(=O)N[C@H](C(=O)N1CCC[C@H]1CC(N)=O)C
+  CHEMBL474925  pIC50(MMP14) 6.00  min-delta +1.00  shortlist no
+    MMP2   pIC50 5.00  delta +1.00  records 1  documents CHEMBL1152126
+    MMP1   pIC50 5.25  delta +0.75  records 1  documents CHEMBL1152126
+    SMILES CNC(=O)[C@H](Cc1c[nH]c2ccccc12)NC(=O)[C@@H](CC(=O)NNc1ccc(Cl)c(Cl)c1)CC(C)C
+
+E. potency range of the shortlist vs the rest
+
+  shortlist  n=42   pIC50 median 8.43  IQR 8.03 .. 8.74  range 4.71 .. 9.52
+  rest       n=679  pIC50 median 5.70  IQR 4.99 .. 6.58  range 3.36 .. 9.49
+
+  The four window-clearing molecules sit at pIC50 6.00-6.78, i.e. BELOW
+  the potency cut used to build tiers A and B. That is the mechanism by
+  which a potency-ranked shortlist misses selective chemistry: weak but
+  selective compounds are excluded before selectivity is ever examined.
+
+READ THIS BEFORE QUOTING ANY NUMBER ABOVE:
+  * 'Representative' here can only mean 'not detectably different in
+    delta distribution'. It cannot mean 'sampled at random from chemical
+    space', because ChEMBL assays are not random either.
+  * A single measured anti-target (stratum n_anti=1) is one assay, often
+    one laboratory. Delta values from such cells carry no replication
+    check and must not be presented as established selectivity.

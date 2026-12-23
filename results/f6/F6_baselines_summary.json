@@ -1,0 +1,110 @@
+{
+  "heldout_144": {
+    "RF": {
+      "R2": 0.286,
+      "RMSE": 1.011,
+      "MAE": 0.763,
+      "n": 144
+    },
+    "PLS": {
+      "R2": 0.286,
+      "RMSE": 1.011,
+      "MAE": 0.836,
+      "n": 144
+    },
+    "mean": {
+      "R2": -0.089,
+      "RMSE": 1.249,
+      "MAE": 1.018,
+      "n": 144
+    },
+    "ridge_desc": {
+      "R2": 0.305,
+      "RMSE": 0.998,
+      "MAE": 0.826,
+      "n": 144
+    },
+    "1nn_tanimoto": {
+      "R2": 0.015,
+      "RMSE": 1.188,
+      "MAE": 0.876,
+      "n": 144
+    }
+  },
+  "groupkfold_5": {
+    "RF": {
+      "R2_mean": 0.473,
+      "R2_sd": 0.112,
+      "RMSE_mean": 0.899,
+      "RMSE_sd": 0.089,
+      "MAE_mean": 0.683
+    },
+    "PLS": {
+      "R2_mean": 0.357,
+      "R2_sd": 0.067,
+      "RMSE_mean": 0.997,
+      "RMSE_sd": 0.046,
+      "MAE_mean": 0.779
+    },
+    "Ridge": {
+      "R2_mean": 0.411,
+      "R2_sd": 0.073,
+      "RMSE_mean": 0.953,
+      "RMSE_sd": 0.038,
+      "MAE_mean": 0.746
+    },
+    "mean": {
+      "R2_mean": -0.004,
+      "R2_sd": 0.004,
+      "RMSE_mean": 1.248,
+      "RMSE_sd": 0.054,
+      "MAE_mean": 1.011
+    },
+    "1NN": {
+      "R2_mean": 0.208,
+      "R2_sd": 0.18,
+      "RMSE_mean": 1.099,
+      "RMSE_sd": 0.094,
+      "MAE_mean": 0.793
+    }
+  },
+  "assaytype": {
+    "biochem_n_molecules": 656,
+    "biochem_rf": {
+      "R2": 0.33,
+      "RMSE": 1.013,
+      "MAE": 0.775,
+      "n": 131
+    },
+    "biochem_pls": {
+      "R2": 0.326,
+      "RMSE": 1.016,
+      "MAE": 0.807,
+      "n": 131
+    },
+    "full_plus_frac_biochem_rf": {
+      "R2": 0.29,
+      "RMSE": 1.008,
+      "MAE": 0.759,
+      "n": 144
+    },
+    "full_plus_frac_biochem_pls": {
+      "R2": 0.285,
+      "RMSE": 1.012,
+      "MAE": 0.836,
+      "n": 144
+    },
+    "full_rf": {
+      "R2": 0.286,
+      "RMSE": 1.011,
+      "MAE": 0.763,
+      "n": 144
+    },
+    "full_pls": {
+      "R2": 0.286,
+      "RMSE": 1.011,
+      "MAE": 0.836,
+      "n": 144
+    }
+  }
+}

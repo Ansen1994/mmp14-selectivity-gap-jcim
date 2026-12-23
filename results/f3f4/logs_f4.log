@@ -1,0 +1,126 @@
+During startup - Warning messages:
+1: Setting LC_COLLATE=C.UTF-8 failed 
+2: Setting LC_CTYPE=C.UTF-8 failed 
+3: Setting LC_MONETARY=C.UTF-8 failed 
+4: Setting LC_TIME=C.UTF-8 failed 
+Warning messages:
+1: package 'Seurat' was built under R version 4.4.3 
+2: package 'SeuratObject' was built under R version 4.4.3 
+3: package 'sp' was built under R version 4.4.3 
+4: package 'dplyr' was built under R version 4.4.3 
+using malignant_integrated_clean.rds 
+loaded: 4639 malignant cells from 12 samples
+program invasion_ecm   using 30/30 genes
+program emt            using 12/12 genes
+program osteomimicry   using  9/ 9 genes
+program proliferation  using 15/15 genes
+program hypoxia        using  9/ 9 genes
+program ifn_response   using  7/ 7 genes
+program basal_stem     using  7/ 7 genes
+Warning message:
+The `slot` argument of `GetAssayData()` is deprecated as of SeuratObject 5.0.0.
+i Please use the `layer` argument instead.
+i The deprecated feature was likely used in the Seurat package.
+  Please report the issue at <https://github.com/satijalab/seurat/issues>. 
+
+-- sample-level program scores --
+       tag  STE n_malignant score_invasion_ecm score_emt score_osteomimicry
+1  BC_01_1   No          45            0.03199   -0.0173            0.01462
+2  BC_02_1  Yes         207            0.04935   -0.0264            0.00307
+3  BC_03_1   No          79           -0.01369    0.2179            0.07870
+4  BC_04_1   No          28           -0.06249   -0.0797           -0.03251
+5  BC_05_1   No         244           -0.00162   -0.0572           -0.02437
+6  BC_06_1  Yes         401           -0.02556   -0.0894           -0.03053
+7  BC_08_1   No         965           -0.02374    0.0135            0.00018
+8  BC_08_2   No         993           -0.02700    0.0156           -0.00403
+9  BC_09_1   No         995           -0.01850   -0.0620           -0.00144
+10 BC_10_1  Yes         126            0.08000    0.0148            0.01275
+11 BC_11_1  Yes         295            0.18660    0.1430            0.05074
+12 BC_12_1 <NA>         261           -0.01896   -0.0149           -0.01524
+   score_proliferation score_hypoxia score_ifn_response score_basal_stem
+1              -0.0463      -0.05910            0.20425         -0.28087
+2               0.0157      -0.09892            0.23863         -0.24520
+3               0.2238      -0.08938            0.05387         -0.12686
+4               0.0163      -0.12896            0.29411         -0.33867
+5               0.0165      -0.01719           -0.04209         -0.25072
+6               0.0101      -0.00494           -0.04359         -0.29577
+7              -0.0142      -0.13844           -0.07806          0.00981
+8              -0.0230      -0.13503           -0.07701          0.01263
+9               0.0181      -0.13801            0.11197         -0.18897
+10              0.0209       0.19781            0.00810          0.14705
+11              0.0081       0.20258            0.00857          0.71840
+12             -0.0202      -0.12388           -0.01103         -0.27031
+
+-- cluster-level program scores --
+   cluster   n score_invasion_ecm score_emt score_osteomimicry
+1        0 966           -0.01199  -0.07326          -0.010073
+2        1 905           -0.03832  -0.02146          -0.011885
+3        2 578           -0.02769   0.02742          -0.011363
+4        3 527           -0.01298  -0.08500          -0.014554
+5        4 284           -0.00270  -0.03315          -0.003412
+6        5 281            0.15860   0.11413           0.045762
+7        6 250            0.00745   0.02429          -0.009134
+8        7 200            0.00360   0.09514           0.024245
+9        8 192           -0.01414   0.02692          -0.000673
+10       9 159            0.08340   0.24127           0.124569
+11      10 151            0.00911   0.00775          -0.012373
+12      12  66           -0.01876  -0.06963          -0.037222
+13      14  37            0.02594  -0.01391           0.027172
+14      16  22            0.12795  -0.01217           0.017222
+15      17  21           -0.07155  -0.09964          -0.034349
+   score_proliferation score_hypoxia score_ifn_response score_basal_stem
+1            -0.011553      -0.12744             0.0599         -0.23465
+2            -0.030467      -0.18441            -0.0907         -0.01605
+3            -0.023300      -0.11886            -0.0758          0.02213
+4             0.005662      -0.04149             0.0912         -0.22231
+5            -0.027219      -0.04830            -0.0191         -0.17189
+6            -0.019527       0.14782            -0.0229          0.63826
+7             0.013228       0.00487             0.0172          0.01851
+8            -0.000874      -0.06100             0.1024         -0.02193
+9            -0.010937      -0.09291            -0.0535         -0.00986
+10            0.040438      -0.02118             0.0570         -0.06397
+11            0.435130      -0.03046             0.0113         -0.06731
+12            0.011761      -0.05509            -0.0700         -0.24730
+13           -0.048764      -0.04846             0.1925         -0.28453
+14           -0.050652       0.23152             0.0658          0.10812
+15            0.001885      -0.13167             0.2951         -0.34791
+   n_samples_present top_sample top_sample_frac
+1                  6    BC_09_1           0.570
+2                  3    BC_08_2           0.528
+3                  2    BC_08_1           0.505
+4                  7    BC_09_1           0.533
+5                  3    BC_12_1           0.648
+6                  6    BC_11_1           0.559
+7                 10    BC_08_2           0.264
+8                 11    BC_09_1           0.255
+9                  7    BC_08_2           0.490
+10                12    BC_03_1           0.245
+11                10    BC_09_1           0.278
+12                 1    BC_05_1           1.000
+13                 2    BC_01_1           0.973
+14                 3    BC_10_1           0.773
+15                 1    BC_04_1           1.000
+
+BC_08_1/BC_08_2 averaged into one patient row
+
+test set: 9 patients; 4 STE+ vs 5 STE-
+
+-- STE association (BC_04 excluded, BC_08 collapsed) --
+       program n_yes n_no mean_yes  mean_no     diff cliff_delta p_perm
+       hypoxia     4    5  0.07413 -0.08808  0.16221         0.7 0.0548
+  invasion_ecm     4    5  0.07260 -0.00544  0.07804         0.5 0.0962
+    basal_stem     4    5  0.08112 -0.16724  0.24836         0.2 0.3142
+           emt     4    5  0.01051  0.01917 -0.00866         0.0 0.8906
+  osteomimicry     4    5  0.00901  0.01312 -0.00411         0.0 0.8707
+ proliferation     4    5  0.01370  0.03872 -0.02502         0.0 0.9120
+  ifn_response     4    5  0.05293  0.05009  0.00283         0.0 0.9904
+ p_wilcox
+    0.111
+    0.286
+    0.730
+    1.000
+    1.000
+    1.000
+    1.000
+
+F4 done

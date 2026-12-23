@@ -1,0 +1,1 @@
+{"query":{"type":"terminal","service":"text","parameters":{"attribute":"rcsb_polymer_entity_container_identifiers.uniprot_accession","operator":"exact_match","value":"P14780"}},"return_type":"entry","request_options":{"paginate":{"start":0,"rows":5},"results_verbosity":"compact"}}

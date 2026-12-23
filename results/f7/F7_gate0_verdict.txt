@@ -1,0 +1,57 @@
+F7 GATE 0 -- PREFLIGHT AUDIT
+========================================================================
+
+[G0] Is the measured selectivity effect big enough to detect?
+  compounds                : 42
+  compound x anti-target   : 88 measured delta values
+  pooled SD of delta-pIC50 : 0.847  (= 1.16 kcal/mol)
+  median |delta|           : 0.820  (6.6x)
+  90th pct |delta|         : 1.854  (71x)
+  per-compound max |delta| : median 1.07 (11.8x)
+    >= 10x window          : 21 / 37
+    >= 3x window           : 31 / 37
+    < 2x (flat)            : 4 / 37
+  threshold SD >= 0.60  -> PASS
+
+[G1] Is the ligand set dockable against a catalytic zinc?
+  hydroxamate / ZBG        : 33/42 = 78.6%
+  MW in 300-550            : 37/42 = 88.1%  (median 446.7)
+  MW>500 / cLogP>4 / TPSA>140 / rotB>10 : 8 / 3 / 5 / 5
+  unique scaffolds         : 34/42
+  all inside QSAR domain   : True
+  threshold ZBG >= 70%  -> PASS
+
+[CEILING] Max attainable correlation between dScore and delta-pIC50
+  (attenuation: r_max = SD_sig / sqrt(SD_sig^2 + sigma_score^2))
+   score RMSE  pIC50 eq.   r_max     R2  SNR@10x  SNR@3x
+         1.0       0.73    0.76    57%     1.36    0.65
+         1.5       1.10    0.61    37%     0.91    0.43
+         2.0       1.47    0.50    25%     0.68    0.33
+         2.5       1.83    0.42    18%     0.55    0.26
+         3.0       2.20    0.36    13%     0.45    0.22
+  at the usual 2.0 kcal/mol error: ceiling r = 0.50, SNR for a 10x window = 0.68  (< 1 = cannot resolve)
+  threshold r_max >= 0.50  -> PASS
+
+  Read the SNR column as: to resolve the effect the figure is
+  about, the score error must be smaller than the effect. At
+  2.0 kcal/mol it is not -- the tool's noise is larger than the
+  signal it is being asked to explain. Only MM-GBSA-class
+  rescoring (1.0-1.5) gets close to break-even.
+
+VERDICT
+------------------------------------------------------------------------
+  G0 PASS, G1 PASS.
+  Comparative docking is NOT ruled out by principle. The measured
+  selectivity signal (0.85 pIC50 units) is large
+  enough to be detectable, and the ligand set is zinc-competent.
+
+  BUT the ceiling is binding: at realistic score error the best
+  attainable correlation is r ~ 0.50 (R2 ~ 25%).
+  A figure built on that correlation is WEAK EVIDENCE by
+  construction -- it can say 'pocket differences explain part of
+  the selectivity', never 'pocket differences explain the
+  selectivity'. Plan the narrative accordingly, or do not build
+  the figure.
+
+  Next gate requiring new input: G2 redocking (needs structures).
+========================================================================

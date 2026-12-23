@@ -1,0 +1,16 @@
+{
+  "molecules": 721,
+  "min_core_heavy": 10,
+  "matched_pairs_total": 5764,
+  "pairs_with_antitarget": 4771,
+  "cliffs_abs_ddelta_ge_1": 1723,
+  "cliffs_abs_ddelta_ge_2": 319,
+  "pairs_abs_d14_ge_1": 1988,
+  "by_target_ge1": {
+    "MMP2": 540,
+    "MMP9": 452,
+    "MMP13": 447,
+    "MMP1": 284
+  },
+  "n_pairs_any_target_ge1": 2417
+}

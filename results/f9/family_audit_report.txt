@@ -1,0 +1,75 @@
+F9c -- family-wide selectivity audit (whole curated MMP14 set)
+==========================================================================
+
+Question: among every ChEMBL molecule with a measured MMP14 IC50,
+how many carry measured anti-target IC50s, and how many clear a
+10-fold MMP14 window? No potency-based pre-selection is applied here.
+
+anti-targets by ChEMBL id (resolved earlier via UniProt accession):
+  MMP2   CHEMBL333    primary (manuscript)
+  MMP9   CHEMBL321    primary (manuscript)
+  MMP13  CHEMBL280    primary (manuscript)
+  MMP1   CHEMBL332    secondary (added in this audit)
+
+curated MMP14 molecules            721
+  with >=1 primary anti-target IC50 567  (78.6%)
+  with >=1 anti-target IC50 (incl. MMP1) 579  (80.3%)
+  no anti-target measurement at all 142
+
+delta = pIC50(MMP14) - pIC50(anti-target); positive = MMP14-preferring.
+10x window = delta 1.0; 3x window = delta 0.5.
+
+min delta over MMP2/9/13       n=567  median -1.18  IQR -1.87 .. -0.42  range -4.91 .. +1.88
+    delta >= 1.0  (MMP14 >10x)          4  (  0.7%)
+    0.5 <= delta < 1.0 (3-10x)         10  (  1.8%)
+    -0.3 <= delta < 0.5 (~equal)      111  ( 19.6%)
+    -1.0 <= delta < -0.3              129  ( 22.8%)
+    delta < -1.0 (anti >10x)          313  ( 55.2%)
+
+min delta over MMP2/9/13/1     n=579  median -1.12  IQR -1.86 .. -0.39  range -4.91 .. +2.84
+    delta >= 1.0  (MMP14 >10x)         14  (  2.4%)
+    0.5 <= delta < 1.0 (3-10x)         10  (  1.7%)
+    -0.3 <= delta < 0.5 (~equal)      111  ( 19.2%)
+    -1.0 <= delta < -0.3              130  ( 22.5%)
+    delta < -1.0 (anti >10x)          314  ( 54.2%)
+
+molecules clearing a >10x window over EVERY measured primary anti-target: 4
+molecules with a 3-10x window: 10
+  CHEMBL178590   pIC50 6.78 | d(2/9/13) 1.879 / 3.109 / 2.787 | min +1.88 | shortlist no
+  CHEMBL5402198  pIC50 6.62 | d(2/9/13) 1.549 / - / - | min +1.55 | shortlist no
+  CHEMBL5204457  pIC50 6.35 | d(2/9/13) 1.388 / - / - | min +1.39 | shortlist no
+  CHEMBL474925   pIC50 6.00 | d(2/9/13) 1.0 / - / - | min +1.00 | shortlist no
+  CHEMBL159433   pIC50 5.43 | d(2/9/13) 0.963 / - / - | min +0.96 | shortlist no
+  CHEMBL1683452  pIC50 7.25 | d(2/9/13) 0.951 / - / 1.008 | min +0.95 | shortlist no
+  CHEMBL5417105  pIC50 6.07 | d(2/9/13) 0.946 / - / - | min +0.95 | shortlist no
+  CHEMBL5972173  pIC50 4.96 | d(2/9/13) 0.751 / - / - | min +0.75 | shortlist no
+  CHEMBL158521   pIC50 4.81 | d(2/9/13) 0.751 / - / - | min +0.75 | shortlist no
+  CHEMBL562716   pIC50 5.77 | d(2/9/13) 0.709 / - / - | min +0.71 | shortlist no
+  CHEMBL1683451  pIC50 6.41 | d(2/9/13) 0.639 / - / 0.771 | min +0.64 | shortlist no
+  CHEMBL16520    pIC50 8.72 | d(2/9/13) 0.59 / 0.8 / - | min +0.59 | shortlist yes
+  CHEMBL5831090  pIC50 6.01 | d(2/9/13) - / - / 0.524 | min +0.52 | shortlist no
+  CHEMBL5771219  pIC50 4.68 | d(2/9/13) 0.517 / - / - | min +0.52 | shortlist no
+
+shortlist vs the rest (does the potency-ranked list bias the answer?):
+  shortlist      n=37  median min-delta -1.07
+  everything else n=530 median min-delta -1.19
+  Mann-Whitney U p = 0.6030
+
+coverage per anti-target (measured / 721):
+  MMP2   481  (66.7%)
+  MMP9   315  (43.7%)
+  MMP13  338  (46.9%)
+  MMP1   279  (38.7%)
+
+CAVEATS THAT MUST TRAVEL WITH THESE NUMBERS:
+  1. A blank cell means NOT MEASURED, never 'selective'. 142 of 721
+     molecules have no anti-target data and are excluded from every
+     delta statistic above.
+  2. Selection into ChEMBL is not random: medicinal-chemistry papers
+     usually assay a compound against an MMP panel only when it is
+     already an MMP-series compound, so this set is enriched for
+     pan-MMP chemotypes. That bias works AGAINST finding selective
+     compounds and cannot be removed by any analysis of the same data.
+  3. IC50s come from different labs, substrates and pro-enzyme
+     activation states; cross-paper deltas below 0.5 log are noise.
+  4. ChEMBL is a snapshot. Version and access date belong in Methods.

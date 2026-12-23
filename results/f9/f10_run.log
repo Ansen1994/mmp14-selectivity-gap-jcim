@@ -1,0 +1,105 @@
+During startup - Warning messages:
+1: Setting LC_COLLATE=C.UTF-8 failed 
+2: Setting LC_CTYPE=C.UTF-8 failed 
+3: Setting LC_MONETARY=C.UTF-8 failed 
+4: Setting LC_TIME=C.UTF-8 failed 
+Warning messages:
+1: package 'Seurat' was built under R version 4.4.3 
+2: package 'SeuratObject' was built under R version 4.4.3 
+3: package 'sp' was built under R version 4.4.3 
+-- lineage panel means by cluster (dropped clusters in bold) --
+ cluster epithelial fibroblast   tcell myeloid bcells   n dropped
+       0      1.128     0.0596 0.02899  0.1157  0.145 966   FALSE
+       1      0.993     0.0176 0.00625  0.0445  0.112 905   FALSE
+       2      1.213     0.0144 0.00754  0.0549  0.121 578   FALSE
+       3      1.472     0.0593 0.02540  0.1203  0.143 527   FALSE
+       4      0.767     0.0580 0.02026  0.1841  0.282 284   FALSE
+       5      0.899     0.0816 0.03350  0.1675  0.225 281   FALSE
+       6      1.346     0.0416 0.01119  0.1403  0.181 250   FALSE
+       8      1.127     0.0252 0.00916  0.0589  0.141 192   FALSE
+      10      0.975     0.0463 0.04486  0.1196  0.187 151   FALSE
+      12      1.759     0.1149 0.02664  0.0846  0.165  66   FALSE
+      16      0.849     0.1253 0.05605  0.1713  0.297  22   FALSE
+      17      1.506     0.0274 0.08369  0.1231  0.260  21   FALSE
+       7      0.824     0.0585 0.57643  0.1388  0.206 200    TRUE
+       9      0.670     0.0347 0.06411  0.6426  0.189 159    TRUE
+      14      0.972     0.1567 0.06809  0.0967  0.519  37    TRUE
+
+-- fraction of malignant cells in clusters 7/9/14, per patient --
+BC_01 BC_02 BC_03 BC_04 BC_05 BC_06 BC_08 BC_09 BC_10 BC_11 BC_12 
+0.822 0.092 0.684 0.071 0.045 0.057 0.046 0.083 0.063 0.129 0.119 
+all labelled (incl. BC_04): STE+ 0.085 | STE- 0.292 
+test set (BC_04 excluded):  STE+ 0.085 | STE- 0.336 
+
+cells: 4243 of 4639 kept (dropped 396 )
+ patient n_full n_drop  STE frac_dropped
+   BC_01     45      8   No        0.822
+   BC_02    207    188  Yes        0.092
+   BC_03     79     25   No        0.684
+   BC_04     28     26   No        0.071
+   BC_05    244    233   No        0.045
+   BC_06    401    378  Yes        0.057
+   BC_08   1958   1868   No        0.046
+   BC_09    995    912   No        0.083
+   BC_10    126    118  Yes        0.063
+   BC_11    295    257  Yes        0.129
+   BC_12    261    230 <NA>        0.119
+
+check vs f9_selfcheck.csv: stored cliff 0.800 p 0.0238 | recomputed cliff 0.800 p 0.0238
+
+================ gene level ================
+full_4639        n_genes=84  MMP14: mean 0.1452 vs 0.0149  diff 0.1302  delta 0.80 (0.20-1.00)  p=0.0238  q=0.5838  min_q=0.5838  n_q<0.1=0  n_p<0.05=5
+   gene abs_diff cliff p_exact  p_bh
+  MMP14   0.1302  0.80  0.0238 0.584
+  VEGFA   0.2716  0.80  0.0397 0.584
+ COL5A1   0.1046  0.70  0.0476 0.584
+ TWIST2   0.0293  0.70  0.0476 0.584
+    CA9   0.0318  0.65  0.0476 0.584
+drop_7_9_14      n_genes=84  MMP14: mean 0.1490 vs 0.0151  diff 0.1340  delta 0.80 (0.20-1.00)  p=0.0238  q=0.5189  min_q=0.5189  n_q<0.1=0  n_p<0.05=6
+   gene abs_diff cliff p_exact  p_bh
+ COL5A1   0.1251   1.0 0.00794 0.519
+  MMP14   0.1340   0.8 0.02381 0.519
+  VEGFA   0.3004   0.8 0.03968 0.519
+    LOX   0.0221   0.6 0.04762 0.519
+ TWIST2   0.0321   0.7 0.04762 0.519
+drop_7_9_14_BC01 n_genes=84  MMP14: mean 0.1490 vs 0.0188  diff 0.1302  delta 0.75 (0.00-1.00)  p=0.0857  q=0.6544  min_q=0.6544  n_q<0.1=0  n_p<0.05=1
+   gene abs_diff  cliff p_exact  p_bh
+ COL5A1    0.120  1.000  0.0286 0.654
+    FN1    0.469  0.875  0.0571 0.654
+   MCM4   -0.195 -0.875  0.0571 0.654
+  HIF1A    0.376  0.875  0.0571 0.654
+  MMP14    0.130  0.750  0.0857 0.654
+
+================ programme level ================
+
+-- full_4639 --
+       program abs_diff cliff cliff_lo cliff_hi p_exact  p_bh
+       hypoxia  0.16221   0.7    0.000      1.0  0.0556 0.333
+  invasion_ecm  0.07804   0.5   -0.500      1.0  0.0952 0.333
+    basal_stem  0.24836   0.2   -0.800      1.0  0.3175 0.741
+  osteomimicry -0.00410   0.0   -0.702      1.0  0.8730 0.992
+           emt -0.00866   0.0   -0.800      1.0  0.8968 0.992
+ proliferation -0.02500   0.0   -1.000      0.8  0.9127 0.992
+  ifn_response  0.00283   0.0   -0.900      0.8  0.9921 0.992
+
+-- drop_7_9_14 --
+       program abs_diff cliff cliff_lo cliff_hi p_exact  p_bh
+       hypoxia  0.15132   0.7      0.0      1.0  0.0873 0.361
+  invasion_ecm  0.07846   0.6     -0.2      1.0  0.1032 0.361
+    basal_stem  0.26457   0.2     -0.8      1.0  0.2778 0.648
+  osteomimicry  0.01343   0.3     -0.6      1.0  0.4841 0.847
+           emt  0.02134   0.1     -0.8      1.0  0.6905 0.967
+ proliferation -0.06404   0.1     -0.7      0.9  0.9206 0.992
+  ifn_response -0.00184   0.0     -0.9      0.8  0.9921 0.992
+
+-- drop_7_9_14_BC01 --
+       program abs_diff  cliff cliff_lo cliff_hi p_exact p_bh
+  invasion_ecm   0.0924  0.750    0.000    1.000  0.0857  0.4
+       hypoxia   0.1595  0.750    0.000    1.000  0.1143  0.4
+    basal_stem   0.2427  0.125   -0.750    1.000  0.4286  0.8
+  osteomimicry   0.0134  0.250   -0.625    1.000  0.5714  0.8
+ proliferation  -0.0934 -0.125   -1.000    0.750  0.7143  0.8
+  ifn_response   0.0392  0.125   -0.875    0.875  0.7143  0.8
+           emt   0.0168  0.000   -0.875    0.875  0.8000  0.8
+
+F10 done

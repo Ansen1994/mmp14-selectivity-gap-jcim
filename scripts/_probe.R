@@ -1,0 +1,8 @@
+suppressMessages({library(Seurat)})
+o <- readRDS("results/f3f4/malignant_integrated_clean.rds")
+cat("cells:", ncol(o), " genes:", nrow(o), "\n")
+cat("assays:", paste(names(o@assays), collapse=","), "\n")
+print(head(colnames(o@meta.data), 20))
+if ("sample" %in% colnames(o@meta.data)) print(table(o@meta.data$sample))
+print(head(rownames(o@meta.data)))
+cat("layers:", paste(SeuratObject::Layers(o[["RNA"]]), collapse=","), "\n")

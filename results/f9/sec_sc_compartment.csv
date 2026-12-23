@@ -1,0 +1,3 @@
+test,n,statistic,p,median_delta_log2,detail,n_higher_in_cancer
+T1 MMP14 cancer vs normal,10,5.0,0.01953125,-0.09609030187129974,"paired Wilcoxon signed-rank, log1p(CP10K)",1
+T2 invasion29 cancer vs normal,10,16.0,0.27539062,-0.2619590163230896,"29-gene score, paired Wilcoxon",2

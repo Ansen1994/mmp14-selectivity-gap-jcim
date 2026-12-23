@@ -1,0 +1,9 @@
+variable,mean_mixed,mean_lytic,diff_mixed_minus_lytic,cliffs_delta,p_exact
+MMP14,0.0611,0.0787,-0.0176,-0.056,0.8452
+sc_invasion_ecm,0.0216,0.0331,-0.0115,0.222,0.8929
+sc_emt,0.0585,-0.0063,0.0647,0.444,0.3929
+sc_osteomimicry,0.0224,0.0058,0.0166,0.222,0.5595
+sc_proliferation,0.0871,-0.0022,0.0892,0.889,0.0238
+sc_hypoxia,0.0304,-0.0392,0.0696,0.333,0.5357
+sc_ifn_response,0.0066,0.0737,-0.0671,-0.222,0.4405
+sc_basal_stem,-0.0768,-0.0469,-0.03,0.222,0.9524

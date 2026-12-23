@@ -1,0 +1,18 @@
+GSE20685: MMP14 versus the invasion programme, 29-gene (MMP14-free) score
+
+                                          quantity                value
+ r(MMP14, invasion_ecm 30 genes)  [self-inclusive] 0.777 (p = 1.97e-67)
+       r(MMP14, invasion_ecm 29 genes)  [reported] 0.758 (p = 3.04e-62)
+                            r(MMP14, stroma score) 0.474 (p = 1.02e-19)
+                  r(invasion_ecm 29, stroma score)        0.607 (p = 0)
+                              partial rho | stroma 0.672 (p = 2.73e-44)
+                     partial rho | stroma + immune 0.687 (p = 5.58e-47)
+                                         n samples                  327
+
+Self-inclusion inflates r by 0.020 absolute; the 29-gene value is the one quoted in the paper.
+
+Interpretation. The association is not an artefact of stromal content:
+partialling the stromal and immune scores out of the ranks leaves it intact.
+The programme score and the stromal score are themselves correlated
+(rho = 0.607), which is expected -- fibroblasts express ECM genes --
+so the partial correlation is the informative statistic, not the raw one.

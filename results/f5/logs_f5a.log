@@ -1,0 +1,80 @@
+During startup - Warning messages:
+1: Setting LC_COLLATE=C.UTF-8 failed 
+2: Setting LC_CTYPE=C.UTF-8 failed 
+3: Setting LC_MONETARY=C.UTF-8 failed 
+4: Setting LC_TIME=C.UTF-8 failed 
+Warning messages:
+1: package 'Seurat' was built under R version 4.4.3 
+2: package 'SeuratObject' was built under R version 4.4.3 
+3: package 'sp' was built under R version 4.4.3 
+4: package 'dplyr' was built under R version 4.4.3 
+Warning message:
+The `slot` argument of `GetAssayData()` is deprecated as of SeuratObject 5.0.0.
+i Please use the `layer` argument instead.
+i The deprecated feature was likely used in the Seurat package.
+  Please report the issue at <https://github.com/satijalab/seurat/issues>. 
+genes tested: 9728 
+within-sample averaging over 10 samples
+
+-- top 25 by within-sample correlation with the invasion program --
+       gene program r_within r_pooled  d_hi_lo pct_all cl5_log2FC cl5_marker
+1      A1BG               NA  0.14024  0.14250   0.200      1.171        \346\230\257
+2      AAAS               NA  0.04488  0.03037   0.110      0.000           
+3      AACS               NA  0.02300  0.01944   0.172      0.000           
+4     AAGAB               NA  0.01021  0.00625   0.319      0.000           
+5      AAK1               NA  0.14006  0.21557   0.528      0.705        \346\230\257
+6     AAMDC               NA -0.07533 -0.18043   0.514      0.000           
+7      AAMP               NA  0.03019  0.06141   0.277      0.522        \346\230\257
+8      AAR2               NA  0.04928  0.01862   0.118      0.000           
+9      AARD               NA -0.18519 -0.46066   0.398      0.000           
+10     AARS               NA -0.09028 -0.12161   0.241      0.000           
+11   AARSD1               NA  0.01659  0.01135   0.261      0.000           
+12    AASDH               NA -0.01783 -0.01965   0.271      0.000           
+13 AASDHPPT               NA  0.03147  0.03137   0.239      0.383           
+14     AATF               NA -0.00581 -0.03478   0.429      0.000           
+15     AATK               NA  0.00989  0.00273   0.138      0.000           
+16     ABAT               NA -0.06064 -0.06122   0.211      0.000           
+17    ABCA1               NA  0.22828  0.27327   0.194      1.842        \346\230\257
+18   ABCA10               NA -0.08944 -0.08465   0.101      0.000           
+19   ABCA12               NA -0.05996 -0.07338   0.213      0.000           
+20    ABCA3               NA -0.08824 -0.08261   0.244      0.000           
+21    ABCA4               NA -0.06362 -0.08660   0.122      0.000           
+22    ABCA5               NA -0.04363 -0.10278   0.342      0.000           
+23   ABCB10               NA -0.06241 -0.10626   0.300      0.000           
+24    ABCB7               NA -0.03804 -0.04621   0.290      0.000           
+25    ABCB8               NA -0.03210 -0.05933   0.213      0.000           
+
+-- a priori program genes, ranked --
+   gene  program r_within d_hi_lo pct_all cl5_log2FC
+ ADAM12 invasion       NA  0.0781   0.131      0.000
+  BNIP3  hypoxia       NA  0.2468   0.343      1.659
+ COL1A1 invasion       NA  0.2688   0.167      0.000
+ COL1A2 invasion       NA  0.3719   0.148      0.000
+   CTSB invasion       NA  0.6306   0.362      1.020
+   CTSS invasion       NA  0.3572   0.269      0.000
+    FN1 invasion       NA  1.0538   0.241      3.292
+  HIF1A  hypoxia       NA  0.4408   0.460      1.292
+   LDHA  hypoxia       NA  0.5279   0.569      1.413
+   MMP9 invasion       NA  0.2488   0.160      0.000
+   PDK1  hypoxia       NA  0.0764   0.193      1.081
+   PGK1  hypoxia       NA  0.1407   0.606      0.657
+  PLAUR invasion       NA  0.4026   0.141      1.811
+ SLC2A1  hypoxia       NA  0.1909   0.164      1.862
+    TNC invasion       NA  0.4086   0.235      1.606
+  VEGFA  hypoxia       NA  0.1928   0.311      1.353
+
+-- shortlist (program gene & r_within>0.2 & cluster5 marker): 11 --
+ gene program r_within d_hi_lo cl5_log2FC pct_all
+ <NA>    <NA>       NA      NA         NA      NA
+ <NA>    <NA>       NA      NA         NA      NA
+ <NA>    <NA>       NA      NA         NA      NA
+ <NA>    <NA>       NA      NA         NA      NA
+ <NA>    <NA>       NA      NA         NA      NA
+ <NA>    <NA>       NA      NA         NA      NA
+ <NA>    <NA>       NA      NA         NA      NA
+ <NA>    <NA>       NA      NA         NA      NA
+ <NA>    <NA>       NA      NA         NA      NA
+ <NA>    <NA>       NA      NA         NA      NA
+ <NA>    <NA>       NA      NA         NA      NA
+
+F5 step1 done

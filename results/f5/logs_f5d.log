@@ -1,0 +1,18 @@
+CTSB      breast=239    bone_mets=9     cortical=4
+CTSS      breast=33     bone_mets=3     cortical=1
+MMP9      breast=2451   bone_mets=102   cortical=23
+PLAUR     breast=646    bone_mets=26    cortical=1
+TNC       breast=184    bone_mets=7     cortical=4
+ADAM12    breast=51     bone_mets=1     cortical=1
+FN1       breast=1090   bone_mets=39    cortical=9
+ANXA1     breast=101    bone_mets=1     cortical=0
+SPP1      breast=427    bone_mets=69    cortical=91
+POSTN     breast=104    bone_mets=12    cortical=32
+LOXL2     breast=61     bone_mets=4     cortical=2
+SERPINA1  breast=91     bone_mets=1     cortical=2
+DPYD      breast=149    bone_mets=2     cortical=0
+KRT17     breast=42     bone_mets=0     cortical=0
+SLC2A1    breast=411    bone_mets=9     cortical=2
+
+written: results\f5\literature_crowding.csv
+EXIT=0

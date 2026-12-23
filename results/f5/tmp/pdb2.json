@@ -1,0 +1,21 @@
+{
+  "query_id" : "92bcec1c-ad0e-43ed-9731-03edc6b14424",
+  "result_type" : "entry",
+  "total_count" : 29,
+  "result_set" : [ {
+    "identifier" : "1ITV",
+    "score" : 1.0
+  }, {
+    "identifier" : "1GKC",
+    "score" : 0.9547009955902227
+  }, {
+    "identifier" : "1GKD",
+    "score" : 0.9547009955902227
+  }, {
+    "identifier" : "1L6J",
+    "score" : 0.9547009955902227
+  }, {
+    "identifier" : "2OVX",
+    "score" : 0.9133284365499121
+  } ]
+}

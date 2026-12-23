@@ -1,0 +1,16 @@
+MMP14 (CHEMBL3869) IC50 curation report
+=============================================
+raw records                                  1179
+dropped: units != nM                           32
+dropped: censored relation (> / <)            349
+dropped: unparsable value / out of range        0
+dropped: invalid SMILES                         0
+exact records kept                            798
+
+unique molecules            : 721
+molecules with >1 measurement: 53 (7%)
+pIC50 range                 : 3.36 - 9.52 (median 5.77)
+median spread within molecule: 0.00 log units
+
+Caveat: dropping censored records biases the set towards potent
+compounds, so the model's low-affinity region is extrapolation.

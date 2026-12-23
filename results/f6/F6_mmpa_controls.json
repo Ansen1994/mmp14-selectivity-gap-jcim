@@ -1,0 +1,28 @@
+{
+  "crossing_pair_target_combinations": 241,
+  "crossing_distinct_pairs": 184,
+  "all": {
+    "label": "all pairs",
+    "pairs": 4771,
+    "ge1": 1723,
+    "ge1_pct": 36.1,
+    "ge2": 319,
+    "ge2_pct": 6.7
+  },
+  "same_doc_target": {
+    "label": "same-document anti-target",
+    "pairs": 2358,
+    "ge1": 606,
+    "ge1_pct": 25.7,
+    "ge2": 89,
+    "ge2_pct": 3.8
+  },
+  "same_doc_both": {
+    "label": "same-document both targets",
+    "pairs": 2334,
+    "ge1": 592,
+    "ge1_pct": 25.4,
+    "ge2": 88,
+    "ge2_pct": 3.8
+  }
+}

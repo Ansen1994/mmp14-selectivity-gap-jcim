@@ -1,0 +1,5 @@
+﻿target,pdb,n_contact_residues,seed_clearance_A,pocket_volume_A3,bottleneck_radius_A,probe_A,grid_A,shell_A
+MMP14,5H0U,18,2.8,806.0,2.2,1.4,0.5,4.0
+MMP2,8H78,18,2.97,712.1,2.8,1.4,0.5,4.0
+MMP9,4WZV,18,2.97,823.6,2.7,1.4,0.5,4.0
+MMP13,830C,18,2.77,811.9,2.5,1.4,0.5,4.0

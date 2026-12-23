@@ -1,0 +1,31 @@
+matrix declared: 29733 genes x 100064 cells
+program genes present: 87/87  missing: none
+header ok: 29733 genes x 100064 cells, 177994136 non-zeros
+  8000000 / 177994136 rows (4%)
+  16000000 / 177994136 rows (9%)
+  24000000 / 177994136 rows (13%)
+  32000000 / 177994136 rows (18%)
+  40000000 / 177994136 rows (22%)
+  48000000 / 177994136 rows (27%)
+  56000000 / 177994136 rows (31%)
+  64000000 / 177994136 rows (36%)
+  72000000 / 177994136 rows (40%)
+  80000000 / 177994136 rows (45%)
+  88000000 / 177994136 rows (49%)
+  96000000 / 177994136 rows (54%)
+  104000000 / 177994136 rows (58%)
+  112000000 / 177994136 rows (63%)
+  120000000 / 177994136 rows (67%)
+  128000000 / 177994136 rows (72%)
+  136000000 / 177994136 rows (76%)
+  144000000 / 177994136 rows (81%)
+  152000000 / 177994136 rows (85%)
+  160000000 / 177994136 rows (90%)
+  168000000 / 177994136 rows (94%)
+  176000000 / 177994136 rows (99%)
+  177994135 / 177994136 rows (100%)
+Traceback (most recent call last):
+  File "E:\Work Buddy\Workbench\projects\靶点药物\scripts\f9f_sec_sc_parse.py", line 100, in <module>
+    assert done == n_nz, "parsed %d rows but the header declares %d" % (done, n_nz)
+           ^^^^^^^^^^^^
+AssertionError: parsed 177994135 rows but the header declares 177994136

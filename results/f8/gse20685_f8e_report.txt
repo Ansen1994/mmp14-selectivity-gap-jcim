@@ -1,0 +1,28 @@
+========================================================================
+F8-e  f8c models under age + stage (T/N/M) adjustment
+========================================================================
+n = 327 | OS 83 | MFS 83
+
+Likelihood-ratio tests (stage-adjusted):
+os_event | add prolif to inv_lo14       p = 0.0012
+os_event | add stroma to inv_lo14       p = 0.4026
+os_event | add MMP14 to inv_lo14        p = 0.4633
+os_event | add stroma to inv_lo14+prolif p = 0.4064
+os_event | add invasion(lo14) to prolif p = 0.01154
+mfs_event | add prolif to inv_lo14       p = 0.0166
+mfs_event | add stroma to inv_lo14       p = 0.762
+mfs_event | add MMP14 to inv_lo14        p = 0.4134
+mfs_event | add stroma to inv_lo14+prolif p = 0.07124
+mfs_event | add invasion(lo14) to prolif p = 0.02213
+
+Key model estimates:
+  see gse20685_stage_loo_stroma.csv for all rows
+
+M0-only MFS sensitivity: n =
+319
+  see gse20685_m0_mfs.csv
+
+Subtype-adjusted sensitivity: gse20685_subtype_sens.csv
+
+cox.zph on age+stage models: 16 tests, min p =
+0.09273

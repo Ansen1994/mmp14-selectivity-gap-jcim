@@ -1,0 +1,11 @@
+{
+  "n_samples": 24,
+  "n_genes_expressed": 23040,
+  "invasion_genes_used": 29,
+  "r_MMP14_invasion29": 0.9495652173913043,
+  "p_perm": 4.999750012499375e-05,
+  "z_perm": 4.9710059448899555,
+  "null_q95": 0.3930434782608695,
+  "r_MMP14_proliferation": 0.2434782608695652,
+  "r_MMP14_ifn": -0.02260869565217391
+}

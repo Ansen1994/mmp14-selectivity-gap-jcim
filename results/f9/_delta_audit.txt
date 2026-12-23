@@ -1,0 +1,69 @@
+﻿manuscript_v1.md:19: *MMP14* is proposed as a target in breast-cancer bone metastasis, yet no selective inhibitor is approved; we ask how large the gap is. In nine patients (4,350 cells), *MMP14* had the smallest unadjusted p of 84 program genes (Cliff's δ = 0.80, exact permutation p = 0.0238; minimum q = 0.584). Pseudobulk scored it 13th of 84 (FDR 0.078–0.21). A QSAR model on 721 ChEMBL molecules reached held-out R² 0.286 (RMSE 1.01): enough to triage, not assign potency. Auditing 42 shortlisted compounds against *MMP2*/*MMP9*/*MMP13*, none cleared a 10-fold window (censored bounds included); 31 of 37 with exact IC50s were weaker against at least one (median δ = −1.07); matched pairs localize the gap to single substituents, not a family-wide window; four of 567 cleared it on exact IC50s, none with cell-based potency. In a target-swap control, 59 of 481 cleared the same window with *MMP2* as target and 73 of 338 with *MMP13*, versus 4 of 567 with *MMP14*. The S1′ pocket has 14/18 identical positions across four isoforms (narrowest bottleneck in *MMP14*, 2.2 Å); both cocrystals bind anti-targets. In GSE20685 (n = 327), the invasion/ECM program was associated with survival after age and stage adjustment (HR 1.29, p = 0.037), but *MMP14* added no information (HR 1.13, p = 0.46). In a second cohort (20 tumors; 10 paired), *MMP14* tracked invasion (ρ = 0.544) without malignant-cell elevation. The dependency is measurable; the chemical tool is absent. Attributing a phenotype requires genetic perturbation; we specify that minimum dataset.
+manuscript_v1.md:78: single substituents — 1,723 pairs change δ by ≥1 log — yet no pair delivers a compound
+manuscript_v1.md:204: Cliff's δ as effect sizes. Significance was assessed by exact permutation: all 126
+manuscript_v1.md:314: (target, molecule) measured pairs. Selectivity was expressed as δ = pIC50(*MMP14*) −
+manuscript_v1.md:316: δ = 1.0. The window, the tier bands and the property cutoffs are fixed constants in the
+manuscript_v1.md:323: substituents. For each pair, Δδ = δ_i − δ_j was computed for every anti-target measured in
+manuscript_v1.md:324: both members; a selectivity cliff is |Δδ| ≥ 1 (10-fold), and 2-log (100-fold) cliffs are
+manuscript_v1.md:351: could not be confused with a query that was never made. Two properties of δ constrain how the
+manuscript_v1.md:355: near-zero δ against every target. Comparisons between compound classes were therefore made
+manuscript_v1.md:357: anti-target coverage as well as on single anti-targets and on the mean δ.
+manuscript_v1.md:418: quantitative rather than practical: the measured anti-target δ values have a pooled SD of
+manuscript_v1.md:542: patient-level Cliff's δ for STE enrichment, the number of ChEMBL IC50 records, the number
+manuscript_v1.md:597: (95% CI 0.036–0.213) with Cliff's δ = 0.80 (95% CI 0.20–1.00) and an exact permutation
+manuscript_v1.md:599: is consistent and the effect size is large at the point estimate, but the interval on δ
+manuscript_v1.md:600: extends almost to zero: with nine patients, δ is estimated too imprecisely to support a
+manuscript_v1.md:619: attenuated from Cliff's δ = 0.80 (p = 0.026 in that 20,000-draw permutation) to δ = 0.60
+manuscript_v1.md:658: where it was: patient-level mean 0.149 versus 0.015 (difference 0.134), Cliff's δ = 0.80
+manuscript_v1.md:661: (invasion/ECM δ = 0.6, p = 0.103; hypoxia δ = 0.7, p = 0.087). Removing BC_01 as well — it
+manuscript_v1.md:662: retains eight cells once the three clusters are excluded — gave δ = 0.75 (0.00–1.00) and
+manuscript_v1.md:667: 0.001–0.152), Cliff's δ = 0.67 (0.00–1.00) and exact p = 0.086.
+manuscript_v1.md:672: (mixed 0.061 versus lytic 0.079; Cliff's δ = −0.06; exact permutation p = 0.85 over the
+manuscript_v1.md:775: exact anti-target measurement, 31 (83.8%) have a negative minimum δ, and the median over
+manuscript_v1.md:778: (CHEMBL198039, δ = −3.81; CHEMBL3932562, −3.07; CHEMBL1939876, −2.88) are all against
+manuscript_v1.md:786: δ = +0.59 against *MMP2* (3.9-fold) and +0.80 against *MMP9* (6.3-fold), at MW 315 (Figure
+manuscript_v1.md:795: median minimum δ is −1.18 (IQR −1.87 to −0.42): the typical *MMP14* ligand in ChEMBL is about
+manuscript_v1.md:800: summarized as a mean δ (p = 0.29) — so the absence in the potent series reflects potent *MMP14*
+manuscript_v1.md:806: anti-targets and against *MMP1*, with δ = 1.88, 3.11, 2.79 and 3.36 at a pIC50 of 6.78
+manuscript_v1.md:823: threshold and the strict reading, and 32 of the 38 with a record have a negative minimum δ
+manuscript_v1.md:846: And δ computed from a single assay in the low-potency range is unreliable, because a compound
+manuscript_v1.md:873: A ≥1-log change in δ occurs in 1,723 pairs (36%) and a ≥2-log change in 319; 241
+manuscript_v1.md:874: pair–target combinations (184 distinct pairs) move a member from δ ≤ 0 to δ ≥ 1 on the same
+manuscript_v1.md:878: share a document for *MMP14*) still leaves 606 pairs (25.7%) with |Δδ| ≥ 1 and 89 (3.8%)
+manuscript_v1.md:880: compound that clears a window across the family: 17 pairs contain a member with δ ≥ 1 on
+manuscript_v1.md:931: scaffold class, and it is consistent with the measured δ values. It does not establish
+manuscript_v1.md:1069: malignant cells and chemical selectivity — puts *MMP14* in the lower-right cell: δ = +0.80
+manuscript_v1.md:1072: median δ is −1.18 and four clear the window (nine of 589 when censored bounds are counted),
+manuscript_v1.md:1074: study's decision rules (δ ≥ 0.5 and at least one selective compound), not literature cutoffs.
+manuscript_v1.md:1132: are weaker against at least one, the median δ is −1.07, and the three largest losses are
+manuscript_v1.md:1167: sensitivity gives δ = 0.67 and p = 0.086 (Section 3.1). The
+manuscript_v1.md:1329: | Compounds with negative minimum δ | 31 of 37 (median over the 37: −1.07) |
+manuscript_v1.md:1331: | Family-wide audit: median minimum δ | −1.18 (IQR −1.87 to −0.42) |
+manuscript_v1.md:1355: hide the between-patient spread that is the point of the panel. (c) Cliff's δ for seven
+manuscript_v1.md:1359: sizes for *MMP14* alone: absolute difference 0.130 (95% CI 0.036–0.213) and δ 0.80
+manuscript_v1.md:1389: The dashed line marks 10 nM (pIC50 8.0). (b) δ = pIC50(*MMP14*) − pIC50(anti-target) for
+manuscript_v1.md:1390: *MMP2*, *MMP9* and *MMP13*, sorted by each compound's worst δ; red indicates the anti-target
+manuscript_v1.md:1395: 10-fold window over every measured anti-target; δ is negative for 31 of 37 (median
+manuscript_v1.md:1396: −1.07). (d) The three largest losses with structures and per-anti-target δ. (e) The only
+manuscript_v1.md:1447: needed.** (a) Quadrant map of expression evidence in malignant cells (δ) against chemical
+manuscript_v1.md:1449: occupies the lower-right cell (δ = +0.80; 0 of 42); dashed lines mark this study's
+manuscript_v1.md:1450: decision thresholds (δ ≥ 0.5, at least one compound), not literature cutoffs. The
+manuscript_v1.md:1452: sample's 17-gene myeloid module score (Cliff's δ = +0.60, 20,000-draw permutation
+manuscript_v1.md:1456: dimensions — STE enrichment (Cliff's δ), ChEMBL IC50 record count, PDB entries with a
+manuscript_v1.md:1495: δ (pIC50(*MMP14*) − pIC50(anti-target)) for all 567 of the 721 curated molecules that carry at
+manuscript_v1.md:1498: against *MMP14*. The red line marks the 10-fold window (δ = 1.0); four molecules lie to its
+manuscript_v1.md:1503: −0.66 vs −0.55; *MMP13* −1.04 vs −1.04), and summarized as a mean δ (−0.84 vs −0.85).
+manuscript_v1.md:1504: Mann–Whitney p = 0.28, 0.30, 0.94, 0.22, 0.54, 0.71 and 0.29 respectively. (c) Minimum δ by
+manuscript_v1.md:1727: 11. **8H78 校正（2026-12-15 21:40）**：8H78 为 ΔFnII 设计构建体 + E404A 催化失活替换
+fig3_draw.py:156: ax.text(0.0, -0.155, "δ (MMP14 − anti-target): red = anti-target wins",
+fig3_draw.py:225: ax.text(0.645, top - 0.115, "worst δ = %+.2f" % r.min_delta,
+fig3_draw.py:228: "δ 2/9/13:  %s / %s / %s" % (dl(r.d_MMP2), dl(r.d_MMP9), dl(r.d_MMP13)),
+fig3_draw.py:265: ax.set_xlabel("δ (MMP14 − anti-target)", labelpad=2)
+fig6_draw.py:114: ax.text(0.52, 0.005, "expression evidence in malignant cells (Cliff δ)",
+fig6_draw.py:129: "δ %+.2f\n0.60 myeloid-adj.\n0 of 42 clear a 10× window\n"
+fig6_draw.py:166: ax.set_yticklabels(["STE enrichment\n(Cliff δ)",
+fig6_draw.py:201: "0 of 42 compounds\nbest δ +0.59\nMMP13 unmeasured"),
+toc_graphic.py:169: axR.text(0, -0.075, "ΔpIC50 = 0", fontsize=6, color="0.4", va="top", ha="center",
+toc_graphic.py:176: fig.text(0.31 / W, 1.425 / H, "Cliff's δ = 0.80", fontsize=6.0,
+toc_graphic.py:180: fig.text(1.30 / W, 1.44 / H, "ΔpIC50 vs MMP2 / MMP9 / MMP13", fontsize=6,
+Cover_Letter_JCIM.md:12: *MMP14* has been proposed as a target in breast-cancer bone metastasis for two decades, yet no selective inhibitor is approved. We treated this as an audit rather than a discovery campaign and asked where, and how large, the gap is. In malignant cells from nine patients the *MMP14*–STE contrast has a large point estimate (Cliff's δ = 0.80) but is statistically unresolvable at the design's resolution (exact permutation p = 0.0238; no gene reaches q < 0.10). A QSAR model trained on 721 curated ChEMBL molecules reaches held-out R² 0.286 (RMSE 1.01 log pIC50) — adequate for triage, not for assigning potency — and a Ridge baseline on descriptors alone reaches 0.305. In the 42-compound shortlist, none clears a 10-fold window over the anti-targets against which it was measured (0 of 42); across the whole 721-molecule set, 4 of 567 clear on exact IC50s and none has cell-based potency. Static structure analysis gives 14 of 18 S1′ pocket positions identical across four isoforms, with a voxel estimate identifying the narrowest opening in *MMP14* (bottleneck radius 2.2 Å); matched molecular pairs show that single substitutions can move δ by ≥1 log (1,723 pairs) but produce no compound clearing the window across the family. In GSE20685, the invasion/ECM program — not *MMP14* — carries the outcome association after age and stage adjustment (HR 1.29, 95% CI 1.02–1.63, p = 0.037; *MMP14* HR 1.13, p = 0.46).

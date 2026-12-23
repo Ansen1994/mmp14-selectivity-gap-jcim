@@ -1,0 +1,73 @@
+{
+  "summary": {
+    "test_all": {
+      "n": 144,
+      "tan_med": 0.6943999999999999,
+      "tan_min": 0.1884,
+      "tan_max": 0.8889,
+      "cov_35": 0.8680555555555556,
+      "cov_40": 0.8611111111111112,
+      "cov_50": 0.8541666666666666,
+      "cov_60": 0.7152777777777778
+    },
+    "test_non_cand": {
+      "n": 140,
+      "tan_med": 0.6939,
+      "tan_min": 0.1884,
+      "tan_max": 0.8889,
+      "cov_35": 0.8642857142857143,
+      "cov_40": 0.8571428571428571,
+      "cov_50": 0.85,
+      "cov_60": 0.7071428571428572
+    },
+    "test_cand": {
+      "n": 4,
+      "tan_med": 0.7255,
+      "tan_min": 0.6491,
+      "tan_max": 0.7963,
+      "cov_35": 1.0,
+      "cov_40": 1.0,
+      "cov_50": 1.0,
+      "cov_60": 1.0
+    },
+    "train_cand": {
+      "n": 38,
+      "tan_med": 0.75,
+      "tan_min": 0.459,
+      "tan_max": 1.0,
+      "cov_35": 1.0,
+      "cov_40": 1.0,
+      "cov_50": 0.9736842105263158,
+      "cov_60": 0.8157894736842105
+    }
+  },
+  "old": {
+    "train_cov": 0.949740034662045,
+    "cand_cov": 1.0,
+    "all_cov": 0.9334257975034674
+  },
+  "chirality_sensitivity": {
+    "groups_flat": 10,
+    "groups_chiral": 1,
+    "groups_resolved": 9,
+    "cross_split_groups": 0,
+    "test_median_flat": 0.6943964026288482,
+    "test_median_chiral": 0.6938775510204082,
+    "test_max_delta": 0.07707509881422925,
+    "test_tan_only_flat": 0.9722222222222222,
+    "test_tan_only_chiral": 0.9722222222222222,
+    "test_lev_only": 0.8680555555555556,
+    "test_both_flat": 0.8680555555555556,
+    "test_both_chiral": 0.8680555555555556,
+    "n_tan_pass_lev_fail": 15,
+    "n_tan_fail_lev_pass": 0,
+    "n_tan_fail_lev_fail": 4,
+    "n_pass_both": 125,
+    "cand_in_sample_median_flat": 0.75,
+    "cand_in_sample_median_chiral": 0.7520491803278688,
+    "cand_in_sample_max_flat": 1.0,
+    "cand_in_sample_max_chiral": 0.8928571428571429
+  },
+  "leverage_cutoff": 425.45650233331367,
+  "tan_primary": 0.35
+}

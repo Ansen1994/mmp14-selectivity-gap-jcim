@@ -1,0 +1,46 @@
+F7b -- S1' POCKET ANALYSIS FROM EXPERIMENTAL STRUCTURES
+==========================================================================
+No docking, no scoring function, no homology model.
+
+MMP14  5H0U  chain A  170 res (116-285)  ligand=none (0 heavy)
+       Zn=3  zinc-site=ASP188;GLU248;HIS186;HIS201;HIS214;HIS239;HIS243;HIS249;HIS28;HIS32;HIS33  motif@123 score=6/6
+       apo catalytic domain (no small-molecule co-crystal)
+MMP2   8H78  chain A  168 res (1-168)  ligand=L2U (64 heavy)
+       Zn=4  zinc-site=ASP72;HIS121;HIS125;HIS131;HIS70;HIS85;HIS98  motif@120 score=5/6
+       peptidic inhibitor L2U (MW 916) in active site
+MMP9   4WZV  chain A  158 res (112-269)  ligand=E40 (40 heavy)
+       Zn=4  zinc-site=ASP177;HIS175;HIS190;HIS203;HIS226;HIS230;HIS236  motif@114 score=6/6
+       E40 == CHEMBL3617407
+MMP13  830C  chain A  164 res (104-271)  ligand=RS1 (28 heavy)
+       Zn=4  zinc-site=ASP174;HIS172;HIS187;HIS200;HIS222;HIS226;HIS232  motif@118 score=6/6
+       RS1 == CHEMBL440498
+
+Pocket residues within 5.0 A of the deposited ligand:
+  MMP2: 36 residues
+    ALA84 PRO9 VAL118 TYR74 PRO6 GLY94 HIS131 ARG7 THR144 ILE142 PHE87 PRO141 GLY90 HIS85 LEU83 LEU117 PHE149 ALA140 GLU130 VAL93 THR146 HIS125 LEU82 PHE5 GLY136 GLY81 THR91 TYR143 ALA137 ALA88 PRO89 ALA122 LEU138 MET139 ALA86 HIS121
+  MMP9: 21 residues
+    LEU188 ALA191 ASP235 VAL223 TYR245 HIS190 GLY186 LEU234 TYR248 LEU187 MET247 ALA189 HIS230 HIS226 LEU243 ALA242 PRO246 HIS236 GLU227 ARG249 LEU222
+  MMP13: 18 residues
+    LEU185 VAL219 HIS226 ALA186 TYR244 PHE241 ILE243 HIS187 THR245 HIS232 GLU223 LEU184 HIS222 ALA238 LEU218 PRO242 GLY183 LEU239
+
+Pocket-position alignment (MMP13 numbering as reference):
+    pos      MMP14       MMP2       MMP9      MMP13
+    -39     GLY197      GLY81     GLY186     GLY183
+    -38     PHE198      LEU82     LEU187     LEU184
+    -37     LEU199      LEU83     LEU188     LEU185
+    -36     ALA200      ALA84     ALA189     ALA186
+    -35     HIS201      HIS85     HIS190     HIS187
+     -4     LEU235     LEU117     LEU222     LEU218
+     -3     VAL236     VAL118     VAL223     VAL219
+     +0     HIS239     HIS121     HIS226     HIS222
+     +1     GLU240     ALA122     GLU227     GLU223
+     +4     HIS243     HIS125     HIS230     HIS226
+    +10     HIS249     HIS131     HIS236     HIS232
+    +16     ALA255     ALA137     ALA242     ALA238
+    +17     ILE256     LEU138     LEU243     LEU239
+    +19     ALA258     ALA140     TYR245     PHE241
+    +20     PRO259     PRO141     PRO246     PRO242
+    +21     PHE260     ILE142     MET247     ILE243
+    +22     TYR261     TYR143     TYR248     TYR244
+    +23     THR266     THR144     THR251     THR245
+

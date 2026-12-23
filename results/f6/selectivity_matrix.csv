@@ -1,0 +1,43 @@
+﻿role,chembl_id,pIC50_MMP14,mmp14_n,pIC50_MMP2,n_MMP2,d_MMP2,pIC50_MMP9,n_MMP9,d_MMP9,pIC50_MMP13,n_MMP13,d_MMP13,min_delta,n_measured_anti,selectivity,mw,clogp,tpsa,risk,smiles
+A_potent_cell_permeable,CHEMBL440498,8.959,4,10.538,6,-1.58,9.959,5,-1.0,9.372,8,-0.41,-1.58,3,anti-target >10x,425.9,3.21,101.9,,O=C(NO)C1(CS(=O)(=O)c2ccc(Oc3ccc(Cl)cc3)cc2)CCOCC1
+A_potent_cell_permeable,CHEMBL279785,8.74,3,8.722,18,0.02,8.523,13,0.22,8.699,11,0.04,0.02,3,non-selective (<3x),331.4,-0.21,127.8,,CNC(=O)[C@@H](NC(=O)[C@H](CC(C)C)[C@H](O)C(=O)NO)C(C)(C)C
+A_potent_cell_permeable,CHEMBL19611,8.078,10,9.013,16,-0.94,9.301,13,-1.22,8.918,4,-0.84,-1.22,3,anti-target >10x,388.5,1.5,123.3,,CNC(=O)[C@H](Cc1c[nH]c2ccccc12)NC(=O)[C@@H](CC(=O)NO)CC(C)C
+A_potent_cell_permeable,CHEMBL179288,8.009,2,9.097,3,-1.09,8.174,3,-0.16,8.387,1,-0.38,-1.09,3,anti-target >10x,406.5,3.21,95.9,,CC(C)ON([C@@H](C(=O)NO)C(C)C)S(=O)(=O)c1ccc(-c2ccccc2)cc1
+A_potent_cell_permeable,CHEMBL75094,9.523,1,9.412,6,0.11,9.699,5,-0.18,9.062,4,0.46,-0.18,3,non-selective (<3x),423.5,2.26,108.8,,CC1(C)SCCN(S(=O)(=O)c2ccc(Oc3ccncc3)cc2)[C@H]1C(=O)NO
+A_potent_cell_permeable,CHEMBL473539,9.482,1,10.301,1,-0.82,9.585,1,-0.1,10.523,1,-1.04,-1.04,3,anti-target >10x,422.5,2.87,95.9,,CC1(C)SCCN(S(=O)(=O)c2ccc(Oc3ccccc3)cc2)[C@H]1C(=O)NO
+A_potent_cell_permeable,CHEMBL1801422,9.137,1,9.301,1,-0.16,,0,,9.523,1,-0.39,-0.39,2,anti-target 3-10x,460.5,2.48,114.4,,O=C(NO)C1(S(=O)(=O)c2ccc(Oc3ccc4c(c3)OCO4)cc2)CCN(C2CC2)CC1
+A_potent_cell_permeable,CHEMBL1092104,9.046,1,8.824,1,0.22,8.959,1,0.09,,0,,0.09,2,non-selective (<3x),482.3,1.29,132.9,,O=C(NO)[C@@H](CCN1C(=O)c2ccccc2C1=O)NS(=O)(=O)c1ccc(Br)cc1
+A_potent_cell_permeable,CHEMBL1766900,8.921,1,,0,,,0,,,0,,,0,no anti-target data,417.5,2.78,101.3,,Cc1cnn(-c2ccc(S(=O)(=O)N[C@@]3(C(=O)O)[C@H](C)[C@@H]3c3ccccc3)s2)c1
+A_potent_cell_permeable,CHEMBL1766899,8.886,1,,0,,,0,,,0,,,0,no anti-target data,433.5,2.48,110.5,,COc1cnn(-c2ccc(S(=O)(=O)N[C@@]3(C(=O)O)[C@H](C)[C@@H]3c3ccccc3)s2)c1
+A_potent_cell_permeable,CHEMBL1801397,8.876,1,,0,,,0,,9.699,1,-0.82,-0.82,1,anti-target 3-10x,498.5,3.12,105.2,,C#CCN1CCC(C(=O)NO)(S(=O)(=O)c2ccc(Oc3ccc(OC(F)(F)F)cc3)cc2)CC1
+A_potent_cell_permeable,CHEMBL1801048,8.767,1,9.699,1,-0.93,,0,,9.523,1,-0.76,-0.93,2,anti-target 3-10x,393.4,2.01,122.2,,O=C(NO)C1(S(=O)(=O)c2ccc(Oc3ccc(O)cc3)cc2)CCOCC1
+A_potent_cell_permeable,CHEMBL16520,8.721,1,8.131,1,0.59,7.921,2,0.8,,0,,0.59,2,MMP14 3-10x,315.4,0.82,107.5,,CNC(=O)[C@@H](NC(=O)[C@@H](CC(=O)NO)CC(C)C)C(C)(C)C
+A_potent_cell_permeable,CHEMBL20154,8.721,1,9.469,3,-0.75,8.886,1,-0.17,,0,,-0.75,2,anti-target 3-10x,377.5,1.8,107.5,,CNC(=O)[C@@H](NC(=O)[C@H](CCCc1ccccc1)CC(=O)NO)C(C)(C)C
+A_potent_cell_permeable,CHEMBL279078,8.682,1,9.523,1,-0.84,9.523,1,-0.84,,0,,-0.84,2,anti-target 3-10x,417.6,2.14,107.5,,CNC(=O)[C@H](Cc1cccc2c1CCCC2)NC(=O)[C@H](CC(C)C)[C@H](C)C(=O)NO
+A_potent_cell_permeable,CHEMBL281371,8.638,1,8.076,1,0.56,8.301,1,0.34,,0,,0.34,2,non-selective (<3x),341.5,1.36,107.5,,CNC(=O)[C@@H](NC(=O)[C@@H](CC(=O)NO)CC(C)C)C1CCCCC1
+A_potent_cell_permeable,CHEMBL20043,8.602,1,,0,,8.553,1,0.05,,0,,0.05,1,non-selective (<3x),363.5,1.41,107.5,,CNC(=O)[C@@H](NC(=O)[C@H](CCCc1ccccc1)CC(=O)NO)C(C)C
+A_potent_cell_permeable,CHEMBL1801057,8.509,1,9.699,1,-1.19,8.959,1,-0.45,9.523,1,-1.01,-1.19,3,anti-target >10x,497.6,3.2,118.1,,COc1ccc(Oc2ccc(S(=O)(=O)C3(C(=O)NO)CCN(Cc4ccccn4)CC3)cc2)cc1
+A_potent_cell_permeable,CHEMBL1801053,8.44,1,,0,,,0,,,0,,,0,no anti-target data,423.5,3.03,101.9,,CSc1ccc(Oc2ccc(S(=O)(=O)C3(C(=O)NO)CCOCC3)cc2)cc1
+A_potent_cell_permeable,CHEMBL515980,8.409,1,9.301,1,-0.89,9.114,1,-0.7,9.481,1,-1.07,-1.07,3,anti-target >10x,422.5,2.08,133.2,,CC(C)[C@H](C(=O)NO)N(CC(=O)O)S(=O)(=O)c1ccc(Oc2ccccc2)cc1
+A_potent_cell_permeable,CHEMBL1801421,8.398,1,9.602,1,-1.2,9.569,1,-1.17,9.699,1,-1.3,-1.3,3,anti-target >10x,478.5,1.97,123.6,,COCCN1CCC(C(=O)NO)(S(=O)(=O)c2ccc(Oc3ccc4c(c3)OCO4)cc2)CC1
+A_potent_cell_permeable,CHEMBL198778,8.398,1,10.398,1,-2.0,,0,,10.0,1,-1.6,-2.0,2,anti-target >10x,322.3,1.26,104.7,,O=C(CNS(=O)(=O)c1ccc(Oc2ccccc2)cc1)NO
+A_potent_cell_permeable,CHEMBL1957606,8.301,1,9.097,1,-0.8,9.301,1,-1.0,,0,,-1.0,2,anti-target >10x,446.9,1.38,130.1,,O=C(NO)[C@@H]1CS(=O)(=O)CN1S(=O)(=O)c1ccc(Oc2ccc(Cl)cc2)cc1
+A_potent_cell_permeable,CHEMBL1801412,8.168,1,10.0,1,-1.83,9.699,1,-1.53,9.602,1,-1.43,-1.83,3,anti-target >10x,460.6,3.15,105.2,,CCOc1ccc(Oc2ccc(S(=O)(=O)C3(C(=O)NO)CCN(C4CC4)CC3)cc2)cc1
+B_potent_permeability_risk,CHEMBL279786,8.43,6,8.678,9,-0.25,9.174,6,-0.74,8.301,1,0.13,-0.74,3,anti-target 3-10x,477.7,3.1,107.5,RotB>10,CNC(=O)[C@H](Cc1ccccc1)NC(=O)[C@H](CC(C)C)[C@H](CSc1cccs1)C(=O)NO
+B_potent_permeability_risk,CHEMBL3617407,8.409,2,9.174,2,-0.76,9.367,2,-0.96,9.721,1,-1.31,-1.31,3,anti-target >10x,567.6,3.25,142.5,MW>500;TPSA>140;RotB>10,COc1ccc(-c2ccc(S(=O)(=O)N(OC(C)C)[C@H](CCN3C(=O)c4ccccc4C3=O)C(=O)NO)cc2)cc1
+B_potent_permeability_risk,CHEMBL362651,8.114,2,9.387,2,-1.27,7.796,2,0.32,,0,,-1.27,2,anti-target >10x,541.6,3.87,134.3,MW>500;RotB>10,CC(C)ON([C@H](CCNC(=O)OCc1ccccc1)C(=O)NO)S(=O)(=O)c1ccc(-c2ccccc2)cc1
+B_potent_permeability_risk,CHEMBL263750,8.824,1,8.721,1,0.1,,0,,,0,,0.1,1,non-selective (<3x),522.6,4.75,134.9,MW>500,COc1ccc2oc(C(=O)Nc3ccc(-c4ccc(S(=O)(=O)N[C@H](C(=O)O)C(C)C)cc4)cc3)cc2c1
+B_potent_permeability_risk,CHEMBL234530,8.678,1,8.804,1,-0.13,9.292,1,-0.61,,0,,-0.61,2,anti-target 3-10x,562.6,0.98,185.2,MW>500;TPSA>140;RotB>10,NS(=O)(=O)c1ccc(CCNC(=O)CN(CC(=O)NO)S(=O)(=O)c2ccc(Oc3ccccc3)cc2)cc1
+B_potent_permeability_risk,CHEMBL367133,8.523,1,,0,,,0,,9.268,1,-0.74,-0.74,1,anti-target 3-10x,465.5,2.23,143.0,TPSA>140,CCOCCC1(Oc2ccc(Oc3ccc(-c4cnco4)cc3)cc2)C(=O)NC(=O)C(N)C1=O
+B_potent_permeability_risk,CHEMBL1801393,8.432,1,,0,,9.222,1,-0.79,9.699,1,-1.27,-1.27,2,anti-target >10x,551.5,4.09,118.1,MW>500,O=C(NO)C1(S(=O)(=O)c2ccc(Oc3ccc(OC(F)(F)F)cc3)cc2)CCN(Cc2cccnc2)CC1
+B_potent_permeability_risk,CHEMBL3932562,8.42,1,8.721,1,-0.3,8.328,1,0.09,11.495,1,-3.07,-3.07,3,anti-target >10x,549.6,2.33,170.3,MW>500;TPSA>140,CC(C)[C@H](NS(=O)(=O)c1ccc(-c2cccc(CNC(=O)c3nc4ccccc4c(=O)[nH]3)c2)cc1)C(=O)NO
+C_moderate_series_walk,CHEMBL187092,6.824,3,8.301,3,-1.48,7.959,1,-1.13,9.0,3,-2.18,-2.18,3,anti-target >10x,472.9,2.47,116.2,,C[C@@]1(O)CCCN(S(=O)(=O)c2ccc(OCc3ccc(F)cc3Cl)cc2)[C@H]1C(=O)NO
+C_moderate_series_walk,CHEMBL2337691,6.509,2,8.42,2,-1.91,7.018,1,-0.51,7.721,1,-1.21,-1.91,3,anti-target >10x,336.4,1.05,104.7,,O=C(CNS(=O)(=O)c1ccc(OCc2ccccc2)cc1)NO
+C_moderate_series_walk,CHEMBL1766901,7.0,1,,0,,,0,,,0,,,0,no anti-target data,462.0,3.74,100.8,,C[C@@H]1[C@H](c2ccccc2)[C@]1(NS(=O)(=O)c1cc2nc3cc(Cl)ccn3c2s1)C(=O)O
+C_moderate_series_walk,CHEMBL1766902,7.0,1,,0,,,0,,,0,,,0,no anti-target data,462.0,3.74,100.8,,C[C@@H]1[C@H](c2ccccc2)[C@]1(NS(=O)(=O)c1cc2nn3cc(Cl)ccc3c2s1)C(=O)O
+C_moderate_series_walk,CHEMBL1801427,6.998,1,9.699,1,-2.7,8.824,1,-1.83,9.222,1,-2.22,-2.7,3,anti-target >10x,472.5,3.63,95.9,,CCN1CCC(C(=O)NO)(S(=O)(=O)c2ccc(Oc3ccc(C(F)(F)F)cc3)cc2)CC1
+C_moderate_series_walk,CHEMBL19623,6.979,1,7.334,1,-0.36,7.959,1,-0.98,,0,,-0.98,2,anti-target 3-10x,383.4,1.73,107.5,,CNC(=O)[C@@H](NC(=O)[C@H](CCc1ccccc1)CC(=O)NO)c1ccccc1
+D_weak_control,CHEMBL4072836,5.097,2,5.838,2,-0.74,6.358,1,-1.26,5.377,2,-0.28,-1.26,3,anti-target >10x,397.4,2.38,87.3,,CC[C@H](Cc1ccc(C(F)(F)F)cc1)C(=O)NC[C@@]1(C2CC2)NC(=O)NC1=O
+D_weak_control,CHEMBL1939876,5.081,3,4.745,2,0.34,5.051,3,0.03,7.959,11,-2.88,-2.88,3,anti-target >10x,446.5,3.37,126.3,,CCOC(=O)c1cc2cc(-c3cc(C(=O)NCc4ccc(C(=O)O)cc4)nn3C)ccc2[nH]1
+D_weak_control,CHEMBL198039,4.908,2,5.827,1,-0.92,,0,,8.721,1,-3.81,-3.81,2,anti-target >10x,571.1,5.71,134.9,MW>500;cLogP>5,COc1c(Cl)ccc2oc(C(=O)Nc3ccc(-c4ccc(S(=O)(=O)N[C@H](C(=O)O)C(C)C)cc4)cc3)c(C)c12
+D_weak_control,CHEMBL2431028,4.71,2,6.62,2,-1.91,5.788,2,-1.08,,0,,-1.91,2,anti-target >10x,594.3,2.39,159.8,MW>500;TPSA>140;RotB>10,NC(=O)NCCC[C@@H](NS(=O)(=O)c1ccc(OCc2cc(Br)cc(Br)c2)cc1)C(=O)NO

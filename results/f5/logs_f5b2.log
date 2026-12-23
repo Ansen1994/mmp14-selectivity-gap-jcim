@@ -1,0 +1,8 @@
+MMP14     CHEMBL3869     Uni=P50281  IC50=1179   Ki=338    PDB=12   withLigand=0   yes
+TGFBI     CHEMBL4295829  Uni=Q15582  IC50=0      Ki=0      PDB=10   withLigand=0   no
+ANXA1 -> no ChEMBL target
+MMP13     CHEMBL280      Uni=P45452  IC50=3682   Ki=551    PDB=49   withLigand=24  yes
+MMP2      CHEMBL333      Uni=P08253  IC50=5054   Ki=1363   PDB=14   withLigand=2   yes
+
+written: results\f5\druggability_extra.csv
+EXIT=0

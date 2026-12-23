@@ -1,0 +1,97 @@
+========================================================================
+F8-c  self-containment and stromal content, GSE20685
+========================================================================
+n = 327 | OS events 83 | MFS events 83
+
+-- Threat 1: MMP14 is a member of the invasion program --
+  r(inv_full, MMP14)  = +0.777
+  r(inv_lo14, MMP14)  = +0.758   <- drop MMP14 from the set
+  r(inv_full, inv_lo14) = 0.999  (program is stable, not a one-gene index)
+
+-- Threat 2: is the invasion score just stromal content? --
+  r(inv_lo14, stroma)  = +0.583
+  r(prolif,   stroma)  = -0.425
+  stroma genes used (none appear in any program):
+    ACTA2 PDGFRB FAP THY1 DES MYH11 MCAM TAGLN MYL9 RGS5 NDUFA4L2 NOTCH3 CAV1 DCN LUM 
+
+-- Cox, HR per 1 SD --
+--- os_event ---
+  inv_full                         z_inv_full       HR  1.36 (1.07-1.73) p=0.01316
+  inv_lo14                         z_inv_lo14       HR  1.36 (1.07-1.74) p=0.01343
+  inv_lo14_13                      z_inv_lo14_13    HR  1.35 (1.06-1.72) p=0.01485
+  MMP14 only                       z_MMP14          HR  1.25 (1.01-1.54) p=0.04161
+  inv_lo14 + prolif                z_inv_lo14       HR  1.42 (1.10-1.83) p=0.006677
+  inv_lo14 + prolif                z_prolif         HR  1.28 (1.03-1.61) p=0.02836
+  inv_lo14 + stroma                z_inv_lo14       HR  1.31 (0.97-1.77) p=0.0834
+  inv_lo14 + stroma                z_stroma         HR  1.06 (0.80-1.42) p=0.6717
+  inv_lo14 + MMP14                 z_inv_lo14       HR  1.33 (0.92-1.91) p=0.126
+  inv_lo14 + MMP14                 z_MMP14          HR  1.03 (0.74-1.43) p=0.8674
+  inv_lo14 + MMP14 + prolif + age  z_inv_lo14       HR  1.41 (0.98-2.03) p=0.06731
+  inv_lo14 + MMP14 + prolif + age  z_MMP14          HR  1.01 (0.73-1.41) p=0.9408
+  inv_lo14 + MMP14 + prolif + age  z_prolif         HR  1.27 (1.01-1.59) p=0.03742
+  inv_lo14 + MMP14 + prolif + age  z_age            HR  0.94 (0.74-1.18) p=0.5702
+  inv_lo14 + prolif + stroma       z_inv_lo14       HR  1.18 (0.86-1.63) p=0.3011
+  inv_lo14 + prolif + stroma       z_prolif         HR  1.45 (1.11-1.89) p=0.005652
+  inv_lo14 + prolif + stroma       z_stroma         HR  1.36 (0.97-1.92) p=0.07558
+  inv_lo14 + prolif + stroma + age z_inv_lo14       HR  1.19 (0.87-1.64) p=0.2849
+  inv_lo14 + prolif + stroma + age z_prolif         HR  1.44 (1.10-1.87) p=0.007869
+  inv_lo14 + prolif + stroma + age z_stroma         HR  1.36 (0.96-1.91) p=0.08294
+  inv_lo14 + prolif + stroma + age z_age            HR  0.95 (0.75-1.20) p=0.6733
+  protease only                    z_inv_prot       HR  1.29 (1.03-1.62) p=0.02663
+  structural only                  z_inv_str        HR  1.42 (1.09-1.85) p=0.009779
+  protease + structural            z_inv_prot       HR  0.96 (0.62-1.49) p=0.8445
+  protease + structural            z_inv_str        HR  1.48 (0.90-2.44) p=0.1255
+  stroma only                      z_stroma         HR  1.24 (0.99-1.56) p=0.06324
+--- mfs_event ---
+  inv_full                         z_inv_full       HR  1.32 (1.03-1.68) p=0.02614
+  inv_lo14                         z_inv_lo14       HR  1.32 (1.03-1.68) p=0.02704
+  inv_lo14_13                      z_inv_lo14_13    HR  1.31 (1.03-1.67) p=0.02991
+  MMP14 only                       z_MMP14          HR  1.24 (1.00-1.53) p=0.05178
+  inv_lo14 + prolif                z_inv_lo14       HR  1.36 (1.06-1.75) p=0.01658
+  inv_lo14 + prolif                z_prolif         HR  1.22 (0.98-1.52) p=0.08021
+  inv_lo14 + stroma                z_inv_lo14       HR  1.19 (0.88-1.60) p=0.2574
+  inv_lo14 + stroma                z_stroma         HR  1.18 (0.89-1.58) p=0.2564
+  inv_lo14 + MMP14                 z_inv_lo14       HR  1.25 (0.87-1.80) p=0.2189
+  inv_lo14 + MMP14                 z_MMP14          HR  1.06 (0.77-1.47) p=0.7167
+  inv_lo14 + MMP14 + prolif + age  z_inv_lo14       HR  1.31 (0.91-1.89) p=0.1442
+  inv_lo14 + MMP14 + prolif + age  z_MMP14          HR  1.05 (0.76-1.47) p=0.7523
+  inv_lo14 + MMP14 + prolif + age  z_prolif         HR  1.19 (0.95-1.49) p=0.1224
+  inv_lo14 + MMP14 + prolif + age  z_age            HR  0.85 (0.67-1.08) p=0.1764
+  inv_lo14 + prolif + stroma       z_inv_lo14       HR  1.07 (0.78-1.46) p=0.6632
+  inv_lo14 + prolif + stroma       z_prolif         HR  1.44 (1.10-1.87) p=0.007234
+  inv_lo14 + prolif + stroma       z_stroma         HR  1.51 (1.07-2.13) p=0.01827
+  inv_lo14 + prolif + stroma + age z_inv_lo14       HR  1.09 (0.80-1.49) p=0.5855
+  inv_lo14 + prolif + stroma + age z_prolif         HR  1.40 (1.07-1.82) p=0.01351
+  inv_lo14 + prolif + stroma + age z_stroma         HR  1.48 (1.05-2.09) p=0.02477
+  inv_lo14 + prolif + stroma + age z_age            HR  0.87 (0.68-1.10) p=0.2491
+  protease only                    z_inv_prot       HR  1.25 (1.00-1.57) p=0.05225
+  structural only                  z_inv_str        HR  1.38 (1.06-1.80) p=0.01773
+  protease + structural            z_inv_prot       HR  0.92 (0.59-1.44) p=0.7248
+  protease + structural            z_inv_str        HR  1.49 (0.90-2.46) p=0.1218
+  stroma only                      z_stroma         HR  1.30 (1.03-1.64) p=0.02583
+
+-- Threat 3: protease half vs structural half --
+  r(protease, structural) = +0.858
+  r(protease, MMP14)      = +0.760
+  r(structural, stroma)   = +0.621
+
+-- likelihood-ratio tests --
+--- os_event ---
+  LRT add proliferation to inv_lo14                  p = 0.02773 (df 1)  *
+  LRT add MMP14 to inv_lo14                          p = 0.8676 (df 1)
+  LRT add invasion (MMP14 removed) to prolif+age     p = 0.004513 (df 1)  *
+  LRT add stroma on top of inv_lo14+prolif           p = 0.07554 (df 1)
+--- mfs_event ---
+  LRT add proliferation to inv_lo14                  p = 0.07922 (df 1)
+  LRT add MMP14 to inv_lo14                          p = 0.7177 (df 1)
+  LRT add invasion (MMP14 removed) to prolif+age     p = 0.01088 (df 1)  *
+  LRT add stroma on top of inv_lo14+prolif           p = 0.01847 (df 1)  *
+
+Reading rules, fixed before this run:
+  * If inv_lo14 loses significance, the MMP14 survival signal in F8-a was
+    partly self-generated and must be reported as one gene's association,
+    not as independent support for the program.
+  * If inv_lo14 collapses once stroma enters, the bulk score is a stroma
+    meter and the F4 malignant-cell scoring becomes the only intact leg.
+  * If MMP14 survives next to inv_lo14, the gene carries information the
+    rest of the program does not -- that is what the target nomination needs.

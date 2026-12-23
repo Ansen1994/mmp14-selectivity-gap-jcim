@@ -1,0 +1,13 @@
+tag,patient,n_cells,k,silhouette,stability_ari,bin_monotonic,n_missing_cnv,clone_sizes,eta2_invasion,p_inv,z_inv,C3,C4,eta2_null_mean,eta2_null_p95,eta2_MMP14,p_MMP14,z_MMP14,eta2_emt,eta2_osteomimicry,eta2_proliferation,eta2_hypoxia,eta2_ifn_response,eta2_basal_stem,eta2_other_median,spearman_inv_MMP14
+BC_01_1,BC_01,45,1,,,True,0,1,,,,False,False,,,,,,,,,,,,,
+BC_02_1,BC_02,207,1,0.0863,,True,0,1,,,,False,False,,,,,,,,,,,,,
+BC_03_1,BC_03,79,2,0.1817,1.0,True,0,58;21,0.0519,0.0519,2.13,False,True,0.0134,0.0523,,0.001,,0.6223,0.2531,0.0482,0.1469,0.0009,0.0881,0.1175,
+BC_04_1,BC_04,28,1,,,True,0,1,,,,False,False,,,,,,,,,,,,,
+BC_05_1,BC_05,244,1,0.0988,,True,0,1,,,,False,False,,,,,,,,,,,,,
+BC_06_1,BC_06,401,1,0.1001,,True,0,1,,,,False,False,,,,,,,,,,,,,
+BC_08_1,BC_08,965,1,0.0561,,True,0,1,,,,False,False,,,,,,,,,,,,,
+BC_08_2,BC_08,993,1,0.0745,,True,0,1,,,,False,False,,,,,,,,,,,,,
+BC_09_1,BC_09,995,1,0.0483,,True,0,1,,,,False,False,,,,,,,,,,,,,
+BC_10_1,BC_10,126,1,0.1387,,True,0,1,,,,False,False,,,,,,,,,,,,,
+BC_11_1,BC_11,295,1,,,True,0,1,,,,False,False,,,,,,,,,,,,,
+BC_12_1,BC_12,261,1,0.0613,,True,0,1,,,,False,False,,,,,,,,,,,,,

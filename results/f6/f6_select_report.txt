@@ -1,0 +1,35 @@
+F6 step 3 -- scoring and F7 docking shortlist
+========================================================================
+molecules: 721 (train 577 / held-out scaffold split 144)
+predicted pIC50 sd 1.00 vs observed sd 1.25 -- the tree ensemble regresses
+  to the training mean, so its ranking is compressed by construction
+Pearson r (pred vs measured): train 0.975 | held-out 0.549
+Spearman r (pred vs measured, held-out): 0.528
+applicability domain, held-out molecules: 125/144 (87%)
+
+tier A potent+permeable        n=24  pIC50 8.01-9.52 (med 8.70) | MW 315-498 | TPSA 96-133 | scaffolds 19 | in-domain 24/24
+tier B potent, flagged         n=8   pIC50 8.11-8.82 (med 8.43) | MW 465-568 | TPSA 108-185 | scaffolds 8 | in-domain 8/8
+tier C moderate                n=6   pIC50 6.51-7.00 (med 6.99) | MW 336-473 | TPSA 96-116 | scaffolds 6 | in-domain 6/6
+tier D weak control            n=4   pIC50 4.71-5.10 (med 4.99) | MW 397-594 | TPSA 87-160 | scaffolds 4 | in-domain 4/4
+SHORTLIST TOTAL: 42 molecules, 34 distinct Murcko scaffolds
+
+Funnel: 1179 ChEMBL records -> 798 exact-nM -> 721 unique molecules
+        -> 56 with measured IC50 <= 10 nM -> 42 shortlisted for docking
+
+Honest notes:
+  1. All 721 candidates are already annotated with a measured MMP14 IC50,
+     so QSAR prediction is a consistency column here, NOT the ranking key.
+     Ranking by it would be circular and 'in-domain %' is vacuous for the
+     training molecules (they are their own nearest neighbour, T=1.000).
+     The model's real uses are the AD boundary, the selectivity guard and
+     screening a library that has no MMP14 data.
+  2. Tier B is kept rather than dropped: its flags concern cell penetration
+     (our WB/IF readout needs it), not binding.
+  3. Tier D is a docking negative control: if the protocol ranks a >5 uM
+     compound as a good binder, the protocol is wrong.
+  4. These are known chemistry. A hit here validates the target hypothesis;
+     it is not a novel compound claim, and must not be presented as one.
+  5. Hard cap MW <= 600 and RotB <= 12 applied to every tier. 48 of the 721
+     curated molecules exceed MW 700 because the MMP14 literature contains
+     bivalent double-hydroxamate inhibitors; they are real compounds but
+     untestable in our cell assay and unreliable to dock.

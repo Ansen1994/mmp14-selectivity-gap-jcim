@@ -1,0 +1,84 @@
+F13 -- censored-record re-check of the MMP14 selectivity audit
+========================================================================
+
+Six-cell audit (molecule x primary anti-target MMP2/MMP9/MMP13), 721
+curated MMP14 molecules, ChEMBL activity IC50 in nM, any standard_relation:
+  cells with '=' only             1122
+  cells with censored only  (> )  78
+  cells with censored only  (< )  27
+  cells with '=' and a censored   12
+
+Record counts per target (all relations, nM):
+  MMP2    =: 636  >:  31  <:  16
+  MMP9    =: 427  >:  31  <:   9
+  MMP13   =: 437  >:  25  <:  11
+  MMP1    =: 382  >: 151  <:   1
+
+COVERAGE (molecule with >=1 primary anti-target record)
+  exact IC50 only:        567 of 721 (78.6%) ; none: 154
+  censored retained:      589 of 721 (81.7%) ; none: 132 ; censored-only: 22
+  the manuscript's '142 of 721 with no anti-target record (incl. MMP1)'
+  becomes 100 with censored records retained.
+
+Molecules carrying at least one censored primary record: 197 of 721
+Shortlist molecules with at least one censored record:   12 of 42
+
+READINGS
+  threshold  : every >X or <X record counted at its threshold X
+               (pIC50 = 9 - log10(X)); '=' at its median. For '>' this is
+               the most potent anti-target value allowed by the bound
+               (conservative for a selectivity claim); for '<' it is the
+               weakest value allowed (claim-friendly).
+  strict     : '=' median; '>' contributes its upper bound on anti-target
+               potency 9 - log10(max X); any '<' record blocks a clear.
+               Claim-defensible: a compound only clears if the bound
+               alone puts every anti-target >= 10x below MMP14.
+
+SHORTLIST (n=42)
+  old (non-censored only):  MMP14 >10x = 0 ; 3-10x = 1 ; non-selective = 6 ; anti 3-10x = 9 ; anti >10x = 21 ; no data = 5
+  threshold reading:        MMP14 >10x = 0 ; 3-10x = 1 ; non-selective = 6 ; anti 3-10x = 7 ; anti >10x = 24 ; no data = 4
+  strict reading:           MMP14 >10x = 0 ; 3-10x = 1 ; non-selective = 5 ; anti 3-10x = 6 ; anti >10x = 19 ; no data = 4 ; < censored = 7
+
+Shortlist molecules that change band when censored records are counted:
+  CHEMBL75094   A_potent_cell_permeable  old=non-selective (<3x)  thr=non-selective (<3x)  strict=not clearable (< censored) | MMP2[=x6(med 0.4) <x1(min 0.4)] MMP9[=x5(med 0.2) <x1(min 0.4)] MMP13[=x4(med 1) <x1(min 0.4)] MMP1[=x7(med 8.2)]
+  CHEMBL1801422 A_potent_cell_permeable  old=anti-target 3-10x    thr=anti-target 3-10x    strict=not clearable (< censored) | MMP2[=x1(med 0.5)] MMP9[<x1(min 0.1)] MMP13[=x1(med 0.3)] MMP1[=x1(med 1000)]
+  CHEMBL1801397 A_potent_cell_permeable  old=anti-target 3-10x    thr=anti-target >10x     strict=not clearable (< censored) | MMP2[<x1(min 0.1)] MMP9[<x1(min 0.1)] MMP13[=x1(med 0.2)] MMP1[=x1(med 2600)]
+  CHEMBL1801048 A_potent_cell_permeable  old=anti-target 3-10x    thr=anti-target >10x     strict=not clearable (< censored) | MMP2[=x1(med 0.2)] MMP9[<x1(min 0.1)] MMP13[=x1(med 0.3)] MMP1[=x1(med 400)]
+  CHEMBL1801053 A_potent_cell_permeable  old=no anti-target data  thr=anti-target >10x     strict=not clearable (< censored) | MMP2[<x1(min 0.1)] MMP9[<x1(min 0.1)] MMP13[<x1(min 0.1)] MMP1[=x1(med 2500)]
+  CHEMBL1801393 B_potent_permeability_risk old=anti-target >10x     thr=anti-target >10x     strict=not clearable (< censored) | MMP2[<x1(min 0.1)] MMP9[=x1(med 0.6)] MMP13[=x1(med 0.2)] MMP1[=x1(med 4600)]
+  CHEMBL187092  C_moderate_series_walk   old=anti-target >10x     thr=anti-target >10x     strict=not clearable (< censored) | MMP2[=x3(med 5)] MMP9[=x1(med 11)] MMP13[=x3(med 1) <x1(min 10)] MMP1[=x3(med 310)]
+
+Shortlist any-clear check: threshold MMP14>10x = 0 ; strict = 0
+
+FAMILY (n=721, primary anti-targets)
+  old (non-censored only): MMP14 >10x = 4
+  threshold reading:       MMP14 >10x = 9
+  strict reading:          MMP14 >10x = 10
+  old clearers:
+    CHEMBL178590   pIC50 6.78 | old min 1.879 | thr min 1.879 | strict min 1.879 | cens: -
+    CHEMBL5402198  pIC50 6.62 | old min 1.549 | thr min 1.549 | strict min 1.549 | cens: MMP9;MMP13
+    CHEMBL5204457  pIC50 6.35 | old min 1.388 | thr min 1.388 | strict min 1.388 | cens: MMP9;MMP13
+    CHEMBL474925   pIC50 6.00 | old min 1.0 | thr min 1.0 | strict min 1.0 | cens: -
+  threshold clearers:
+    CHEMBL6024784  pIC50 8.15 | old min  | thr min 3.456 | strict min 3.456 | cens: MMP2
+    CHEMBL5961990  pIC50 7.58 | old min  | thr min 2.886 | strict min 2.886 | cens: MMP2
+    CHEMBL178590   pIC50 6.78 | old min 1.879 | thr min 1.879 | strict min 1.879 | cens: -
+    CHEMBL5402198  pIC50 6.62 | old min 1.549 | thr min 1.549 | strict min 1.549 | cens: MMP9;MMP13
+    CHEMBL5204457  pIC50 6.35 | old min 1.388 | thr min 1.388 | strict min 1.388 | cens: MMP9;MMP13
+    CHEMBL5969470  pIC50 6.26 | old min  | thr min 1.561 | strict min 1.561 | cens: MMP2
+    CHEMBL5813943  pIC50 6.08 | old min  | thr min 1.386 | strict min 1.386 | cens: MMP2
+    CHEMBL5861219  pIC50 6.01 | old min  | thr min 1.311 | strict min 1.311 | cens: MMP2
+    CHEMBL474925   pIC50 6.00 | old min 1.0 | thr min 1.0 | strict min 1.0 | cens: -
+  strict clearers:
+    CHEMBL6024784  pIC50 8.15 | old min  | thr min 3.456 | strict min 3.456 | cens: MMP2
+    CHEMBL5961990  pIC50 7.58 | old min  | thr min 2.886 | strict min 2.886 | cens: MMP2
+    CHEMBL178590   pIC50 6.78 | old min 1.879 | thr min 1.879 | strict min 1.879 | cens: -
+    CHEMBL5402198  pIC50 6.62 | old min 1.549 | thr min 1.549 | strict min 1.549 | cens: MMP9;MMP13
+    CHEMBL5204457  pIC50 6.35 | old min 1.388 | thr min 1.388 | strict min 1.388 | cens: MMP9;MMP13
+    CHEMBL5969470  pIC50 6.26 | old min  | thr min 1.561 | strict min 1.561 | cens: MMP2
+    CHEMBL5813943  pIC50 6.08 | old min  | thr min 1.386 | strict min 1.386 | cens: MMP2
+    CHEMBL5861219  pIC50 6.01 | old min  | thr min 1.311 | strict min 1.311 | cens: MMP2
+    CHEMBL474925   pIC50 6.00 | old min 1.0 | thr min 1.0 | strict min 1.0 | cens: -
+    CHEMBL5902596  pIC50 5.91 | old min  | thr min 0.865 | strict min 1.215 | cens: MMP2
+
+family threshold reading: newly in = 5 ['CHEMBL5813943', 'CHEMBL5861219', 'CHEMBL5961990', 'CHEMBL5969470', 'CHEMBL6024784'] ; leaving = 0 []

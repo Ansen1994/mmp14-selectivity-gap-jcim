@@ -1,0 +1,34 @@
+{
+ "targets": {
+  "MMP2": {
+   "chembl_id": "CHEMBL333",
+   "pref_name": "72 kDa type IV collagenase",
+   "organism": "Homo sapiens",
+   "exact_symbol": 1,
+   "n_candidates": 1
+  },
+  "MMP9": {
+   "chembl_id": "CHEMBL321",
+   "pref_name": "Matrix metalloproteinase-9",
+   "organism": "Homo sapiens",
+   "exact_symbol": 1,
+   "n_candidates": 1
+  },
+  "MMP13": {
+   "chembl_id": "CHEMBL280",
+   "pref_name": "Collagenase 3",
+   "organism": "Homo sapiens",
+   "exact_symbol": 1,
+   "n_candidates": 1
+  }
+ },
+ "mmp14": {
+  "chembl_id": "CHEMBL3869",
+  "pref_name": "Matrix metalloproteinase-14",
+  "organism": "Homo sapiens",
+  "gene_symbols": [
+   "MMP14"
+  ]
+ },
+ "provenance": "anti-targets resolved 2026-12-13 via target.json?target_components__accession= (P08253/P14780/P45452), single-component human target preferred, GENE_SYMBOL verified; MMP14 identity verified independently via UniProt P50281 xref_chembl=CHEMBL3869 after the ChEMBL search endpoint began returning HTTP 500"
+}

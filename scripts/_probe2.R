@@ -1,0 +1,11 @@
+suppressMessages({library(Seurat)})
+o <- readRDS("results/f3f4/malignant_integrated_clean.rds")
+o$patient <- sub("_[12]$","",o$orig.ident)
+g <- c("MMP14","MMP2","PLAU","COL1A1")
+expr <- as.matrix(SeuratObject::LayerData(o, assay="RNA", layer="data")[g,])
+pm <- t(sapply(g, function(x) tapply(expr[x,], o$patient, mean)))
+print(pm)
+cat("any NA:", any(is.na(pm)), "\n")
+cat("class:", class(pm), " dim:", dim(pm), "\n")
+x <- pm["MMP14", c("BC_01","BC_02","BC_03","BC_05","BC_06","BC_08","BC_09","BC_10","BC_11")]
+print(x); print(class(x)); print(any(is.na(x)))

@@ -1,0 +1,13 @@
+CTSB      CHEMBL4072     Uni=P07858  IC50=1571   Ki=1282   PDB=21   withLigand=9   yes
+CTSS      CHEMBL2954     Uni=P25774  IC50=2389   Ki=856    PDB=62   withLigand=16  yes
+MMP9      CHEMBL321      Uni=P14780  IC50=3967   Ki=2156   PDB=29   withLigand=19  yes
+PLAUR     CHEMBL4883     Uni=Q03405  IC50=78     Ki=24     PDB=13   withLigand=9   no
+FN1       CHEMBL3810     Uni=P02751  IC50=0      Ki=0      PDB=65   withLigand=12  no
+TNC       CHEMBL3712856  Uni=P24821  IC50=0      Ki=0      PDB=21   withLigand=2   no
+ADAM12    CHEMBL5030     Uni=O43184  IC50=5      Ki=0      PDB=0    withLigand=0   no
+COL1A1    CHEMBL3030     Uni=P02452  IC50=19     Ki=0      PDB=14   withLigand=6   no
+SERPINA1  CHEMBL4879431  Uni=P20848  IC50=11     Ki=0      PDB=0    withLigand=0   no
+LRP1      CHEMBL4630884  Uni=Q07954  IC50=0      Ki=0      PDB=7    withLigand=0   no
+
+written: results\f5\druggability.csv
+EXIT=0

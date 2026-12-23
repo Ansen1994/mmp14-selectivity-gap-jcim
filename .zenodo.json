@@ -1,0 +1,17 @@
+{
+  "title": "The selectivity gap for MMP14 in breast-cancer bone metastasis: a single-cell and chemical-informatics audit",
+  "description": "Analysis code and derived summary tables/figures for the MMP14 selectivity-gap audit in breast-cancer bone metastasis: single-cell discovery cohort, QSAR/ChEMBL chemical audit, S1' pocket geometry, and external bulk/single-cell validation.",
+  "creators": [
+    {"name": "Xu, Ansheng"},
+    {"name": "Chen, Cheng"},
+    {"name": "Yin, Guobing"},
+    {"name": "Luo, Jing", "orcid": "0009-0007-5465-8122"}
+  ],
+  "keywords": ["MMP14", "breast cancer", "bone metastasis", "single-cell RNA-seq", "QSAR", "selectivity", "ChEMBL"],
+  "license": "MIT",
+  "upload_type": "software",
+  "access_right": "open",
+  "version": "1.0.0",
+  "publication_date": "2026-12-23",
+  "language": "eng"
+}

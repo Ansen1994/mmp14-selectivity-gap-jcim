@@ -1,0 +1,69 @@
+During startup - Warning messages:
+1: Setting LC_COLLATE=C.UTF-8 failed 
+2: Setting LC_CTYPE=C.UTF-8 failed 
+3: Setting LC_MONETARY=C.UTF-8 failed 
+4: Setting LC_TIME=C.UTF-8 failed 
+Warning messages:
+1: package 'Seurat' was built under R version 4.4.3 
+2: package 'SeuratObject' was built under R version 4.4.3 
+3: package 'sp' was built under R version 4.4.3 
+4: package 'dplyr' was built under R version 4.4.3 
+   cluster   n n_samples top_sample top_sample_frac epithelial breast
+1        0 966         6    BC_09_1            0.57      1.128 1.6434
+2        1 905         3    BC_08_2            0.53      0.993 0.1974
+3        2 578         2    BC_08_1            0.51      1.213 0.2150
+4        3 527         7    BC_09_1            0.53      1.472 1.6066
+5        4 284         3    BC_12_1            0.65      0.767 0.9813
+6        5 281         6    BC_11_1            0.56      0.899 0.2093
+7        6 250        10    BC_08_2            0.26      1.346 0.5855
+8        7 200        11    BC_09_1            0.26      0.824 0.8614
+9        8 192         7    BC_08_2            0.49      1.127 0.3232
+10       9 159        12    BC_03_1            0.25      0.670 0.6152
+11      10 151        10    BC_09_1            0.28      0.975 0.8847
+12      11 121         1    BC_03_1            1.00      0.113 0.0465
+13      12  66         1    BC_05_1            1.00      1.759 1.0852
+14      13  43         9    BC_05_1            0.26      0.821 0.6629
+15      14  37         2    BC_01_1            0.97      0.972 1.6912
+16      15  30        10    BC_03_1            0.60      0.275 0.2997
+17      16  22         3    BC_10_1            0.77      0.849 0.1173
+18      17  21         1    BC_04_1            1.00      1.506 0.5159
+      lineage    verdict mixed
+1  epithelial epithelial      
+2  epithelial epithelial      
+3  epithelial epithelial      
+4  epithelial epithelial      
+5  epithelial epithelial      
+6  epithelial epithelial      
+7  epithelial epithelial      
+8  epithelial epithelial   \346\230\257
+9  epithelial epithelial      
+10 epithelial epithelial   \346\230\257
+11 epithelial epithelial      
+12  erythroid     reject      
+13 epithelial epithelial      
+14 fibroblast     reject      
+15 epithelial epithelial   \346\230\257
+16        pdc     reject      
+17 epithelial epithelial      
+18 epithelial epithelial      
+
+keeping 15 clusters, 4639 of 4833 cells
+saved malignant_integrated_clean.rds: 4639 cells
+  sample n_integrated n_after_audit keep_frac
+ BC_01_1           45            45      1.00
+ BC_02_1          210           207      0.99
+ BC_03_1          218            79      0.36
+ BC_04_1           29            28      0.97
+ BC_05_1          255           244      0.96
+ BC_06_1          403           401      1.00
+ BC_08_1          970           965      0.99
+ BC_08_2         1000           993      0.99
+ BC_09_1         1006           995      0.99
+ BC_10_1          129           126      0.98
+ BC_11_1          304           295      0.97
+ BC_12_1          264           261      0.99
+
+BC_01_1 BC_02_1 BC_03_1 BC_04_1 BC_05_1 BC_06_1 BC_08_1 BC_08_2 BC_09_1 BC_10_1 
+     45     207      79      28     244     401     965     993     995     126 
+BC_11_1 BC_12_1 
+    295     261 

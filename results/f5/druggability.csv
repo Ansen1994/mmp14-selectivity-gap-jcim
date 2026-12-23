@@ -1,0 +1,11 @@
+﻿gene,chembl_target,target_name,uniprot,n_IC50,n_Ki,n_pdb,n_pdb_druglike_ligand,ligand_examples,pass_chemal_filter
+CTSB,CHEMBL4072,Cathepsin B,P07858,1571,1282,21,9,1CSB;1GMY;2IPP;6AY2;8B4T;8B5F,yes
+CTSS,CHEMBL2954,Cathepsin S,P25774,2389,856,62,16,1MS6;1NPZ;1NQC;2FQ9;2FRA;2FRQ,yes
+MMP9,CHEMBL321,Matrix metalloproteinase-9,P14780,3967,2156,29,19,1GKC;1GKD;2OVX;2OVZ;2OW0;2OW1,yes
+PLAUR,CHEMBL4883,Urokinase plasminogen activator surface receptor,Q03405,78,24,13,9,1YWH;3BT2;3U74;4K24;7E17;9YC5,no
+FN1,CHEMBL3810,Fibronectin,P02751,0,0,65,12,1E88;1E8B;2FN2;3EJH;3GXE;3M7P,no
+TNC,CHEMBL3712856,Tenascin,P24821,0,0,21,2,9NIG;9NIH,no
+ADAM12,CHEMBL5030,Disintegrin and metalloproteinase domain-containing protein 12,O43184,5,0,0,0,,no
+COL1A1,CHEMBL3030,Collagen alpha-1(I) chain,P02452,19,0,14,6,3EJH;3GXE;5OU8;5OU9;7E7B;7E7D,no
+SERPINA1,CHEMBL4879431,Alpha-1-antitrypsin-related protein,P20848,11,0,0,0,,no
+LRP1,CHEMBL4630884,Prolow-density lipoprotein receptor-related protein 1,Q07954,0,0,7,0,,no

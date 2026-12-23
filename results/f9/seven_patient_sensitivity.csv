@@ -1,0 +1,3 @@
+set,n_patients,n_yes,n_no,n_perm,abs_diff,diff_lo,diff_hi,cliff,cliff_lo,cliff_hi,p_exact
+nine-patient primary,9,4,5,126,0.1302,0.0376,0.2168,0.8,0.2,1.0,0.0238
+"seven-patient (minus BC_01, BC_11)",7,3,4,35,0.0874,0.0007,0.1516,0.667,0.0,1.0,0.0857

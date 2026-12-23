@@ -1,0 +1,34 @@
+F8-b  how to read GSE20685: three checks
+========================================================================
+event_death and event_metastasis identical: FALSE
+discordant patients: 22
+
+
+Spearman r(invasion_ecm, proliferation) = -0.080
+Spearman r(invasion_ecm, hypoxia)       = 0.238
+
+Incremental Cox models (HR per 1 SD):
+--- os_event ---
+  inv only                   z_invasion_ecm     HR  1.36 (1.07-1.73) p=0.0132
+  inv + prolif               z_invasion_ecm     HR  1.42 (1.10-1.82) p=0.00661
+  inv + prolif               z_proliferation    HR  1.28 (1.03-1.60) p=0.0286
+  inv + prolif + age/stage   z_invasion_ecm     HR  1.42 (1.10-1.83) p=0.00615
+  inv + prolif + age/stage   z_proliferation    HR  1.27 (1.01-1.59) p=0.0371
+  prolif only                z_proliferation    HR  1.23 (0.99-1.52) p=0.0639
+  prolif + age/stage         z_proliferation    HR  1.22 (0.98-1.51) p=0.0772
+--- mfs_event ---
+  inv only                   z_invasion_ecm     HR  1.32 (1.03-1.68) p=0.0261
+  inv + prolif               z_invasion_ecm     HR  1.36 (1.06-1.75) p=0.0161
+  inv + prolif               z_proliferation    HR  1.22 (0.98-1.52) p=0.0806
+  inv + prolif + age/stage   z_invasion_ecm     HR  1.37 (1.07-1.76) p=0.0133
+  inv + prolif + age/stage   z_proliferation    HR  1.19 (0.96-1.49) p=0.119
+  prolif only                z_proliferation    HR  1.17 (0.95-1.45) p=0.145
+  prolif + age/stage         z_proliferation    HR  1.15 (0.93-1.43) p=0.199
+
+LRT invasion added to proliferation+stage (OS): p = 0.0045 (df 1)
+
+Decision rule fixed BEFORE this run:
+  invasion_ecm is an independent axis only if it stays significant
+  after proliferation and stage enter the model AND the LRT p < 0.05.
+  Otherwise it is a proliferation/stage proxy and the F4 programme
+  must be reported as descriptive, not prognostic.

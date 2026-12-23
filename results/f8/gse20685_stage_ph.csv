@@ -1,0 +1,17 @@
+"endpoint","variable","p_zph","n","nevent"
+"os_event","p_invasion_ecm",0.333156828984969,327,83
+"os_event","p_emt",0.352182638841621,327,83
+"os_event","p_osteomimicry",0.0927265467836315,327,83
+"os_event","p_proliferation",0.130766165704608,327,83
+"os_event","p_hypoxia",0.708273748260662,327,83
+"os_event","p_ifn_response",0.134231164099301,327,83
+"os_event","p_basal_stem",0.248131039027413,327,83
+"os_event","z_MMP14",0.791461771394093,327,83
+"mfs_event","p_invasion_ecm",0.50934684761054,327,83
+"mfs_event","p_emt",0.571540980620369,327,83
+"mfs_event","p_osteomimicry",0.594178606858299,327,83
+"mfs_event","p_proliferation",0.192009576619808,327,83
+"mfs_event","p_hypoxia",0.221787133691234,327,83
+"mfs_event","p_ifn_response",0.472979843856561,327,83
+"mfs_event","p_basal_stem",0.819689683159814,327,83
+"mfs_event","z_MMP14",0.11567200600938,327,83

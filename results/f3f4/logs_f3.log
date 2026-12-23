@@ -1,0 +1,125 @@
+During startup - Warning messages:
+1: Setting LC_COLLATE=C.UTF-8 failed 
+2: Setting LC_CTYPE=C.UTF-8 failed 
+3: Setting LC_MONETARY=C.UTF-8 failed 
+4: Setting LC_TIME=C.UTF-8 failed 
+Warning messages:
+1: package 'Seurat' was built under R version 4.4.3 
+2: package 'SeuratObject' was built under R version 4.4.3 
+3: package 'sp' was built under R version 4.4.3 
+4: package 'dplyr' was built under R version 4.4.3 
+5: package 'harmony' was built under R version 4.4.3 
+WARNING: BC_01_1 has no type column - lineage not verified for its calls
+BC_01_1 : malignant cells = 45 
+BC_02_1 : malignant cells = 210 
+BC_03_1 : malignant cells = 218 
+BC_04_1 : malignant cells = 29 
+BC_05_1 : malignant cells = 255 
+BC_06_1 : malignant cells = 403 
+BC_07_1 : excluded (no epithelial cluster)
+BC_08_1 : malignant cells = 970 
+BC_08_2 : malignant cells = 1000 
+BC_09_1 : malignant cells = 1006 
+BC_10_1 : malignant cells = 129 
+WARNING: BC_11_1 has no type column - lineage not verified for its calls
+BC_11_1 : malignant cells = 304 
+BC_12_1 : malignant cells = 264 
+            tag n_cells_total n_malignant frac_malignant
+BC_02_1 BC_02_1           617         210     0.34035656
+BC_09_1 BC_09_1          5016        1006     0.20055821
+BC_08_2 BC_08_2          5000        1000     0.20000000
+BC_08_1 BC_08_1          5086         970     0.19071962
+BC_05_1 BC_05_1          1386         255     0.18398268
+BC_11_1 BC_11_1          1980         304     0.15353535
+BC_10_1 BC_10_1          1204         129     0.10714286
+BC_12_1 BC_12_1          2734         264     0.09656181
+BC_06_1 BC_06_1          7266         403     0.05546380
+BC_01_1 BC_01_1           894          45     0.05033557
+BC_03_1 BC_03_1          5724         218     0.03808526
+BC_04_1 BC_04_1          2243          29     0.01292911
+Warning: Some cell names are duplicated across objects provided. Renaming to enforce unique cell names.
+
+merged cells: 4833 
+Warning message:
+The `slot` argument of `GetAssayData()` is deprecated as of SeuratObject 5.0.0.
+i Please use the `layer` argument instead.
+i The deprecated feature was likely used in the Seurat package.
+  Please report the issue at <https://github.com/satijalab/seurat/issues>. 
+Warning message:
+package 'future' was built under R version 4.4.3 
+Warning: The default method for RunUMAP has changed from calling Python UMAP via reticulate to the R-native UWOT using the cosine metric
+To use Python UMAP via reticulate, set umap.method to 'umap-learn' and metric to 'correlation'
+This message will be shown once per session
+clusters: 18 
+         
+            0   1   2   3   4   5   6   7   8   9  10  11  12  13  14  15  16
+  BC_01_1   4   0   0   4   0   0   0   0   0   1   0   0   0   0  36   0   0
+  BC_02_1 110   0   0  48   0   0   8  15   3   3  19   0   0   2   1   1   0
+  BC_03_1   0   0   0   4   0   0   3  15   0  39  18 121   0   0   0  18   0
+  BC_04_1   2   0   0   2   0   0   0   1   0   1   1   0   0   0   0   1   0
+  BC_05_1  73   0   0  76   0   0  18   8   0   3   0   0  66  11   0   0   0
+  BC_06_1 226   1   0 112   0   2  16  19   5   4  16   0   0   1   0   1   0
+  BC_08_1   0 426 292   0   0  27  65  21  79  30  25   0   0   4   0   1   0
+  BC_08_2   0 478 286   0   0  26  66  14  94  25   4   0   0   5   0   2   0
+  BC_09_1 551   0   0 281   0   0  32  51   6  32  42   0   0   9   0   2   0
+  BC_10_1   0   0   0   0  51  35   6   4   1   4   8   0   0   2   0   1  17
+  BC_11_1   0   0   0   0  49 157  26  30   4   8  17   0   0   8   0   1   4
+  BC_12_1   0   0   0   0 184  34  10  22   0   9   1   0   0   1   0   2   1
+         
+           17
+  BC_01_1   0
+  BC_02_1   0
+  BC_03_1   0
+  BC_04_1  21
+  BC_05_1   0
+  BC_06_1   0
+  BC_08_1   0
+  BC_08_2   0
+  BC_09_1   0
+  BC_10_1   0
+  BC_11_1   0
+  BC_12_1   0
+Warning message:
+`PackageCheck()` was deprecated in SeuratObject 5.0.0.
+i Please use `rlang::check_installed()` instead.
+i The deprecated feature was likely used in the Seurat package.
+  Please report the issue at <https://github.com/satijalab/seurat/issues>. 
+
+[cluster 0 ] AC011246.1, BRINP2, PGR, MPPED1, FAM155A, SOX5, RGS7, LRP1B, LINC01644, POTEC, SCN2A, AC019197.1, SLC38A11, FGF10-AS1, NRG1 
+
+[cluster 1 ] GABRB1, PTCHD1-AS, BRINP3, MEOX2, AL354771.1, AL583785.1, TARID, CACNA1E, AL445250.1, PTCHD4, AL158828.1, LINC01950, IGSF5, LINC02398, AC008945.2 
+
+[cluster 2 ] FOLR1, KRT81, AL133516.1, CPA4, SYCE1L, SFRP1, ZIC1, MGP, TUBB2B, ACTG2, TTYH1, ROPN1B, CRABP1, S100A1, AGT 
+
+[cluster 3 ] PVALB, SCGB1D2, MT1G, PLAAT2, PLAAT4, IFITM2, AP003498.2, CRIP1, PIP, CEACAM5, SCGB2A2, ECM1, BST2, ADIRF, IGFBP5 
+
+[cluster 4 ] ENSG00000232855, ENSG00000226965, ENSG00000286208, CYP4Z2P, ENSG00000289228, ENSG00000262801, ENSG00000267009, ENSG00000250195, ELAPOR1, ENSG00000225689, ENSG00000290801, ENSG00000231482, ENSG00000253116, ENSG00000274767, TM4SF18-AS1 
+
+[cluster 5 ] FLRT2, HTR7, ENSG00000276850, ENSG00000285835, LINC00923, ENSG00000287023, ENSG00000240086, COL17A1, ENSG00000225087, KRT16, HMGA2, TLL1, ENSG00000254115, DENND2B, ENSG00000286133 
+
+[cluster 6 ] SLPI, WFDC2, LGALS3, RPS5, KRT81, CRYAB, MESP1, KRT15, MB, S100A1, GAPDH, RPL8, RPS12, JOSD2, RHOV 
+
+[cluster 7 ] THEMIS, ZNF831, ITK, IL7R, CD2, PYHIN1, CD3D, CD3G, CD96, GIMAP7, TNFSF8, SCML4, TIGIT, GPR174, LCK 
+
+[cluster 8 ] APOE, RBP7, TM4SF4, FOLR1, TMSB15A, SCGB2A1, S100A1, MGP, SYCE1L, TTYH1, SOD3, CRYAB, PCAT6, SNHG29, HIST3H2A 
+
+[cluster 9 ] AC093895.1, S100Z, FPR3, P2RY13, FPR1, ATP8B4, CD86, NLRP3, MSR1, OLR1, VCAN, MNDA, CXorf21, SLC8A1, CCL3L1 
+
+[cluster 10 ] HJURP, CEP55, CDCA3, NEK2, PBK, TOP2A, ASPM, DLGAP5, UBE2C, HMMR, CDC20, TPX2, DEPDC1, BUB1, TROAP 
+
+[cluster 11 ] SPTA1, AC005871.2, AL031123.4, MGAT3, AC123912.4, RHAG, KLF1, AHSP, HBD, COL6A5, HBB, HBQ1, ICAM4, CYTL1, TAL1 
+
+[cluster 12 ] LINC01445, CPA6, LINC02378, EPHA6, AC022874.1, OR4E2, AC091074.2, AC091074.3, APOBEC3A, VSTM2A-OT1, AC048352.1, LUZP2, SCN1A, AJ006995.1, LINC01499 
+
+[cluster 13 ] IBSP, LUM, COL1A1, C11orf96, COL3A1, DCN, CARMN, PRRX1, PDGFRB, RUNX1T1, SHOX2, COL11A1, COL1A2, DLX5, FAP 
+
+[cluster 14 ] LRRC53, NSG2, NELL1, SEZ6L, CHGB, SRRM4, AC069061.2, ERICH3, AL442636.1, LINC02109, VCX3A, CHGA, CPB1, AC008825.1, CSMD3 
+
+[cluster 15 ] LILRA4, AC097375.1, PTCRA, AC011893.1, LINC01478, CLEC4C, LINC02132, SCT, LINC02812, SLC12A3, TIFAB, TCL1A, SPIB, DNASE1L3, LINC00996 
+
+[cluster 16 ] ENSG00000248359, ENSG00000288692, ENSG00000287923, ENSG00000250049, ENSG00000249001, ENSG00000235726, ENSG00000248268, ENSG00000289349, MED15P9, LINC02882, ENSG00000237713, ENSG00000236283, ENSG00000249335, HOXD11, ENSG00000266846 
+
+[cluster 17 ] FGF3, AC126177.3, AC016987.1, PYDC1, AC022031.2, AL391152.1, AC021504.1, AC091646.1, AC011586.2, TRPA1, LINC00491, AC100793.2, ARPIN, AL157702.2, PDZRN4 
+
+F3 done: 4833 cells, 18 clusters
+EXIT=0

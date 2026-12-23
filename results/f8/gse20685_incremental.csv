@@ -1,0 +1,15 @@
+"endpoint","model","term","HR","lo","hi","p","n","events"
+"os_event","inv only","z_invasion_ecm",1.359,1.066,1.731,0.0132,327,83
+"os_event","inv + prolif","z_invasion_ecm",1.418,1.102,1.825,0.00661,327,83
+"os_event","inv + prolif","z_proliferation",1.283,1.026,1.603,0.0286,327,83
+"os_event","inv + prolif + age/stage","z_invasion_ecm",1.422,1.105,1.828,0.00615,327,83
+"os_event","inv + prolif + age/stage","z_proliferation",1.27,1.014,1.59,0.0371,327,83
+"os_event","prolif only","z_proliferation",1.225,0.988,1.518,0.0639,327,83
+"os_event","prolif + age/stage","z_proliferation",1.216,0.979,1.509,0.0772,327,83
+"mfs_event","inv only","z_invasion_ecm",1.317,1.033,1.679,0.0261,327,83
+"mfs_event","inv + prolif","z_invasion_ecm",1.36,1.059,1.748,0.0161,327,83
+"mfs_event","inv + prolif","z_proliferation",1.219,0.976,1.522,0.0806,327,83
+"mfs_event","inv + prolif + age/stage","z_invasion_ecm",1.37,1.068,1.757,0.0133,327,83
+"mfs_event","inv + prolif + age/stage","z_proliferation",1.193,0.956,1.489,0.119,327,83
+"mfs_event","prolif only","z_proliferation",1.173,0.946,1.454,0.145,327,83
+"mfs_event","prolif + age/stage","z_proliferation",1.151,0.929,1.426,0.199,327,83

@@ -1,0 +1,722 @@
+﻿chembl_id,pIC50_MMP14,in_shortlist,old_min_delta,old_band,new_min_delta_threshold,new_band_threshold,new_min_delta_strict,new_band_strict,n_primary_old,n_primary_threshold,censored_cells
+CHEMBL75094,9.523,yes,-0.176,non-selective (<3x),-0.119,non-selective (<3x),,not clearable (< censored),3,3,MMP2;MMP9;MMP13
+CHEMBL471537,9.495,,-0.426,anti-target 3-10x,-0.426,anti-target 3-10x,-0.426,anti-target 3-10x,3,3,
+CHEMBL473539,9.482,yes,-1.041,anti-target >10x,-1.041,anti-target >10x,-1.041,anti-target >10x,3,3,
+CHEMBL1801422,9.137,yes,-0.386,anti-target 3-10x,-0.863,anti-target 3-10x,-0.386,not clearable (< censored),2,3,MMP9
+CHEMBL1092104,9.046,yes,0.087,non-selective (<3x),0.087,non-selective (<3x),0.087,non-selective (<3x),2,2,
+CHEMBL440498,8.959,yes,-1.579,anti-target >10x,-1.579,anti-target >10x,-1.579,anti-target >10x,3,3,
+CHEMBL1766900,8.921,yes,,no anti-target data,,no anti-target data,,no anti-target data,0,0,MMP1
+CHEMBL1766899,8.886,yes,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL1801397,8.876,yes,-0.823,anti-target 3-10x,-1.124,anti-target >10x,-0.823,not clearable (< censored),1,3,MMP2;MMP9
+CHEMBL263750,8.824,yes,0.103,non-selective (<3x),0.103,non-selective (<3x),0.103,non-selective (<3x),1,1,
+CHEMBL1801048,8.767,yes,-0.932,anti-target 3-10x,-1.233,anti-target >10x,-0.932,not clearable (< censored),2,3,MMP9
+CHEMBL279785,8.74,yes,0.018,non-selective (<3x),0.018,non-selective (<3x),0.018,non-selective (<3x),3,3,
+CHEMBL16520,8.721,yes,0.59,MMP14 3-10x,0.59,MMP14 3-10x,0.59,MMP14 3-10x,2,2,
+CHEMBL20154,8.721,yes,-0.747,anti-target 3-10x,-0.747,anti-target 3-10x,-0.747,anti-target 3-10x,2,2,
+CHEMBL279078,8.682,yes,-0.841,anti-target 3-10x,-0.841,anti-target 3-10x,-0.841,anti-target 3-10x,2,2,
+CHEMBL234530,8.678,yes,-0.615,anti-target 3-10x,-0.615,anti-target 3-10x,-0.615,anti-target 3-10x,2,2,
+CHEMBL281371,8.638,yes,0.337,non-selective (<3x),0.337,non-selective (<3x),0.337,non-selective (<3x),2,2,
+CHEMBL20043,8.602,yes,0.049,non-selective (<3x),0.049,non-selective (<3x),0.049,non-selective (<3x),1,1,
+CHEMBL367133,8.523,yes,-0.745,anti-target 3-10x,-0.745,anti-target 3-10x,-0.745,anti-target 3-10x,1,1,
+CHEMBL5205063,8.523,,-0.477,anti-target 3-10x,-0.477,anti-target 3-10x,-0.477,anti-target 3-10x,3,3,
+CHEMBL1801057,8.509,yes,-1.19,anti-target >10x,-1.19,anti-target >10x,-1.19,anti-target >10x,3,3,
+CHEMBL1078281,8.469,,-0.0,non-selective (<3x),-0.0,non-selective (<3x),-0.0,non-selective (<3x),2,2,
+CHEMBL1801053,8.44,yes,,no anti-target data,-1.56,anti-target >10x,,not clearable (< censored),0,3,MMP2;MMP9;MMP13
+CHEMBL1801393,8.432,yes,-1.267,anti-target >10x,-1.568,anti-target >10x,-1.267,not clearable (< censored),2,3,MMP2
+CHEMBL279786,8.43,yes,-0.744,anti-target 3-10x,-0.744,anti-target 3-10x,-0.744,anti-target 3-10x,3,3,
+CHEMBL3932562,8.42,yes,-3.075,anti-target >10x,-3.075,anti-target >10x,-3.075,anti-target >10x,3,3,
+CHEMBL515980,8.409,yes,-1.073,anti-target >10x,-1.073,anti-target >10x,-1.073,anti-target >10x,3,3,
+CHEMBL3617407,8.409,yes,-1.312,anti-target >10x,-1.312,anti-target >10x,-1.312,anti-target >10x,3,3,
+CHEMBL1801421,8.398,yes,-1.301,anti-target >10x,-1.301,anti-target >10x,-1.301,anti-target >10x,3,3,
+CHEMBL198778,8.398,yes,-2.0,anti-target >10x,-2.0,anti-target >10x,-2.0,anti-target >10x,2,2,
+CHEMBL1801431,8.387,,-1.312,anti-target >10x,-1.613,anti-target >10x,-1.312,not clearable (< censored),2,3,MMP13
+CHEMBL1089843,8.367,,-0.089,non-selective (<3x),-0.089,non-selective (<3x),-0.089,non-selective (<3x),2,2,
+CHEMBL1801045,8.347,,-1.176,anti-target >10x,-1.176,anti-target >10x,-1.176,anti-target >10x,3,3,
+CHEMBL1801430,8.337,,-1.663,anti-target >10x,-1.663,anti-target >10x,-1.663,not clearable (< censored),2,3,MMP2;MMP9
+CHEMBL1957606,8.301,yes,-1.0,anti-target >10x,-1.0,anti-target >10x,-1.0,anti-target >10x,2,2,
+CHEMBL3889936,8.268,,-2.025,anti-target >10x,-2.025,anti-target >10x,-2.025,anti-target >10x,3,3,
+CHEMBL1801046,8.252,,-1.572,anti-target >10x,-1.748,anti-target >10x,-1.572,not clearable (< censored),2,3,MMP2
+CHEMBL1801412,8.168,yes,-1.832,anti-target >10x,-1.832,anti-target >10x,-1.832,anti-target >10x,3,3,
+CHEMBL79433,8.155,,-0.845,anti-target 3-10x,-0.845,anti-target 3-10x,-0.845,anti-target 3-10x,3,3,
+CHEMBL4584813,8.155,,-0.523,anti-target 3-10x,-0.523,anti-target 3-10x,-0.523,anti-target 3-10x,2,2,
+CHEMBL5859458,8.155,,-0.097,non-selective (<3x),-0.097,non-selective (<3x),-0.097,non-selective (<3x),2,2,
+CHEMBL6024784,8.155,,,no anti-target data,3.456,MMP14 >10x,3.456,MMP14 >10x,0,1,MMP2
+CHEMBL1801399,8.149,,,no anti-target data,-1.851,anti-target >10x,,not clearable (< censored),0,3,MMP2;MMP9;MMP13;MMP1
+CHEMBL111856,8.131,,-0.994,anti-target 3-10x,-0.994,anti-target 3-10x,-0.994,anti-target 3-10x,3,3,
+CHEMBL1800089,8.131,,-1.869,anti-target >10x,-1.869,anti-target >10x,-1.869,anti-target >10x,3,3,MMP1
+CHEMBL1683445,8.119,,0.0,non-selective (<3x),0.0,non-selective (<3x),0.0,non-selective (<3x),1,1,
+CHEMBL362651,8.114,yes,-1.274,anti-target >10x,-1.274,anti-target >10x,-1.274,anti-target >10x,2,2,MMP1
+CHEMBL5177819,8.114,,-1.274,anti-target >10x,-1.274,anti-target >10x,-1.274,anti-target >10x,2,2,MMP1
+CHEMBL1766904,8.097,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL5199189,8.086,,-1.437,anti-target >10x,-1.437,anti-target >10x,-1.437,anti-target >10x,3,3,MMP1
+CHEMBL19611,8.078,yes,-1.223,anti-target >10x,-1.223,anti-target >10x,-1.223,anti-target >10x,3,3,
+CHEMBL432842,8.071,,-0.424,anti-target 3-10x,-0.424,anti-target 3-10x,-0.424,anti-target 3-10x,2,2,
+CHEMBL1801396,8.046,,-1.954,anti-target >10x,-1.954,anti-target >10x,-1.954,anti-target >10x,3,3,
+CHEMBL1801394,8.022,,-1.978,anti-target >10x,-1.978,anti-target >10x,-1.978,not clearable (< censored),1,3,MMP2;MMP13
+CHEMBL179288,8.009,yes,-1.088,anti-target >10x,-1.088,anti-target >10x,-1.088,anti-target >10x,3,3,
+CHEMBL95237,8.0,,-0.461,anti-target 3-10x,-0.461,anti-target 3-10x,-0.461,anti-target 3-10x,2,2,
+CHEMBL1801049,7.979,,-2.021,anti-target >10x,-2.021,anti-target >10x,-2.021,not clearable (< censored),1,3,MMP2;MMP9
+CHEMBL1801052,7.975,,-1.724,anti-target >10x,-2.025,anti-target >10x,-1.724,not clearable (< censored),1,3,MMP2;MMP13
+CHEMBL183848,7.959,,-1.256,anti-target >10x,-1.256,anti-target >10x,-1.256,anti-target >10x,1,1,
+CHEMBL227484,7.959,,-0.68,anti-target 3-10x,-0.68,anti-target 3-10x,-0.68,anti-target 3-10x,3,3,
+CHEMBL227824,7.959,,-1.45,anti-target >10x,-1.45,anti-target >10x,-1.45,anti-target >10x,3,3,
+CHEMBL1683443,7.959,,-0.0,non-selective (<3x),-0.0,non-selective (<3x),-0.0,non-selective (<3x),1,1,MMP1
+CHEMBL5182207,7.959,,-2.301,anti-target >10x,-2.301,anti-target >10x,-2.301,anti-target >10x,3,3,MMP1
+CHEMBL210133,7.921,,-0.588,anti-target 3-10x,-0.588,anti-target 3-10x,-0.588,anti-target 3-10x,2,2,
+CHEMBL19932,7.886,,-1.16,anti-target >10x,-1.16,anti-target >10x,-1.16,anti-target >10x,1,1,
+CHEMBL311932,7.886,,-0.398,anti-target 3-10x,-0.398,anti-target 3-10x,-0.398,anti-target 3-10x,3,3,
+CHEMBL1771212,7.886,,-1.836,anti-target >10x,-2.114,anti-target >10x,-1.836,not clearable (< censored),1,3,MMP2;MMP13;MMP1
+CHEMBL1801417,7.876,,-2.124,anti-target >10x,-2.124,anti-target >10x,-2.124,anti-target >10x,3,3,
+CHEMBL472899,7.854,,-1.067,anti-target >10x,-1.067,anti-target >10x,-1.067,anti-target >10x,3,3,
+CHEMBL4518217,7.854,,-0.032,non-selective (<3x),-0.032,non-selective (<3x),-0.032,non-selective (<3x),2,2,
+CHEMBL1801420,7.827,,-1.872,anti-target >10x,-1.872,anti-target >10x,-1.872,anti-target >10x,3,3,
+CHEMBL252067,7.8,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL183146,7.796,,-0.713,anti-target 3-10x,-0.713,anti-target 3-10x,-0.713,anti-target 3-10x,1,1,
+CHEMBL1090284,7.796,,-0.347,anti-target 3-10x,-0.347,anti-target 3-10x,-0.347,anti-target 3-10x,2,2,
+CHEMBL1766903,7.77,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL433426,7.755,,-1.944,anti-target >10x,-1.944,anti-target >10x,-1.944,anti-target >10x,2,2,
+CHEMBL183713,7.745,,-1.278,anti-target >10x,-1.278,anti-target >10x,-1.278,anti-target >10x,1,1,
+CHEMBL183216,7.745,,-1.109,anti-target >10x,-1.109,anti-target >10x,-1.109,anti-target >10x,1,1,
+CHEMBL252267,7.74,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL182894,7.721,,-1.339,anti-target >10x,-1.339,anti-target >10x,-1.339,anti-target >10x,1,1,
+CHEMBL1082381,7.721,,-1.76,anti-target >10x,-1.76,anti-target >10x,-1.76,not clearable (< censored),3,3,MMP13;MMP1
+CHEMBL1078279,7.721,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL403648,7.72,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL279964,7.714,,-0.139,non-selective (<3x),-0.139,non-selective (<3x),-0.139,non-selective (<3x),2,2,
+CHEMBL1801050,7.699,,-2.301,anti-target >10x,-2.301,anti-target >10x,-2.301,anti-target >10x,3,3,
+CHEMBL181819,7.658,,-0.851,anti-target 3-10x,-0.851,anti-target 3-10x,-0.851,anti-target 3-10x,1,1,
+CHEMBL252269,7.64,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL222002,7.64,,-1.582,anti-target >10x,-1.582,anti-target >10x,-1.582,anti-target >10x,1,1,
+CHEMBL514138,7.638,,-0.529,anti-target 3-10x,-0.529,anti-target 3-10x,-0.529,anti-target 3-10x,3,3,
+CHEMBL360916,7.638,,-1.422,anti-target >10x,-1.422,anti-target >10x,-1.422,anti-target >10x,1,1,
+CHEMBL369524,7.638,,-1.039,anti-target >10x,-1.039,anti-target >10x,-1.039,anti-target >10x,1,1,
+CHEMBL115653,7.638,,-0.818,anti-target 3-10x,-0.818,anti-target 3-10x,-0.818,anti-target 3-10x,3,3,
+CHEMBL3617404,7.638,,-2.248,anti-target >10x,-2.248,anti-target >10x,-2.248,anti-target >10x,3,3,
+CHEMBL3900422,7.638,,-2.158,anti-target >10x,-2.158,anti-target >10x,-2.158,anti-target >10x,2,2,
+CHEMBL267178,7.638,,-0.371,anti-target 3-10x,-0.371,anti-target 3-10x,-0.371,anti-target 3-10x,3,3,
+CHEMBL1801051,7.62,,-1.477,anti-target >10x,-1.477,anti-target >10x,-1.477,anti-target >10x,3,3,MMP1
+CHEMBL2337697,7.62,,-1.747,anti-target >10x,-1.747,anti-target >10x,-1.747,anti-target >10x,2,2,
+CHEMBL1801398,7.604,,-2.141,anti-target >10x,-2.396,anti-target >10x,-2.141,not clearable (< censored),2,3,MMP2;MMP1
+CHEMBL1766905,7.602,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL3617405,7.602,,-2.0,anti-target >10x,-2.0,anti-target >10x,-2.0,anti-target >10x,3,3,
+CHEMBL1801416,7.588,,-1.934,anti-target >10x,-1.934,anti-target >10x,-1.934,anti-target >10x,2,2,
+CHEMBL227501,7.585,,-0.239,non-selective (<3x),-0.239,non-selective (<3x),-0.239,non-selective (<3x),3,3,
+CHEMBL5831615,7.585,,-0.089,non-selective (<3x),-0.089,non-selective (<3x),-0.089,non-selective (<3x),1,2,MMP2
+CHEMBL5961990,7.585,,,no anti-target data,2.886,MMP14 >10x,2.886,MMP14 >10x,0,1,MMP2
+CHEMBL359519,7.569,,-0.819,anti-target 3-10x,-0.819,anti-target 3-10x,-0.819,anti-target 3-10x,1,1,
+CHEMBL1088878,7.538,,-0.348,anti-target 3-10x,-0.348,anti-target 3-10x,-0.348,anti-target 3-10x,2,2,
+CHEMBL5802716,7.509,,0.299,non-selective (<3x),0.299,non-selective (<3x),0.299,non-selective (<3x),1,1,
+CHEMBL374377,7.495,,-0.391,anti-target 3-10x,-0.391,anti-target 3-10x,-0.391,anti-target 3-10x,3,3,
+CHEMBL573715,7.481,,-1.615,anti-target >10x,-1.615,anti-target >10x,-1.615,anti-target >10x,3,3,
+CHEMBL358539,7.468,,-0.327,anti-target 3-10x,-0.327,anti-target 3-10x,-0.327,anti-target 3-10x,2,2,
+CHEMBL1090647,7.468,,-1.686,anti-target >10x,-1.686,anti-target >10x,-1.686,anti-target >10x,2,2,
+CHEMBL182582,7.444,,-1.326,anti-target >10x,-1.326,anti-target >10x,-1.326,anti-target >10x,1,1,
+CHEMBL403649,7.44,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL147881,7.409,,-0.211,non-selective (<3x),-0.211,non-selective (<3x),-0.211,non-selective (<3x),2,2,
+CHEMBL76222,7.398,,-0.204,non-selective (<3x),-0.204,non-selective (<3x),-0.204,non-selective (<3x),2,2,
+CHEMBL3617402,7.387,,-2.094,anti-target >10x,-2.094,anti-target >10x,-2.094,anti-target >10x,3,3,
+CHEMBL4466038,7.387,,-1.409,anti-target >10x,-1.409,anti-target >10x,-1.409,anti-target >10x,2,2,
+CHEMBL376557,7.328,,-0.948,anti-target 3-10x,-0.948,anti-target 3-10x,-0.948,anti-target 3-10x,3,3,
+CHEMBL1801047,7.328,,-2.128,anti-target >10x,-2.128,anti-target >10x,-2.128,anti-target >10x,3,3,
+CHEMBL1801423,7.306,,-2.393,anti-target >10x,-2.393,anti-target >10x,-2.393,anti-target >10x,3,3,
+CHEMBL183697,7.301,,-0.42,anti-target 3-10x,-0.42,anti-target 3-10x,-0.42,anti-target 3-10x,1,1,
+CHEMBL252464,7.3,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL147882,7.284,,-0.461,anti-target 3-10x,-0.461,anti-target 3-10x,-0.461,anti-target 3-10x,2,2,
+CHEMBL5962730,7.276,,-0.0,non-selective (<3x),-0.0,non-selective (<3x),-0.0,non-selective (<3x),1,1,
+CHEMBL1801429,7.273,,-2.727,anti-target >10x,-2.727,anti-target >10x,-2.727,not clearable (< censored),2,3,MMP2
+CHEMBL1801413,7.268,,-2.732,anti-target >10x,-2.732,anti-target >10x,-2.732,anti-target >10x,3,3,MMP1
+CHEMBL19843,7.252,,-1.157,anti-target >10x,-1.157,anti-target >10x,-1.157,anti-target >10x,2,2,
+CHEMBL1683452,7.252,,0.951,MMP14 3-10x,0.951,MMP14 3-10x,0.951,MMP14 3-10x,2,2,MMP1
+CHEMBL1801426,7.232,,-2.291,anti-target >10x,-2.291,anti-target >10x,-2.291,anti-target >10x,3,3,MMP1
+CHEMBL181905,7.222,,-0.814,anti-target 3-10x,-0.814,anti-target 3-10x,-0.814,anti-target 3-10x,1,1,
+CHEMBL437793,7.22,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL146718,7.208,,-0.274,non-selective (<3x),-0.274,non-selective (<3x),-0.274,non-selective (<3x),2,2,
+CHEMBL2409683,7.208,,-1.646,anti-target >10x,-1.646,anti-target >10x,-1.646,anti-target >10x,1,1,
+CHEMBL1229868,7.194,,-2.806,anti-target >10x,-2.806,anti-target >10x,-2.806,anti-target >10x,3,3,
+CHEMBL5198463,7.187,,-1.859,anti-target >10x,-1.859,anti-target >10x,-1.859,anti-target >10x,3,3,MMP1
+CHEMBL148214,7.168,,-0.418,anti-target 3-10x,-0.418,anti-target 3-10x,-0.418,anti-target 3-10x,2,2,
+CHEMBL361818,7.155,,-1.354,anti-target >10x,-1.354,anti-target >10x,-1.354,anti-target >10x,1,1,
+CHEMBL550148,7.155,,-1.544,anti-target >10x,-1.544,anti-target >10x,-1.544,anti-target >10x,3,3,
+CHEMBL252465,7.15,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL197842,7.149,,-1.32,anti-target >10x,-1.32,anti-target >10x,-1.32,anti-target >10x,2,2,
+CHEMBL433816,7.143,,-0.204,non-selective (<3x),-0.204,non-selective (<3x),-0.204,non-selective (<3x),1,1,
+CHEMBL361783,7.125,,-1.384,anti-target >10x,-1.384,anti-target >10x,-1.384,anti-target >10x,1,1,
+CHEMBL228188,7.125,,-0.495,anti-target 3-10x,-0.495,anti-target 3-10x,-0.495,anti-target 3-10x,3,3,
+CHEMBL202932,7.102,,-1.722,anti-target >10x,-1.722,anti-target >10x,-1.722,anti-target >10x,3,3,
+CHEMBL4442617,7.097,,-1.824,anti-target >10x,-1.824,anti-target >10x,-1.824,anti-target >10x,2,2,
+CHEMBL3617403,7.091,,-1.762,anti-target >10x,-1.762,anti-target >10x,-1.762,anti-target >10x,3,3,
+CHEMBL2337690,7.086,,-1.768,anti-target >10x,-1.768,anti-target >10x,-1.768,anti-target >10x,2,2,MMP1
+CHEMBL1801419,7.081,,-2.317,anti-target >10x,-2.317,anti-target >10x,-2.317,anti-target >10x,3,3,
+CHEMBL1939846,7.081,,-0.941,anti-target 3-10x,-0.941,anti-target 3-10x,-0.941,anti-target 3-10x,3,3,
+CHEMBL1229516,7.056,,-1.622,anti-target >10x,-1.622,anti-target >10x,-1.622,anti-target >10x,2,2,
+CHEMBL234529,7.047,,-0.55,anti-target 3-10x,-0.55,anti-target 3-10x,-0.55,anti-target 3-10x,2,2,
+CHEMBL466059,7.041,,-2.658,anti-target >10x,-2.658,anti-target >10x,-2.658,anti-target >10x,3,3,
+CHEMBL3617400,7.027,,-1.797,anti-target >10x,-1.797,anti-target >10x,-1.797,anti-target >10x,3,3,
+CHEMBL3617401,7.022,,-1.978,anti-target >10x,-1.978,anti-target >10x,-1.978,anti-target >10x,3,3,
+CHEMBL212411,7.013,,-0.783,anti-target 3-10x,-0.783,anti-target 3-10x,-0.783,anti-target 3-10x,2,2,
+CHEMBL1767012,7.009,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL1766901,7.0,yes,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL1766902,7.0,yes,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL2430289,7.0,,,no anti-target data,-2.0,anti-target >10x,,not clearable (< censored),0,2,MMP2;MMP9
+CHEMBL1801427,6.998,yes,-2.701,anti-target >10x,-2.701,anti-target >10x,-2.701,anti-target >10x,3,3,MMP1
+CHEMBL19623,6.979,yes,-0.98,anti-target 3-10x,-0.98,anti-target 3-10x,-0.98,anti-target 3-10x,2,2,
+CHEMBL510694,6.979,,0.47,non-selective (<3x),0.47,non-selective (<3x),0.47,non-selective (<3x),2,2,
+CHEMBL1801428,6.967,,-2.732,anti-target >10x,-2.732,anti-target >10x,-2.732,anti-target >10x,3,3,MMP1
+CHEMBL1795862,6.951,,-1.935,anti-target >10x,-1.935,anti-target >10x,-1.935,anti-target >10x,2,2,
+CHEMBL2409684,6.936,,-2.226,anti-target >10x,-2.226,anti-target >10x,-2.226,anti-target >10x,1,1,
+CHEMBL262397,6.936,,-0.918,anti-target 3-10x,-0.918,anti-target 3-10x,-0.918,anti-target 3-10x,2,2,
+CHEMBL182344,6.921,,-0.355,anti-target 3-10x,-0.355,anti-target 3-10x,-0.355,anti-target 3-10x,1,1,
+CHEMBL252268,6.92,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL227598,6.886,,-1.859,anti-target >10x,-1.859,anti-target >10x,-1.859,anti-target >10x,3,3,
+CHEMBL2337696,6.87,,-1.13,anti-target >10x,-1.13,anti-target >10x,-1.13,anti-target >10x,2,2,MMP1
+CHEMBL1767011,6.854,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL3971135,6.854,,-2.916,anti-target >10x,-2.916,anti-target >10x,-2.916,anti-target >10x,3,3,
+CHEMBL369505,6.824,,-1.477,anti-target >10x,-1.477,anti-target >10x,-1.477,anti-target >10x,1,1,
+CHEMBL425525,6.824,,-1.62,anti-target >10x,-1.62,anti-target >10x,-1.62,anti-target >10x,1,1,
+CHEMBL366111,6.824,,-2.198,anti-target >10x,-2.198,anti-target >10x,-2.198,anti-target >10x,3,3,
+CHEMBL187092,6.824,yes,-2.176,anti-target >10x,-2.176,anti-target >10x,-1.477,not clearable (< censored),3,3,MMP13
+CHEMBL252466,6.82,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL1801415,6.799,,-2.201,anti-target >10x,-2.201,anti-target >10x,-2.201,anti-target >10x,3,3,MMP1
+CHEMBL1683454,6.796,,-0.125,non-selective (<3x),-0.125,non-selective (<3x),-0.125,non-selective (<3x),2,2,MMP1
+CHEMBL1801425,6.796,,-2.125,anti-target >10x,-2.125,anti-target >10x,-2.125,anti-target >10x,3,3,MMP1
+CHEMBL1957604,6.796,,-1.25,anti-target >10x,-1.25,anti-target >10x,-1.25,anti-target >10x,2,2,
+CHEMBL178590,6.782,,1.879,MMP14 >10x,1.879,MMP14 >10x,1.879,MMP14 >10x,3,3,
+CHEMBL228187,6.745,,-0.531,anti-target 3-10x,-0.531,anti-target 3-10x,-0.531,anti-target 3-10x,3,3,
+CHEMBL1683444,6.745,,-0.0,non-selective (<3x),-0.0,non-selective (<3x),-0.0,non-selective (<3x),1,1,
+CHEMBL474723,6.721,,-1.024,anti-target >10x,-1.024,anti-target >10x,-1.024,anti-target >10x,1,1,
+CHEMBL252867,6.7,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL433567,6.699,,-1.53,anti-target >10x,-1.53,anti-target >10x,-1.53,anti-target >10x,1,1,
+CHEMBL573714,6.699,,-0.377,anti-target 3-10x,-0.377,anti-target 3-10x,-0.377,anti-target 3-10x,3,3,
+CHEMBL1801054,6.699,,-2.903,anti-target >10x,-2.903,anti-target >10x,-2.903,anti-target >10x,3,3,
+CHEMBL5970747,6.68,,0.168,non-selective (<3x),0.168,non-selective (<3x),0.168,non-selective (<3x),1,1,
+CHEMBL83508,6.678,,-0.817,anti-target 3-10x,-0.817,anti-target 3-10x,-0.817,anti-target 3-10x,2,2,
+CHEMBL1089842,6.678,,-1.092,anti-target >10x,-1.092,anti-target >10x,-1.092,anti-target >10x,2,2,
+CHEMBL252665,6.66,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL182841,6.658,,-0.895,anti-target 3-10x,-0.895,anti-target 3-10x,-0.895,anti-target 3-10x,1,1,
+CHEMBL183410,6.658,,-2.342,anti-target >10x,-2.342,anti-target >10x,-2.342,anti-target >10x,2,2,
+CHEMBL468722,6.658,,-1.786,anti-target >10x,-1.786,anti-target >10x,-1.786,anti-target >10x,2,2,MMP1
+CHEMBL1784368,6.646,,-0.167,non-selective (<3x),-0.167,non-selective (<3x),-0.167,non-selective (<3x),1,1,MMP1
+CHEMBL362832,6.638,,-1.459,anti-target >10x,-1.459,anti-target >10x,-1.459,anti-target >10x,1,1,
+CHEMBL4092752,6.622,,0.348,non-selective (<3x),0.348,non-selective (<3x),0.348,non-selective (<3x),3,3,
+CHEMBL1090035,6.62,,-0.15,non-selective (<3x),-0.15,non-selective (<3x),-0.15,non-selective (<3x),2,2,
+CHEMBL1767006,6.62,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,MMP1
+CHEMBL43152,6.62,,-1.778,anti-target >10x,-1.778,anti-target >10x,-1.778,anti-target >10x,3,3,
+CHEMBL5402198,6.62,,1.549,MMP14 >10x,1.549,MMP14 >10x,1.549,MMP14 >10x,1,3,MMP9;MMP13
+CHEMBL3891386,6.602,,-1.658,anti-target >10x,-1.658,anti-target >10x,-1.658,anti-target >10x,2,2,
+CHEMBL4585243,6.602,,-0.754,anti-target 3-10x,-0.754,anti-target 3-10x,-0.754,anti-target 3-10x,3,3,
+CHEMBL211770,6.59,,-1.41,anti-target >10x,-1.41,anti-target >10x,-1.41,anti-target >10x,2,2,
+CHEMBL180900,6.585,,-1.835,anti-target >10x,-1.835,anti-target >10x,-1.835,anti-target >10x,1,1,
+CHEMBL234735,6.585,,-1.205,anti-target >10x,-1.205,anti-target >10x,-1.205,anti-target >10x,2,2,
+CHEMBL1766921,6.569,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,MMP1
+CHEMBL1767003,6.553,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL5176328,6.544,,-2.226,anti-target >10x,-2.226,anti-target >10x,-2.226,anti-target >10x,3,3,MMP1
+CHEMBL1093690,6.523,,-0.198,non-selective (<3x),-0.198,non-selective (<3x),-0.198,non-selective (<3x),2,2,
+CHEMBL1766907,6.523,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,MMP1
+CHEMBL456774,6.514,,-1.093,anti-target >10x,-1.093,anti-target >10x,-1.093,anti-target >10x,2,2,
+CHEMBL2337691,6.509,yes,-1.912,anti-target >10x,-1.912,anti-target >10x,-1.912,anti-target >10x,3,3,
+CHEMBL550081,6.495,,-2.329,anti-target >10x,-2.329,anti-target >10x,-2.329,anti-target >10x,3,3,
+CHEMBL362194,6.468,,-1.276,anti-target >10x,-1.276,anti-target >10x,-1.276,anti-target >10x,1,1,
+CHEMBL2409693,6.456,,-2.34,anti-target >10x,-2.34,anti-target >10x,-2.34,anti-target >10x,1,1,
+CHEMBL450721,6.452,,-0.755,anti-target 3-10x,-0.755,anti-target 3-10x,-0.755,anti-target 3-10x,2,2,
+CHEMBL572780,6.444,,-1.711,anti-target >10x,-1.711,anti-target >10x,-1.711,anti-target >10x,3,3,MMP1
+CHEMBL1090283,6.444,,-0.954,anti-target 3-10x,-0.954,anti-target 3-10x,-0.954,anti-target 3-10x,2,2,
+CHEMBL1683450,6.444,,0.012,non-selective (<3x),0.012,non-selective (<3x),0.012,non-selective (<3x),2,2,MMP1
+CHEMBL5172839,6.425,,-1.797,anti-target >10x,-1.797,anti-target >10x,-1.797,anti-target >10x,3,3,
+CHEMBL4874034,6.423,,-0.294,non-selective (<3x),-0.294,non-selective (<3x),-0.294,non-selective (<3x),2,2,
+CHEMBL5954577,6.423,,0.032,non-selective (<3x),0.032,non-selective (<3x),0.032,non-selective (<3x),1,1,
+CHEMBL5913296,6.416,,0.244,non-selective (<3x),0.244,non-selective (<3x),0.244,non-selective (<3x),2,2,
+CHEMBL5899647,6.416,,-0.003,non-selective (<3x),-0.003,non-selective (<3x),-0.003,non-selective (<3x),1,1,
+CHEMBL5829727,6.412,,0.0,non-selective (<3x),0.0,non-selective (<3x),0.0,non-selective (<3x),1,1,
+CHEMBL1683451,6.409,,0.639,MMP14 3-10x,0.639,MMP14 3-10x,0.639,MMP14 3-10x,2,2,MMP1
+CHEMBL2096775,6.377,,-2.032,anti-target >10x,-2.032,anti-target >10x,-2.032,anti-target >10x,1,1,
+CHEMBL1766919,6.377,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,MMP1
+CHEMBL3827073,6.37,,-1.25,anti-target >10x,-1.25,anti-target >10x,-1.25,anti-target >10x,2,2,MMP1
+CHEMBL1615186,6.367,,-0.0,non-selective (<3x),-0.0,non-selective (<3x),-0.0,non-selective (<3x),1,1,MMP1
+CHEMBL1766906,6.347,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,MMP1
+CHEMBL2409689,6.347,,-2.374,anti-target >10x,-2.374,anti-target >10x,-2.374,anti-target >10x,1,1,
+CHEMBL5204457,6.347,,1.388,MMP14 >10x,1.388,MMP14 >10x,1.388,MMP14 >10x,1,3,MMP9;MMP13
+CHEMBL211726,6.312,,-1.542,anti-target >10x,-1.542,anti-target >10x,-1.542,anti-target >10x,3,3,
+CHEMBL212481,6.311,,-0.897,anti-target 3-10x,-0.897,anti-target 3-10x,-0.897,anti-target 3-10x,3,3,
+CHEMBL489100,6.302,,-0.108,non-selective (<3x),-0.108,non-selective (<3x),-0.108,non-selective (<3x),3,3,
+CHEMBL1801424,6.301,,-3.699,anti-target >10x,-3.699,anti-target >10x,-3.699,anti-target >10x,3,3,MMP1
+CHEMBL6054615,6.3,,0.0,non-selective (<3x),0.0,non-selective (<3x),0.0,non-selective (<3x),2,2,
+CHEMBL360925,6.292,,-0.532,anti-target 3-10x,-0.532,anti-target 3-10x,-0.532,anti-target 3-10x,1,1,
+CHEMBL403647,6.29,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL5837951,6.284,,0.0,non-selective (<3x),0.0,non-selective (<3x),0.0,non-selective (<3x),1,1,
+CHEMBL147489,6.283,,-2.336,anti-target >10x,-2.336,anti-target >10x,-2.336,anti-target >10x,2,2,
+CHEMBL5185612,6.279,,-3.888,anti-target >10x,-3.888,anti-target >10x,-3.888,anti-target >10x,2,3,MMP9;MMP1
+CHEMBL561625,6.276,,-1.645,anti-target >10x,-1.645,anti-target >10x,-1.645,anti-target >10x,3,3,
+CHEMBL5969470,6.26,,,no anti-target data,1.561,MMP14 >10x,1.561,MMP14 >10x,0,1,MMP2
+CHEMBL3958969,6.26,,-4.024,anti-target >10x,-4.024,anti-target >10x,-4.024,anti-target >10x,3,3,MMP1
+CHEMBL2409706,6.257,,-2.664,anti-target >10x,-2.664,anti-target >10x,-2.664,anti-target >10x,1,1,
+CHEMBL5182668,6.255,,-2.631,anti-target >10x,-2.631,anti-target >10x,-2.631,not clearable (< censored),2,3,MMP13;MMP1
+CHEMBL377317,6.246,,-1.427,anti-target >10x,-1.427,anti-target >10x,-1.427,anti-target >10x,3,3,
+CHEMBL484261,6.235,,-0.783,anti-target 3-10x,-0.783,anti-target 3-10x,-0.783,anti-target 3-10x,2,2,
+CHEMBL561038,6.229,,-1.356,anti-target >10x,-1.356,anti-target >10x,-1.356,anti-target >10x,3,3,
+CHEMBL2431030,6.229,,-2.294,anti-target >10x,-2.294,anti-target >10x,-2.294,anti-target >10x,2,2,
+CHEMBL1766920,6.215,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,MMP1
+CHEMBL404715,6.21,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL182534,6.208,,-1.514,anti-target >10x,-1.514,anti-target >10x,-1.514,anti-target >10x,1,1,
+CHEMBL2431029,6.201,,-2.72,anti-target >10x,-2.72,anti-target >10x,-2.72,anti-target >10x,2,2,
+CHEMBL252868,6.19,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL359669,6.187,,-2.035,anti-target >10x,-2.035,anti-target >10x,-2.035,anti-target >10x,1,1,
+CHEMBL2409682,6.173,,-2.681,anti-target >10x,-2.681,anti-target >10x,-2.681,anti-target >10x,1,1,
+CHEMBL5769726,6.173,,-0.089,non-selective (<3x),0.11,non-selective (<3x),-0.089,non-selective (<3x),2,2,MMP2
+CHEMBL5880676,6.166,,0.066,non-selective (<3x),0.066,non-selective (<3x),0.066,non-selective (<3x),2,2,
+CHEMBL6006530,6.166,,0.066,non-selective (<3x),0.066,non-selective (<3x),0.066,non-selective (<3x),1,1,
+CHEMBL5431107,6.161,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL1795351,6.155,,-2.669,anti-target >10x,-2.669,anti-target >10x,-2.669,anti-target >10x,2,2,
+CHEMBL5793217,6.154,,0.0,non-selective (<3x),0.0,non-selective (<3x),0.0,non-selective (<3x),1,2,MMP13
+CHEMBL584365,6.149,,-1.865,anti-target >10x,-1.865,anti-target >10x,-1.865,anti-target >10x,3,3,
+CHEMBL498915,6.143,,-1.928,anti-target >10x,-1.928,anti-target >10x,-1.928,anti-target >10x,2,2,
+CHEMBL211487,6.14,,-1.48,anti-target >10x,-1.48,anti-target >10x,-1.48,anti-target >10x,2,2,
+CHEMBL522422,6.137,,-0.9,anti-target 3-10x,-0.9,anti-target 3-10x,-0.9,anti-target 3-10x,1,1,
+CHEMBL573936,6.131,,-1.197,anti-target >10x,-1.197,anti-target >10x,-1.197,anti-target >10x,3,3,
+CHEMBL5795237,6.131,,0.0,non-selective (<3x),0.0,non-selective (<3x),0.0,non-selective (<3x),1,2,MMP13
+CHEMBL2409688,6.117,,-2.939,anti-target >10x,-2.939,anti-target >10x,-2.939,anti-target >10x,1,1,
+CHEMBL434567,6.112,,-1.32,anti-target >10x,-1.32,anti-target >10x,-1.32,anti-target >10x,2,2,MMP1
+CHEMBL387079,6.106,,-1.008,anti-target >10x,-1.008,anti-target >10x,-1.008,anti-target >10x,2,2,
+CHEMBL3827453,6.093,,-0.894,anti-target 3-10x,-0.894,anti-target 3-10x,-0.894,anti-target 3-10x,2,2,MMP1
+CHEMBL5813943,6.085,,,no anti-target data,1.386,MMP14 >10x,1.386,MMP14 >10x,0,1,MMP2
+CHEMBL148406,6.078,,-0.746,anti-target 3-10x,-0.746,anti-target 3-10x,-0.746,anti-target 3-10x,2,2,
+CHEMBL6007842,6.072,,-0.0,non-selective (<3x),-0.0,non-selective (<3x),-0.0,non-selective (<3x),1,1,
+CHEMBL3951740,6.071,,-1.398,anti-target >10x,-1.398,anti-target >10x,-1.398,anti-target >10x,2,2,
+CHEMBL5417105,6.071,,0.946,MMP14 3-10x,0.946,MMP14 3-10x,0.946,MMP14 3-10x,1,3,MMP9;MMP13;MMP1
+CHEMBL574605,6.066,,-1.071,anti-target >10x,-1.071,anti-target >10x,-1.071,anti-target >10x,3,3,
+CHEMBL148171,6.062,,-1.507,anti-target >10x,-1.507,anti-target >10x,-1.507,anti-target >10x,2,2,
+CHEMBL5742640,6.054,,-0.182,non-selective (<3x),-0.182,non-selective (<3x),-0.182,non-selective (<3x),2,2,
+CHEMBL211274,6.051,,-1.217,anti-target >10x,-1.217,anti-target >10x,-1.217,anti-target >10x,3,3,
+CHEMBL2431020,6.051,,-1.694,anti-target >10x,-1.694,anti-target >10x,-1.694,anti-target >10x,2,2,
+CHEMBL377272,6.05,,-1.836,anti-target >10x,-1.836,anti-target >10x,-1.836,anti-target >10x,2,2,
+CHEMBL1683449,6.046,,-0.724,anti-target 3-10x,-0.724,anti-target 3-10x,-0.724,anti-target 3-10x,2,2,MMP1
+CHEMBL1767008,6.046,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,MMP1
+CHEMBL3944931,6.046,,-1.341,anti-target >10x,-1.341,anti-target >10x,-1.341,anti-target >10x,2,2,
+CHEMBL237078,6.04,,0.028,non-selective (<3x),0.028,non-selective (<3x),0.028,non-selective (<3x),2,2,
+CHEMBL511203,6.039,,-2.92,anti-target >10x,-2.92,anti-target >10x,-2.92,anti-target >10x,2,2,MMP1
+CHEMBL2409685,6.039,,-2.706,anti-target >10x,-2.706,anti-target >10x,-2.706,anti-target >10x,1,1,
+CHEMBL326489,6.032,,-0.22,non-selective (<3x),-0.22,non-selective (<3x),-0.22,non-selective (<3x),2,2,
+CHEMBL503231,6.032,,-0.22,non-selective (<3x),-0.22,non-selective (<3x),-0.22,non-selective (<3x),2,2,
+CHEMBL5426536,6.032,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL574370,6.027,,-1.393,anti-target >10x,-1.393,anti-target >10x,-1.393,anti-target >10x,3,3,
+CHEMBL2431016,6.027,,-2.081,anti-target >10x,-2.081,anti-target >10x,-2.081,anti-target >10x,2,2,
+CHEMBL5962512,6.026,,-0.09,non-selective (<3x),-0.09,non-selective (<3x),-0.09,non-selective (<3x),2,2,
+CHEMBL6053142,6.025,,0.0,non-selective (<3x),0.0,non-selective (<3x),0.0,non-selective (<3x),1,1,
+CHEMBL380049,6.016,,-0.793,anti-target 3-10x,-0.793,anti-target 3-10x,-0.793,anti-target 3-10x,3,3,
+CHEMBL5831090,6.01,,0.524,MMP14 3-10x,0.524,MMP14 3-10x,0.524,MMP14 3-10x,1,2,MMP2
+CHEMBL5861219,6.01,,,no anti-target data,1.311,MMP14 >10x,1.311,MMP14 >10x,0,1,MMP2
+CHEMBL6023444,6.004,,0.0,non-selective (<3x),0.464,non-selective (<3x),0.0,non-selective (<3x),2,2,MMP2
+CHEMBL236400,6.0,,-1.337,anti-target >10x,-1.337,anti-target >10x,-1.337,anti-target >10x,2,2,
+CHEMBL474925,6.0,,1.0,MMP14 >10x,1.0,MMP14 >10x,1.0,MMP14 >10x,1,1,
+CHEMBL560837,6.0,,-2.377,anti-target >10x,-2.377,anti-target >10x,-2.377,anti-target >10x,3,3,
+CHEMBL3827162,6.0,,-1.387,anti-target >10x,-1.387,anti-target >10x,-1.387,anti-target >10x,2,2,MMP1
+CHEMBL250905,5.991,,0.401,non-selective (<3x),0.401,non-selective (<3x),0.401,non-selective (<3x),1,1,
+CHEMBL5862883,5.991,,0.0,non-selective (<3x),0.0,non-selective (<3x),0.0,non-selective (<3x),1,1,
+CHEMBL3221863,5.972,,0.035,non-selective (<3x),0.035,non-selective (<3x),0.035,non-selective (<3x),3,3,
+CHEMBL2409686,5.967,,-2.602,anti-target >10x,-2.602,anti-target >10x,-2.602,anti-target >10x,1,1,
+CHEMBL3221864,5.965,,0.001,non-selective (<3x),0.001,non-selective (<3x),0.001,non-selective (<3x),3,3,
+CHEMBL523034,5.959,,-1.263,anti-target >10x,-1.263,anti-target >10x,-1.263,anti-target >10x,3,3,MMP1
+CHEMBL492599,5.959,,-0.536,anti-target 3-10x,-0.536,anti-target 3-10x,-0.536,anti-target 3-10x,1,1,
+CHEMBL1766917,5.959,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL1767005,5.959,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,MMP1
+CHEMBL5926301,5.959,,-0.0,non-selective (<3x),-0.0,non-selective (<3x),-0.0,non-selective (<3x),1,1,
+CHEMBL146289,5.958,,-0.517,anti-target 3-10x,-0.517,anti-target 3-10x,-0.517,anti-target 3-10x,2,2,
+CHEMBL1784362,5.921,,-0.903,anti-target 3-10x,-0.903,anti-target 3-10x,-0.903,anti-target 3-10x,3,3,MMP1
+CHEMBL5902596,5.914,,,no anti-target data,0.865,MMP14 3-10x,1.215,MMP14 >10x,0,1,MMP2
+CHEMBL5935305,5.91,,,no anti-target data,0.455,non-selective (<3x),0.455,non-selective (<3x),0,2,MMP2;MMP13
+CHEMBL6024813,5.91,,-0.218,non-selective (<3x),-0.218,non-selective (<3x),-0.218,non-selective (<3x),1,1,
+CHEMBL5801234,5.91,,-0.284,non-selective (<3x),-0.284,non-selective (<3x),-0.284,non-selective (<3x),1,2,MMP13
+CHEMBL502674,5.908,,-1.837,anti-target >10x,-1.837,anti-target >10x,-1.837,anti-target >10x,2,2,
+CHEMBL250709,5.903,,-0.682,anti-target 3-10x,-0.682,anti-target 3-10x,-0.682,anti-target 3-10x,1,1,
+CHEMBL5206640,5.898,,-1.625,anti-target >10x,-1.625,anti-target >10x,-1.625,anti-target >10x,1,3,MMP9;MMP13;MMP1
+CHEMBL2409690,5.892,,-2.646,anti-target >10x,-2.646,anti-target >10x,-2.646,anti-target >10x,1,1,
+CHEMBL575896,5.886,,-0.275,non-selective (<3x),-0.275,non-selective (<3x),-0.275,non-selective (<3x),3,3,MMP1
+CHEMBL573934,5.886,,-1.114,anti-target >10x,-1.114,anti-target >10x,-1.114,anti-target >10x,3,3,
+CHEMBL466118,5.884,,-2.773,anti-target >10x,-2.773,anti-target >10x,-2.773,anti-target >10x,2,2,MMP1
+CHEMBL6016907,5.883,,0.229,non-selective (<3x),0.229,non-selective (<3x),0.229,non-selective (<3x),1,2,MMP2
+CHEMBL5864271,5.883,,-1.027,anti-target >10x,-1.027,anti-target >10x,-1.027,anti-target >10x,1,1,
+CHEMBL6065607,5.876,,-0.0,non-selective (<3x),-0.0,non-selective (<3x),-0.0,non-selective (<3x),1,1,
+CHEMBL379763,5.86,,-1.861,anti-target >10x,-1.861,anti-target >10x,-1.861,anti-target >10x,2,2,
+CHEMBL5912335,5.86,,-0.0,non-selective (<3x),-0.0,non-selective (<3x),-0.0,non-selective (<3x),1,1,
+CHEMBL3827735,5.857,,-1.245,anti-target >10x,-1.245,anti-target >10x,-1.245,anti-target >10x,2,2,MMP1
+CHEMBL427138,5.854,,-1.97,anti-target >10x,-1.97,anti-target >10x,-1.97,anti-target >10x,1,1,
+CHEMBL362284,5.854,,-3.0,anti-target >10x,-3.0,anti-target >10x,-3.0,anti-target >10x,1,1,
+CHEMBL2448145,5.854,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,MMP1
+CHEMBL1766918,5.854,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,MMP1
+CHEMBL1784354,5.854,,0.0,non-selective (<3x),0.0,non-selective (<3x),0.0,non-selective (<3x),1,1,MMP1
+CHEMBL5403802,5.854,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL1700270,5.851,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL5973514,5.842,,-0.0,non-selective (<3x),-0.0,non-selective (<3x),-0.0,non-selective (<3x),1,1,
+CHEMBL250299,5.836,,-0.448,anti-target 3-10x,-0.448,anti-target 3-10x,-0.448,anti-target 3-10x,2,2,
+CHEMBL196647,5.827,,-0.879,anti-target 3-10x,-0.879,anti-target 3-10x,-0.879,anti-target 3-10x,2,2,
+CHEMBL523999,5.824,,-0.685,anti-target 3-10x,-0.685,anti-target 3-10x,-0.685,anti-target 3-10x,1,1,
+CHEMBL377862,5.82,,-1.283,anti-target >10x,-1.283,anti-target >10x,-1.283,anti-target >10x,3,3,
+CHEMBL5802577,5.815,,-0.0,non-selective (<3x),-0.0,non-selective (<3x),-0.0,non-selective (<3x),1,1,
+CHEMBL6046223,5.812,,0.0,non-selective (<3x),0.0,non-selective (<3x),0.0,non-selective (<3x),1,1,
+CHEMBL1795861,5.796,,-2.806,anti-target >10x,-2.806,anti-target >10x,-2.806,anti-target >10x,2,2,
+CHEMBL2326363,5.796,,-2.0,anti-target >10x,-2.0,anti-target >10x,-2.0,anti-target >10x,3,3,
+CHEMBL2431015,5.796,,-2.028,anti-target >10x,-2.028,anti-target >10x,-2.028,anti-target >10x,2,2,MMP1
+CHEMBL4094455,5.796,,-0.757,anti-target 3-10x,-0.757,anti-target 3-10x,-0.757,anti-target 3-10x,2,2,
+CHEMBL3827243,5.792,,-1.717,anti-target >10x,-1.717,anti-target >10x,-1.717,anti-target >10x,2,2,MMP1
+CHEMBL467891,5.785,,-2.491,anti-target >10x,-2.491,anti-target >10x,-2.491,anti-target >10x,2,2,MMP1
+CHEMBL250710,5.782,,-0.24,non-selective (<3x),-0.24,non-selective (<3x),-0.24,non-selective (<3x),2,2,
+CHEMBL515083,5.772,,-0.942,anti-target 3-10x,-0.942,anti-target 3-10x,-0.942,anti-target 3-10x,3,3,
+CHEMBL562716,5.77,,0.709,MMP14 3-10x,0.709,MMP14 3-10x,0.709,MMP14 3-10x,1,1,
+CHEMBL1795859,5.77,,-2.452,anti-target >10x,-2.452,anti-target >10x,-2.452,anti-target >10x,2,2,
+CHEMBL2431018,5.77,,-1.618,anti-target >10x,-1.618,anti-target >10x,-1.618,anti-target >10x,2,2,
+CHEMBL5428761,5.77,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL5584155,5.77,,0.168,non-selective (<3x),0.168,non-selective (<3x),0.168,non-selective (<3x),1,3,MMP9;MMP13;MMP1
+CHEMBL398641,5.767,,-0.815,anti-target 3-10x,-0.815,anti-target 3-10x,-0.815,anti-target 3-10x,2,2,
+CHEMBL5760423,5.75,,-0.216,non-selective (<3x),-0.216,non-selective (<3x),-0.216,non-selective (<3x),2,2,
+CHEMBL1093689,5.745,,-0.664,anti-target 3-10x,-0.664,anti-target 3-10x,-0.664,anti-target 3-10x,2,2,
+CHEMBL3971551,5.737,,-1.032,anti-target >10x,-1.032,anti-target >10x,-1.032,anti-target >10x,2,2,
+CHEMBL6053977,5.737,,-0.312,anti-target 3-10x,-0.312,anti-target 3-10x,-0.312,anti-target 3-10x,2,2,
+CHEMBL2409694,5.731,,-3.355,anti-target >10x,-3.355,anti-target >10x,-3.355,anti-target >10x,1,1,
+CHEMBL250502,5.731,,-0.345,anti-target 3-10x,-0.345,anti-target 3-10x,-0.345,anti-target 3-10x,1,1,
+CHEMBL5941233,5.731,,0.0,non-selective (<3x),0.0,non-selective (<3x),0.0,non-selective (<3x),1,1,
+CHEMBL117225,5.721,,-1.415,anti-target >10x,-1.415,anti-target >10x,-1.415,anti-target >10x,3,3,
+CHEMBL379287,5.721,,-1.41,anti-target >10x,-1.41,anti-target >10x,-1.41,anti-target >10x,2,2,
+CHEMBL2409702,5.71,,-2.361,anti-target >10x,-2.361,anti-target >10x,-2.361,anti-target >10x,1,1,
+CHEMBL4210206,5.699,,-2.468,anti-target >10x,-2.468,anti-target >10x,-2.468,anti-target >10x,2,2,
+CHEMBL4780264,5.699,,-1.824,anti-target >10x,-1.824,anti-target >10x,-1.824,anti-target >10x,1,2,MMP9
+CHEMBL5400757,5.699,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL1403206,5.692,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL4859812,5.688,,-0.0,non-selective (<3x),-0.0,non-selective (<3x),-0.0,non-selective (<3x),1,2,MMP13
+CHEMBL208841,5.682,,-1.479,anti-target >10x,-1.479,anti-target >10x,-1.479,anti-target >10x,3,3,
+CHEMBL584147,5.678,,-1.043,anti-target >10x,-1.043,anti-target >10x,-1.043,anti-target >10x,3,3,MMP1
+CHEMBL1766908,5.678,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,MMP1
+CHEMBL1767010,5.678,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,MMP1
+CHEMBL1767015,5.678,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,MMP1
+CHEMBL1795857,5.678,,-2.96,anti-target >10x,-2.96,anti-target >10x,-2.96,anti-target >10x,2,2,
+CHEMBL187523,5.658,,-3.095,anti-target >10x,-3.095,anti-target >10x,-3.095,anti-target >10x,2,2,MMP1
+CHEMBL1767004,5.658,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,MMP1
+CHEMBL1939844,5.658,,-0.865,anti-target 3-10x,-0.865,anti-target 3-10x,-0.865,anti-target 3-10x,3,3,
+CHEMBL3960452,5.658,,-1.927,anti-target >10x,-1.927,anti-target >10x,-1.927,anti-target >10x,2,2,
+CHEMBL5169565,5.654,,-4.045,anti-target >10x,-4.045,anti-target >10x,-4.045,anti-target >10x,2,3,MMP9;MMP1
+CHEMBL2409707,5.654,,-2.674,anti-target >10x,-2.674,anti-target >10x,-2.674,anti-target >10x,1,1,
+CHEMBL550038,5.648,,-1.533,anti-target >10x,-1.533,anti-target >10x,-1.533,anti-target >10x,3,3,
+CHEMBL5849058,5.639,,,no anti-target data,0.94,MMP14 3-10x,0.94,MMP14 3-10x,0,1,MMP2
+CHEMBL181244,5.638,,-2.283,anti-target >10x,-2.283,anti-target >10x,-2.283,anti-target >10x,3,3,MMP1
+CHEMBL1766922,5.638,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,MMP1
+CHEMBL236573,5.625,,-1.296,anti-target >10x,-1.296,anti-target >10x,-1.296,anti-target >10x,2,2,
+CHEMBL561039,5.62,,-1.632,anti-target >10x,-1.632,anti-target >10x,-1.632,anti-target >10x,3,3,MMP1
+CHEMBL3827615,5.619,,-1.904,anti-target >10x,-1.904,anti-target >10x,-1.904,anti-target >10x,2,2,MMP1
+CHEMBL391509,5.604,,-1.816,anti-target >10x,-1.816,anti-target >10x,-1.816,anti-target >10x,2,2,
+CHEMBL1766909,5.602,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,MMP1
+CHEMBL474523,5.585,,-2.035,anti-target >10x,-2.035,anti-target >10x,-2.035,anti-target >10x,1,1,
+CHEMBL1683460,5.585,,-0.035,non-selective (<3x),-0.035,non-selective (<3x),-0.035,non-selective (<3x),2,2,
+CHEMBL5839480,5.585,,,no anti-target data,0.187,non-selective (<3x),0.187,non-selective (<3x),0,2,MMP2;MMP13
+CHEMBL6038976,5.585,,,no anti-target data,0.886,MMP14 3-10x,0.886,MMP14 3-10x,0,1,MMP2
+CHEMBL236446,5.575,,-1.339,anti-target >10x,-1.339,anti-target >10x,-1.339,anti-target >10x,2,3,MMP9
+CHEMBL5406776,5.569,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL5416269,5.569,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL425783,5.562,,-1.19,anti-target >10x,-1.19,anti-target >10x,-1.19,anti-target >10x,3,3,
+CHEMBL3358155,5.561,,-0.471,anti-target 3-10x,-0.471,anti-target 3-10x,-0.471,anti-target 3-10x,3,3,
+CHEMBL452947,5.553,,-1.794,anti-target >10x,-1.794,anti-target >10x,-1.794,anti-target >10x,1,1,
+CHEMBL563679,5.553,,-1.834,anti-target >10x,-1.834,anti-target >10x,-1.834,anti-target >10x,3,3,
+CHEMBL2409699,5.55,,-2.19,anti-target >10x,-2.19,anti-target >10x,-2.19,anti-target >10x,1,1,
+CHEMBL1084206,5.544,,-2.553,anti-target >10x,-2.553,anti-target >10x,-2.553,anti-target >10x,3,3,
+CHEMBL1766911,5.538,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL1784364,5.538,,-0.421,anti-target 3-10x,-0.421,anti-target 3-10x,-0.421,anti-target 3-10x,3,3,MMP1
+CHEMBL1784356,5.538,,-0.707,anti-target 3-10x,-0.707,anti-target 3-10x,-0.707,anti-target 3-10x,1,1,MMP1
+CHEMBL94715,5.538,,-1.421,anti-target >10x,-1.421,anti-target >10x,-1.421,anti-target >10x,3,3,
+CHEMBL2431017,5.538,,-2.161,anti-target >10x,-2.161,anti-target >10x,-2.161,anti-target >10x,2,2,MMP1
+CHEMBL372405,5.523,,-2.834,anti-target >10x,-2.834,anti-target >10x,-2.834,anti-target >10x,2,2,MMP1
+CHEMBL250503,5.52,,-0.476,anti-target 3-10x,-0.476,anti-target 3-10x,-0.476,anti-target 3-10x,2,2,
+CHEMBL6036607,5.514,,0.0,non-selective (<3x),0.0,non-selective (<3x),0.0,non-selective (<3x),1,1,
+CHEMBL499426,5.509,,-1.491,anti-target >10x,-1.491,anti-target >10x,-1.491,anti-target >10x,1,1,
+CHEMBL551312,5.509,,0.241,non-selective (<3x),0.241,non-selective (<3x),0.241,non-selective (<3x),1,1,
+CHEMBL1784339,5.509,,-0.518,anti-target 3-10x,-0.518,anti-target 3-10x,-0.518,anti-target 3-10x,3,3,MMP1
+CHEMBL5436807,5.509,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL356124,5.508,,-0.633,anti-target 3-10x,-0.633,anti-target 3-10x,-0.633,anti-target 3-10x,2,2,
+CHEMBL4876618,5.507,,0.0,non-selective (<3x),0.0,non-selective (<3x),0.0,non-selective (<3x),1,1,
+CHEMBL2409704,5.506,,-2.762,anti-target >10x,-2.762,anti-target >10x,-2.762,anti-target >10x,1,1,
+CHEMBL5429128,5.495,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL4650334,5.491,,-0.932,anti-target 3-10x,-0.932,anti-target 3-10x,-0.932,anti-target 3-10x,1,2,MMP13;MMP1
+CHEMBL6021514,5.487,,0.0,non-selective (<3x),0.0,non-selective (<3x),0.0,non-selective (<3x),1,1,
+CHEMBL250504,5.483,,-0.845,anti-target 3-10x,-0.845,anti-target 3-10x,-0.845,anti-target 3-10x,2,2,
+CHEMBL4846457,5.483,,-0.069,non-selective (<3x),-0.067,non-selective (<3x),-0.069,non-selective (<3x),1,2,MMP2;MMP13
+CHEMBL550350,5.468,,-2.253,anti-target >10x,-2.253,anti-target >10x,-2.253,anti-target >10x,3,3,
+CHEMBL4102193,5.468,,-1.04,anti-target >10x,-1.04,anti-target >10x,-1.04,anti-target >10x,2,2,
+CHEMBL5393812,5.468,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL399096,5.467,,-0.551,anti-target 3-10x,-0.551,anti-target 3-10x,-0.551,anti-target 3-10x,2,2,
+CHEMBL4877662,5.466,,-0.267,non-selective (<3x),-0.267,non-selective (<3x),-0.267,non-selective (<3x),2,2,
+CHEMBL250093,5.463,,-0.597,anti-target 3-10x,-0.597,anti-target 3-10x,-0.597,anti-target 3-10x,2,2,
+CHEMBL5915907,5.461,,,no anti-target data,0.762,MMP14 3-10x,0.762,MMP14 3-10x,0,1,MMP2
+CHEMBL1801418,5.458,,-3.08,anti-target >10x,-3.08,anti-target >10x,-3.08,anti-target >10x,3,3,MMP1
+CHEMBL3358153,5.456,,-0.687,anti-target 3-10x,-0.687,anti-target 3-10x,-0.687,anti-target 3-10x,2,2,
+CHEMBL5432095,5.456,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL1683453,5.444,,-0.278,non-selective (<3x),-0.278,non-selective (<3x),-0.278,non-selective (<3x),2,2,
+CHEMBL399401,5.441,,-1.224,anti-target >10x,-1.224,anti-target >10x,-1.224,anti-target >10x,2,2,
+CHEMBL5768212,5.439,,-0.412,anti-target 3-10x,-0.412,anti-target 3-10x,-0.412,anti-target 3-10x,1,1,
+CHEMBL514336,5.432,,-0.699,anti-target 3-10x,-0.699,anti-target 3-10x,-0.699,anti-target 3-10x,1,1,
+CHEMBL159433,5.432,,0.963,MMP14 3-10x,0.963,MMP14 3-10x,0.963,MMP14 3-10x,1,1,
+CHEMBL2337698,5.432,,-1.905,anti-target >10x,-1.905,anti-target >10x,-1.905,anti-target >10x,2,2,MMP1
+CHEMBL3926071,5.432,,-4.206,anti-target >10x,-4.206,anti-target >10x,-4.206,anti-target >10x,3,3,MMP1
+CHEMBL509270,5.422,,-0.713,anti-target 3-10x,-0.713,anti-target 3-10x,-0.713,anti-target 3-10x,2,2,
+CHEMBL1957605,5.42,,-1.856,anti-target >10x,-1.856,anti-target >10x,-1.856,anti-target >10x,2,2,
+CHEMBL5410735,5.42,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL6036262,5.416,,-0.176,non-selective (<3x),-0.176,non-selective (<3x),-0.176,non-selective (<3x),1,1,
+CHEMBL4066965,5.41,,-0.547,anti-target 3-10x,-0.547,anti-target 3-10x,-0.547,anti-target 3-10x,3,3,
+CHEMBL1939845,5.409,,-1.875,anti-target >10x,-1.875,anti-target >10x,-1.875,anti-target >10x,3,3,
+CHEMBL2440441,5.409,,0.187,non-selective (<3x),0.187,non-selective (<3x),0.187,non-selective (<3x),2,2,
+CHEMBL355496,5.4,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL584122,5.398,,-0.989,anti-target 3-10x,-0.989,anti-target 3-10x,-0.989,anti-target 3-10x,3,3,MMP1
+CHEMBL4214626,5.398,,-0.985,anti-target 3-10x,-0.985,anti-target 3-10x,-0.985,anti-target 3-10x,2,2,MMP1
+CHEMBL2409692,5.388,,-2.887,anti-target >10x,-2.887,anti-target >10x,-2.887,anti-target >10x,1,1,
+CHEMBL250297,5.381,,-0.271,non-selective (<3x),-0.271,non-selective (<3x),-0.271,non-selective (<3x),2,2,
+CHEMBL1683457,5.377,,0.0,non-selective (<3x),0.0,non-selective (<3x),0.0,non-selective (<3x),2,2,MMP1
+CHEMBL1767009,5.367,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,MMP1
+CHEMBL3104658,5.367,,-0.73,anti-target 3-10x,-0.73,anti-target 3-10x,-0.73,anti-target 3-10x,1,1,
+CHEMBL237468,5.364,,-0.451,anti-target 3-10x,-0.451,anti-target 3-10x,-0.451,anti-target 3-10x,2,2,
+CHEMBL4208519,5.356,,-0.644,anti-target 3-10x,-0.644,anti-target 3-10x,-0.644,anti-target 3-10x,3,3,
+CHEMBL5410155,5.347,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL1683455,5.337,,-1.119,anti-target >10x,-1.119,anti-target >10x,-1.119,anti-target >10x,2,2,MMP1
+CHEMBL2326365,5.337,,-1.877,anti-target >10x,-1.877,anti-target >10x,-1.877,anti-target >10x,3,3,
+CHEMBL424130,5.336,,-0.733,anti-target 3-10x,-0.733,anti-target 3-10x,-0.733,anti-target 3-10x,2,2,
+CHEMBL3827250,5.334,,-2.017,anti-target >10x,-2.017,anti-target >10x,-2.017,anti-target >10x,2,2,MMP1
+CHEMBL209970,5.327,,-1.311,anti-target >10x,-1.311,anti-target >10x,-1.311,anti-target >10x,3,3,
+CHEMBL2409705,5.325,,-3.26,anti-target >10x,-3.26,anti-target >10x,-3.26,anti-target >10x,1,1,
+CHEMBL2326364,5.319,,-1.319,anti-target >10x,-1.319,anti-target >10x,-1.319,anti-target >10x,3,3,
+CHEMBL212205,5.314,,-0.943,anti-target 3-10x,-0.943,anti-target 3-10x,-0.943,anti-target 3-10x,2,2,
+CHEMBL235559,5.311,,-0.979,anti-target 3-10x,-0.979,anti-target 3-10x,-0.979,anti-target 3-10x,2,2,
+CHEMBL1767007,5.31,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,MMP1
+CHEMBL497772,5.301,,-3.444,anti-target >10x,-3.444,anti-target >10x,-3.444,anti-target >10x,2,3,MMP9;MMP1
+CHEMBL567893,5.301,,-0.0,non-selective (<3x),-0.0,non-selective (<3x),-0.0,non-selective (<3x),3,3,
+CHEMBL1084509,5.301,,-3.699,anti-target >10x,-3.699,anti-target >10x,-3.699,anti-target >10x,3,3,MMP1
+CHEMBL502079,5.292,,-1.23,anti-target >10x,-1.23,anti-target >10x,-1.23,anti-target >10x,1,1,
+CHEMBL5395300,5.292,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL573935,5.268,,-1.317,anti-target >10x,-1.317,anti-target >10x,-1.317,anti-target >10x,3,3,
+CHEMBL1766916,5.268,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,MMP1
+CHEMBL3828226,5.266,,-1.853,anti-target >10x,-1.853,anti-target >10x,-1.853,anti-target >10x,2,2,MMP1
+CHEMBL556645,5.264,,-3.168,anti-target >10x,-3.168,anti-target >10x,-3.168,anti-target >10x,3,3,MMP9
+CHEMBL561036,5.26,,-3.0,anti-target >10x,-3.0,anti-target >10x,-3.0,anti-target >10x,3,3,
+CHEMBL3617406,5.26,,-0.97,anti-target 3-10x,-0.97,anti-target 3-10x,-0.97,anti-target 3-10x,3,3,
+CHEMBL1592668,5.254,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL189666,5.252,,-2.469,anti-target >10x,-2.469,anti-target >10x,-2.469,anti-target >10x,1,1,
+CHEMBL250708,5.249,,-0.906,anti-target 3-10x,-0.906,anti-target 3-10x,-0.906,anti-target 3-10x,2,2,
+CHEMBL250298,5.249,,-0.827,anti-target 3-10x,-0.827,anti-target 3-10x,-0.827,anti-target 3-10x,2,2,
+CHEMBL399097,5.248,,-0.828,anti-target 3-10x,-0.828,anti-target 3-10x,-0.828,anti-target 3-10x,2,2,
+CHEMBL210084,5.228,,-1.057,anti-target >10x,-1.057,anti-target >10x,-1.057,anti-target >10x,1,1,
+CHEMBL227553,5.222,,-0.864,anti-target 3-10x,-0.864,anti-target 3-10x,-0.864,anti-target 3-10x,3,3,
+CHEMBL1766915,5.222,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,MMP1
+CHEMBL3198298,5.222,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL5896500,5.222,,,no anti-target data,0.222,non-selective (<3x),0.222,non-selective (<3x),0,3,MMP2;MMP9;MMP13;MMP1
+CHEMBL1766912,5.215,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL1992564,5.21,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL3827680,5.2,,-2.093,anti-target >10x,-2.093,anti-target >10x,-2.093,anti-target >10x,2,2,MMP1
+CHEMBL204593,5.187,,-0.512,anti-target 3-10x,-0.512,anti-target 3-10x,-0.512,anti-target 3-10x,2,2,
+CHEMBL563026,5.187,,-1.322,anti-target >10x,-1.322,anti-target >10x,-1.322,anti-target >10x,3,3,
+CHEMBL4215407,5.187,,-0.864,anti-target 3-10x,-0.864,anti-target 3-10x,-0.864,anti-target 3-10x,3,3,
+CHEMBL408720,5.181,,-2.452,anti-target >10x,-2.452,anti-target >10x,-2.452,anti-target >10x,1,1,
+CHEMBL1795858,5.181,,-3.217,anti-target >10x,-3.217,anti-target >10x,-3.217,anti-target >10x,2,2,
+CHEMBL179984,5.174,,-1.547,anti-target >10x,-1.547,anti-target >10x,-1.547,anti-target >10x,1,1,
+CHEMBL252664,5.17,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL297453,5.168,,0.15,non-selective (<3x),0.15,non-selective (<3x),0.15,non-selective (<3x),1,1,
+CHEMBL527018,5.166,,-1.402,anti-target >10x,-1.402,anti-target >10x,-1.402,anti-target >10x,2,2,MMP1
+CHEMBL3828051,5.163,,-1.747,anti-target >10x,-1.747,anti-target >10x,-1.747,anti-target >10x,2,2,MMP1
+CHEMBL1891384,5.162,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL2409691,5.161,,-3.167,anti-target >10x,-3.167,anti-target >10x,-3.167,anti-target >10x,1,1,
+CHEMBL400430,5.152,,-0.73,anti-target 3-10x,-0.73,anti-target 3-10x,-0.73,anti-target 3-10x,2,2,
+CHEMBL2431031,5.143,,-2.982,anti-target >10x,-2.982,anti-target >10x,-2.982,anti-target >10x,2,2,
+CHEMBL250094,5.128,,-0.83,anti-target 3-10x,-0.83,anti-target 3-10x,-0.83,anti-target 3-10x,2,2,
+CHEMBL1511860,5.125,,-0.596,anti-target 3-10x,-0.596,anti-target 3-10x,-0.596,anti-target 3-10x,3,3,MMP1
+CHEMBL4097165,5.119,,-0.117,non-selective (<3x),-0.117,non-selective (<3x),-0.117,non-selective (<3x),3,3,
+CHEMBL2409687,5.112,,-3.332,anti-target >10x,-3.332,anti-target >10x,-3.332,anti-target >10x,1,1,
+CHEMBL3827306,5.109,,-1.643,anti-target >10x,-1.643,anti-target >10x,-1.643,anti-target >10x,2,2,MMP1
+CHEMBL4072836,5.097,yes,-1.26,anti-target >10x,-1.26,anti-target >10x,-1.26,anti-target >10x,3,3,
+CHEMBL1784349,5.097,,-0.602,anti-target 3-10x,-0.602,anti-target 3-10x,-0.602,anti-target 3-10x,2,3,MMP9;MMP1
+CHEMBL579067,5.091,,-1.285,anti-target >10x,-1.285,anti-target >10x,-1.285,anti-target >10x,3,3,MMP1
+CHEMBL1084209,5.085,,-3.636,anti-target >10x,-3.636,anti-target >10x,-3.636,anti-target >10x,3,3,
+CHEMBL574589,5.081,,-0.805,anti-target 3-10x,-0.805,anti-target 3-10x,-0.805,anti-target 3-10x,3,3,
+CHEMBL1939876,5.081,yes,-2.878,anti-target >10x,-2.878,anti-target >10x,-2.878,anti-target >10x,3,3,MMP2;MMP1
+CHEMBL5403074,5.081,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL1597345,5.08,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL5420189,5.076,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL3358157,5.066,,-0.262,non-selective (<3x),-0.262,non-selective (<3x),-0.262,non-selective (<3x),2,2,
+CHEMBL361326,5.061,,-1.793,anti-target >10x,-1.793,anti-target >10x,-1.793,anti-target >10x,1,1,
+CHEMBL252666,5.06,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL3827640,5.055,,-1.953,anti-target >10x,-1.953,anti-target >10x,-1.953,anti-target >10x,2,2,MMP1
+CHEMBL3955430,5.051,,-4.908,anti-target >10x,-4.908,anti-target >10x,-4.908,anti-target >10x,3,3,MMP1
+CHEMBL388453,5.048,,-0.603,anti-target 3-10x,-0.603,anti-target 3-10x,-0.603,anti-target 3-10x,1,1,
+CHEMBL369773,5.032,,-2.22,anti-target >10x,-2.22,anti-target >10x,-2.22,anti-target >10x,1,1,
+CHEMBL5403817,5.032,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL1914702,5.03,,0.39,non-selective (<3x),0.39,non-selective (<3x),0.39,non-selective (<3x),1,1,
+CHEMBL404716,5.03,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL226439,5.022,,-0.406,anti-target 3-10x,-0.406,anti-target 3-10x,-0.406,anti-target 3-10x,2,2,
+CHEMBL2409700,5.022,,-2.206,anti-target >10x,-2.206,anti-target >10x,-2.206,anti-target >10x,1,1,
+CHEMBL450479,5.013,,-0.841,anti-target 3-10x,-0.841,anti-target 3-10x,-0.841,anti-target 3-10x,1,1,
+CHEMBL488617,5.0,,-2.959,anti-target >10x,-2.959,anti-target >10x,-2.959,anti-target >10x,2,2,
+CHEMBL575881,5.0,,-0.824,anti-target 3-10x,-0.824,anti-target 3-10x,-0.824,anti-target 3-10x,3,3,MMP1
+CHEMBL1085257,5.0,,-3.046,anti-target >10x,-3.046,anti-target >10x,-3.046,anti-target >10x,3,3,
+CHEMBL551313,4.979,,0.258,non-selective (<3x),0.258,non-selective (<3x),0.258,non-selective (<3x),1,1,
+CHEMBL1485159,4.979,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL364185,4.963,,-2.955,anti-target >10x,-2.955,anti-target >10x,-2.955,anti-target >10x,1,1,
+CHEMBL550628,4.959,,-1.626,anti-target >10x,-1.626,anti-target >10x,-1.626,anti-target >10x,3,3,
+CHEMBL1939875,4.959,,-1.778,anti-target >10x,-1.778,anti-target >10x,-1.778,anti-target >10x,1,2,MMP2
+CHEMBL5183142,4.959,,0.477,non-selective (<3x),0.477,non-selective (<3x),0.477,non-selective (<3x),1,3,MMP9;MMP13;MMP1
+CHEMBL5972173,4.959,,0.751,MMP14 3-10x,0.751,MMP14 3-10x,0.751,MMP14 3-10x,1,3,MMP9;MMP13;MMP1
+CHEMBL562003,4.951,,-2.935,anti-target >10x,-2.935,anti-target >10x,-2.935,anti-target >10x,3,3,MMP9
+CHEMBL1898956,4.925,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL5086580,4.921,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL5746653,4.921,,0.383,non-selective (<3x),0.383,non-selective (<3x),0.383,non-selective (<3x),1,3,MMP9;MMP13;MMP1
+CHEMBL198039,4.908,yes,-3.813,anti-target >10x,-3.813,anti-target >10x,-3.813,anti-target >10x,2,2,
+CHEMBL559294,4.903,,0.175,non-selective (<3x),0.175,non-selective (<3x),0.175,non-selective (<3x),1,1,
+CHEMBL4303669,4.9,,-0.255,non-selective (<3x),-0.255,non-selective (<3x),-0.255,non-selective (<3x),2,2,
+CHEMBL499905,4.886,,-0.956,anti-target 3-10x,-0.956,anti-target 3-10x,-0.956,anti-target 3-10x,2,2,MMP1
+CHEMBL1564105,4.876,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL189955,4.857,,-2.471,anti-target >10x,-2.471,anti-target >10x,-2.471,anti-target >10x,1,1,
+CHEMBL1507667,4.857,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL550548,4.854,,-3.834,anti-target >10x,-3.834,anti-target >10x,-3.834,anti-target >10x,3,3,
+CHEMBL1497838,4.854,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL1704883,4.854,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL1398645,4.839,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL1727678,4.836,,,no anti-target data,0.836,MMP14 3-10x,0.836,MMP14 3-10x,0,1,MMP2
+CHEMBL232086,4.83,,-1.757,anti-target >10x,-1.757,anti-target >10x,-1.757,anti-target >10x,3,3,
+CHEMBL3972836,4.826,,-0.504,anti-target 3-10x,-0.504,anti-target 3-10x,-0.504,anti-target 3-10x,3,3,
+CHEMBL1939872,4.824,,-0.778,anti-target 3-10x,-0.778,anti-target 3-10x,-0.778,anti-target 3-10x,2,2,
+CHEMBL198262,4.822,,-3.816,anti-target >10x,-3.816,anti-target >10x,-3.816,anti-target >10x,2,2,
+CHEMBL425020,4.822,,-3.488,anti-target >10x,-3.488,anti-target >10x,-3.488,anti-target >10x,2,2,
+CHEMBL158521,4.807,,0.751,MMP14 3-10x,0.751,MMP14 3-10x,0.751,MMP14 3-10x,1,1,
+CHEMBL427366,4.801,,-3.348,anti-target >10x,-3.348,anti-target >10x,-3.348,anti-target >10x,2,2,
+CHEMBL5410079,4.796,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL508335,4.77,,-3.753,anti-target >10x,-3.753,anti-target >10x,-3.753,anti-target >10x,2,2,
+CHEMBL1683458,4.77,,-0.151,non-selective (<3x),-0.151,non-selective (<3x),-0.151,non-selective (<3x),2,2,MMP1
+CHEMBL5192674,4.77,,0.423,non-selective (<3x),0.423,non-selective (<3x),0.423,non-selective (<3x),1,3,MMP9;MMP13;MMP1
+CHEMBL1497459,4.764,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL1470466,4.76,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL1563898,4.747,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL579068,4.745,,-1.0,anti-target >10x,-1.0,anti-target >10x,-1.0,anti-target >10x,3,3,
+CHEMBL1683456,4.745,,-0.025,non-selective (<3x),-0.296,non-selective (<3x),-0.296,non-selective (<3x),1,2,MMP2;MMP1
+CHEMBL3358154,4.745,,-0.764,anti-target 3-10x,-0.764,anti-target 3-10x,-0.764,anti-target 3-10x,2,2,
+CHEMBL1571597,4.733,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL1385494,4.733,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL1717912,4.723,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL1467123,4.71,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL263094,4.71,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL2431028,4.71,yes,-1.91,anti-target >10x,-1.91,anti-target >10x,-1.91,anti-target >10x,2,2,MMP1
+CHEMBL210208,4.708,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL463395,4.705,,-0.78,anti-target 3-10x,-0.78,anti-target 3-10x,-0.78,anti-target 3-10x,2,2,MMP1
+CHEMBL191106,4.699,,-1.1,anti-target >10x,-1.1,anti-target >10x,-1.1,anti-target >10x,1,1,
+CHEMBL2440433,4.699,,,no anti-target data,0.699,MMP14 3-10x,0.699,MMP14 3-10x,0,2,MMP2;MMP9
+CHEMBL251917,4.697,,-1.58,anti-target >10x,-1.58,anti-target >10x,-1.58,anti-target >10x,2,2,
+CHEMBL1735454,4.688,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL497908,4.684,,-1.212,anti-target >10x,-1.212,anti-target >10x,-1.212,anti-target >10x,2,2,MMP1
+CHEMBL147604,4.681,,-1.278,anti-target >10x,-1.278,anti-target >10x,-1.278,anti-target >10x,2,2,
+CHEMBL1927184,4.678,,-0.891,anti-target 3-10x,-0.891,anti-target 3-10x,-0.891,anti-target 3-10x,2,2,
+CHEMBL5771219,4.678,,0.517,MMP14 3-10x,0.517,MMP14 3-10x,0.517,MMP14 3-10x,1,3,MMP9;MMP13
+CHEMBL2431025,4.67,,-1.311,anti-target >10x,-1.311,anti-target >10x,-1.311,anti-target >10x,1,1,MMP1
+CHEMBL6035556,4.658,,,no anti-target data,0.658,MMP14 3-10x,0.658,MMP14 3-10x,0,3,MMP2;MMP9;MMP13;MMP1
+CHEMBL5861599,4.658,,0.149,non-selective (<3x),0.149,non-selective (<3x),0.149,non-selective (<3x),2,3,MMP13;MMP1
+CHEMBL1487570,4.656,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL1714335,4.644,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL1588557,4.642,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL1795860,4.638,,-3.131,anti-target >10x,-3.131,anti-target >10x,-3.131,anti-target >10x,2,2,
+CHEMBL5894588,4.638,,0.346,non-selective (<3x),0.346,non-selective (<3x),0.346,non-selective (<3x),1,3,MMP9;MMP13;MMP1
+CHEMBL1529511,4.633,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL1455567,4.633,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL1311826,4.623,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL234567,4.62,,-1.558,anti-target >10x,-1.558,anti-target >10x,-1.558,anti-target >10x,2,2,
+CHEMBL484262,4.62,,-1.558,anti-target >10x,-1.558,anti-target >10x,-1.558,anti-target >10x,3,3,
+CHEMBL2348091,4.62,,,no anti-target data,0.097,non-selective (<3x),0.097,non-selective (<3x),0,1,MMP2
+CHEMBL1499843,4.618,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL1545873,4.613,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL575895,4.602,,-0.018,non-selective (<3x),-0.018,non-selective (<3x),-0.018,non-selective (<3x),3,3,MMP1
+CHEMBL5202455,4.602,,0.465,non-selective (<3x),0.465,non-selective (<3x),0.465,non-selective (<3x),1,3,MMP9;MMP13
+CHEMBL1200596,4.592,,-0.207,non-selective (<3x),-0.207,non-selective (<3x),-0.207,non-selective (<3x),2,2,
+CHEMBL2440578,4.585,,-0.114,non-selective (<3x),-0.114,non-selective (<3x),-0.114,non-selective (<3x),2,2,
+CHEMBL4587825,4.585,,-1.035,anti-target >10x,-1.035,anti-target >10x,-1.035,anti-target >10x,2,2,
+CHEMBL1461176,4.582,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL497,4.57,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL1376183,4.558,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL1392507,4.555,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL1374970,4.553,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL1683465,4.538,,-0.636,anti-target 3-10x,-0.636,anti-target 3-10x,-0.636,anti-target 3-10x,2,2,MMP1
+CHEMBL1588368,4.527,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL6036215,4.523,,,no anti-target data,0.523,MMP14 3-10x,0.523,MMP14 3-10x,0,3,MMP2;MMP9;MMP13;MMP1
+CHEMBL199241,4.521,,-4.156,anti-target >10x,-4.156,anti-target >10x,-4.156,anti-target >10x,2,2,
+CHEMBL194377,4.521,,-3.899,anti-target >10x,-3.899,anti-target >10x,-3.899,anti-target >10x,2,2,
+CHEMBL1350,4.516,,-0.627,anti-target 3-10x,-0.627,anti-target 3-10x,-0.627,anti-target 3-10x,1,2,MMP9
+CHEMBL202875,4.514,,-1.842,anti-target >10x,-1.842,anti-target >10x,-1.842,anti-target >10x,2,2,
+CHEMBL294264,4.514,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL1573799,4.514,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL5079481,4.509,,0.315,non-selective (<3x),0.315,non-selective (<3x),0.315,non-selective (<3x),1,1,
+CHEMBL5797946,4.509,,0.162,non-selective (<3x),0.162,non-selective (<3x),0.162,non-selective (<3x),1,3,MMP2;MMP9;MMP1
+CHEMBL1986504,4.507,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL1598101,4.505,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL1303599,4.5,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL1544901,4.491,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL1548704,4.484,,0.466,non-selective (<3x),0.466,non-selective (<3x),0.466,non-selective (<3x),1,1,
+CHEMBL293479,4.475,,,no anti-target data,0.475,non-selective (<3x),0.475,non-selective (<3x),0,2,MMP2;MMP9
+CHEMBL2409676,4.47,,-3.822,anti-target >10x,-3.822,anti-target >10x,-3.822,anti-target >10x,1,1,
+CHEMBL388671,4.47,,-0.821,anti-target 3-10x,-0.821,anti-target 3-10x,-0.821,anti-target 3-10x,1,1,
+CHEMBL4589438,4.468,,-1.17,anti-target >10x,-1.17,anti-target >10x,-1.17,anti-target >10x,3,3,
+CHEMBL1495714,4.434,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL3358156,4.432,,-1.058,anti-target >10x,-1.058,anti-target >10x,-1.058,anti-target >10x,3,3,
+CHEMBL1539579,4.425,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL1708493,4.42,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL1446779,4.401,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL572982,4.399,,-0.946,anti-target 3-10x,-0.946,anti-target 3-10x,-0.946,anti-target 3-10x,3,3,MMP1
+CHEMBL228141,4.398,,-1.921,anti-target >10x,-1.921,anti-target >10x,-1.921,anti-target >10x,3,3,
+CHEMBL1683463,4.398,,-1.204,anti-target >10x,-1.204,anti-target >10x,-1.204,anti-target >10x,2,2,MMP1
+CHEMBL55371,4.398,,,no anti-target data,0.398,non-selective (<3x),0.398,non-selective (<3x),0,2,MMP2;MMP9
+CHEMBL4203044,4.398,,-1.776,anti-target >10x,-1.776,anti-target >10x,-1.776,anti-target >10x,2,2,
+CHEMBL1939873,4.387,,-1.233,anti-target >10x,-1.233,anti-target >10x,-1.233,anti-target >10x,2,2,
+CHEMBL2440430,4.367,,-1.186,anti-target >10x,-1.186,anti-target >10x,-1.186,anti-target >10x,1,2,MMP9
+CHEMBL5410739,4.337,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL1354299,4.332,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL2440432,4.305,,-1.247,anti-target >10x,-1.247,anti-target >10x,-1.247,anti-target >10x,2,2,
+CHEMBL3770688,4.301,,-2.131,anti-target >10x,-2.131,anti-target >10x,-2.131,anti-target >10x,2,2,MMP1
+CHEMBL5283335,4.301,,-1.222,anti-target >10x,-1.222,anti-target >10x,-1.222,anti-target >10x,2,2,MMP1
+CHEMBL194430,4.301,,-3.658,anti-target >10x,-3.658,anti-target >10x,-3.658,anti-target >10x,2,2,
+CHEMBL3980860,4.3,,-0.156,non-selective (<3x),-0.156,non-selective (<3x),-0.156,non-selective (<3x),2,3,MMP9
+CHEMBL1927183,4.292,,-0.561,anti-target 3-10x,-0.561,anti-target 3-10x,-0.561,anti-target 3-10x,2,2,
+CHEMBL1939869,4.292,,-0.532,anti-target 3-10x,-0.532,anti-target 3-10x,-0.532,anti-target 3-10x,2,2,
+CHEMBL556277,4.284,,-0.269,non-selective (<3x),-0.269,non-selective (<3x),-0.269,non-selective (<3x),1,1,
+CHEMBL401445,4.275,,-3.072,anti-target >10x,-3.072,anti-target >10x,-3.072,anti-target >10x,2,2,
+CHEMBL2409696,4.271,,-4.21,anti-target >10x,-4.21,anti-target >10x,-4.21,anti-target >10x,1,1,
+CHEMBL1491255,4.266,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL1927185,4.26,,0.045,non-selective (<3x),0.045,non-selective (<3x),0.045,non-selective (<3x),2,2,
+CHEMBL1423709,4.257,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL5277375,4.249,,-1.067,anti-target >10x,-1.067,anti-target >10x,-1.067,anti-target >10x,2,2,MMP1
+CHEMBL5633315,4.247,,-1.069,anti-target >10x,-1.069,anti-target >10x,-1.069,anti-target >10x,2,2,
+CHEMBL1464312,4.246,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL4436740,4.244,,-0.715,anti-target 3-10x,-0.715,anti-target 3-10x,-0.715,anti-target 3-10x,3,3,
+CHEMBL5267938,4.244,,-1.235,anti-target >10x,-1.235,anti-target >10x,-1.235,anti-target >10x,2,2,
+CHEMBL1308971,4.216,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL115460,4.175,,-1.464,anti-target >10x,-1.464,anti-target >10x,-1.464,anti-target >10x,3,3,
+CHEMBL250266,4.175,,-1.464,anti-target >10x,-1.464,anti-target >10x,-1.464,anti-target >10x,3,3,MMP1
+CHEMBL2431027,4.168,,-1.674,anti-target >10x,-1.674,anti-target >10x,-1.674,anti-target >10x,2,2,
+CHEMBL5090517,4.168,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL1570005,4.161,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL2440429,4.161,,-1.061,anti-target >10x,-1.061,anti-target >10x,-1.061,anti-target >10x,2,2,
+CHEMBL396296,4.155,,-0.669,anti-target 3-10x,-0.669,anti-target 3-10x,-0.669,anti-target 3-10x,2,2,
+CHEMBL5266336,4.147,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL2431032,4.143,,-3.176,anti-target >10x,-3.176,anti-target >10x,-3.176,anti-target >10x,2,2,MMP1
+CHEMBL567341,4.14,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL2440431,4.119,,-1.559,anti-target >10x,-1.559,anti-target >10x,-1.559,anti-target >10x,2,2,
+CHEMBL4160618,4.117,,-1.665,anti-target >10x,-1.665,anti-target >10x,-1.665,anti-target >10x,2,2,MMP1
+CHEMBL585376,4.114,,-0.146,non-selective (<3x),-0.146,non-selective (<3x),-0.146,non-selective (<3x),2,3,MMP9;MMP1
+CHEMBL4450729,4.108,,-0.851,anti-target 3-10x,-0.851,anti-target 3-10x,-0.851,anti-target 3-10x,3,3,
+CHEMBL267603,4.097,,-0.561,anti-target 3-10x,-0.561,anti-target 3-10x,-0.561,anti-target 3-10x,2,2,
+CHEMBL3358158,4.066,,-0.893,anti-target 3-10x,-0.893,anti-target 3-10x,-0.893,anti-target 3-10x,3,3,
+CHEMBL4164016,4.06,,-1.259,anti-target >10x,-1.259,anti-target >10x,-1.259,anti-target >10x,2,2,MMP1
+CHEMBL2409675,4.005,,-4.415,anti-target >10x,-4.415,anti-target >10x,-4.415,anti-target >10x,1,1,
+CHEMBL3770935,4.0,,-1.268,anti-target >10x,-1.268,anti-target >10x,-1.268,anti-target >10x,2,2,
+CHEMBL2431026,3.983,,-1.404,anti-target >10x,-1.404,anti-target >10x,-1.404,anti-target >10x,2,2,
+CHEMBL4163839,3.963,,-2.715,anti-target >10x,-2.715,anti-target >10x,-2.715,anti-target >10x,2,2,MMP1
+CHEMBL4162521,3.953,,-1.437,anti-target >10x,-1.437,anti-target >10x,-1.437,anti-target >10x,2,2,MMP1
+CHEMBL2431021,3.947,,-1.81,anti-target >10x,-1.81,anti-target >10x,-1.81,anti-target >10x,2,2,MMP1
+CHEMBL576762,3.921,,-1.084,anti-target >10x,-1.084,anti-target >10x,-1.084,anti-target >10x,3,3,MMP1
+CHEMBL2431019,3.921,,-2.253,anti-target >10x,-2.253,anti-target >10x,-2.253,anti-target >10x,2,2,
+CHEMBL2431022,3.91,,-1.818,anti-target >10x,-1.818,anti-target >10x,-1.818,anti-target >10x,1,1,MMP1
+CHEMBL567134,3.87,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL1927187,3.824,,-0.097,non-selective (<3x),-0.097,non-selective (<3x),-0.097,non-selective (<3x),2,2,
+CHEMBL2431024,3.77,,-1.651,anti-target >10x,-1.651,anti-target >10x,-1.651,anti-target >10x,1,1,MMP1
+CHEMBL1939870,3.648,,-0.438,anti-target 3-10x,-0.438,anti-target 3-10x,-0.438,anti-target 3-10x,2,2,
+CHEMBL5276957,3.631,,-2.415,anti-target >10x,-2.415,anti-target >10x,-2.415,anti-target >10x,2,2,
+CHEMBL4170455,3.521,,-2.152,anti-target >10x,-2.152,anti-target >10x,-2.152,anti-target >10x,2,2,MMP1
+CHEMBL4167291,3.51,,-1.779,anti-target >10x,-1.779,anti-target >10x,-1.779,anti-target >10x,2,2,MMP1
+CHEMBL1927186,3.509,,-0.412,anti-target 3-10x,-0.412,anti-target 3-10x,-0.412,anti-target 3-10x,2,2,
+CHEMBL456309,3.456,,-2.053,anti-target >10x,-2.053,anti-target >10x,-2.053,anti-target >10x,1,1,
+CHEMBL578159,3.37,,,no anti-target data,,no anti-target data,,no anti-target data,0,0,
+CHEMBL4175156,3.361,,-1.958,anti-target >10x,-1.958,anti-target >10x,-1.958,anti-target >10x,2,2,MMP1

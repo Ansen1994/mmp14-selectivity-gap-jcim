@@ -1,0 +1,49 @@
+﻿section,metric,value,ci_low,ci_high,unit,scope,n,note
+dataset,chembl_ic50_records_raw,1179,,,records,"ChEMBL CHEMBL3869, IC50 only",,
+dataset,dropped_censored,349,,,records,,,'>' / '<' relations; dropping them biases the set towards potent compounds
+dataset,records_exact,798,,,records,,,
+dataset,unique_molecules,721,,,molecules,,,all with a measured MMP14 IC50
+dataset,molecules_multi_measurement,53,,,molecules,,,7% of the set; median within-molecule spread 0.00 log units
+dataset,pIC50_range,3.36-9.52,,,,,721,median 5.77
+qsar_performance,R2_RandomForest,0.286,,,,held-out scaffold split,144,
+qsar_performance,RMSE_RandomForest,1.011,,,log units,held-out scaffold split,144,
+qsar_performance,MAE_RandomForest,0.763,,,log units,held-out scaffold split,144,
+qsar_performance,R2_PLS,0.29,,,,held-out scaffold split,144,
+qsar_performance,RMSE_PLS,1.008,,,log units,held-out scaffold split,144,
+qsar_performance,MAE_PLS,0.843,,,log units,held-out scaffold split,144,
+qsar_performance,R2_RF_5fold_CV_train,0.586,,,,5-fold CV on train (in-sample),577,not a generalisation estimate; the gap to the held-out R2 is the overfit
+qsar_performance,R2_PLS_5fold_CV_train,0.402,,,,5-fold CV on train (in-sample),577,
+qsar_performance,R2_RF_random_split,0.528,,,,random 80/20 split,145,random splitting inflates R2 by 0.24 relative to the scaffold split
+qsar_performance,pearson_r_heldout,0.549,0.423,0.654,,held-out scaffold split,144,
+qsar_performance,spearman_r_heldout,0.528,0.399,0.637,,held-out scaffold split,144,
+qsar_performance,predicted_sd_vs_observed_sd,1.00 vs 1.25,,,log units,held-out scaffold split,144,"tree ensembles regress to the mean, so the ranking is compressed"
+enrichment,EF_top10_pIC50_ge_7.0,2.39,1.67,3.43,fold,"held-out scaffold split, ranked by RF prediction",14,"10/14 hits vs 29.9% background, binom p=0.001601"
+enrichment,EF_top20_pIC50_ge_7.0,2.31,1.73,2.84,fold,"held-out scaffold split, ranked by RF prediction",29,"20/29 hits vs 29.9% background, binom p=1.588e-05"
+enrichment,EF_top10_pIC50_ge_7.5,2.88,1.47,4.53,fold,"held-out scaffold split, ranked by RF prediction",14,"7/14 hits vs 17.4% background, binom p=0.005207"
+enrichment,EF_top20_pIC50_ge_7.5,2.58,1.66,3.45,fold,"held-out scaffold split, ranked by RF prediction",29,"13/29 hits vs 17.4% background, binom p=0.0005439"
+enrichment,EF_top10_pIC50_ge_8.0,6.17,0.0,10.29,fold,"held-out scaffold split, ranked by RF prediction",14,"3/14 hits vs 3.5% background, binom p=0.01143; CI includes 1 -- do not claim"
+enrichment,EF_top20_pIC50_ge_8.0,3.97,1.66,4.97,fold,"held-out scaffold split, ranked by RF prediction",29,"4/29 hits vs 3.5% background, binom p=0.01725"
+applicability,heldout_n,144,,,molecules,scaffold-disjoint,144,
+applicability,tanimoto_median,0.694,,,Tanimoto,held-out vs train,144,range 0.188-0.889
+applicability,coverage_similarity_only,97.2,,,%,"held-out, Tanimoto > 0.35",144,
+applicability,coverage_leverage_only,86.8,,,%,"held-out, leverage <= train p95",144,
+applicability,coverage_both,86.8,,,%,"held-out, the rule as published",144,"identical to leverage-only: the similarity arm rejects no molecule leverage does not already reject, so the figure is a DESCRIPTOR-SPACE statement"
+applicability,candidates_total,42,,,molecules,42-compound shortlist,42,
+applicability,candidates_heldout,4,,,molecules,,4,nearest-neighbour Tanimoto 0.649-0.796 -- the only candidates supporting an extrapolation claim
+applicability,candidates_in_sample,38,,,molecules,,38,these ARE training molecules; QSAR predictions for them are in-sample fits and must not be reported as validation
+applicability,fingerprint_collision_groups,10,,,groups,721 molecules,721,"9 stereoisomer pairs + 1 C12/C16 homologue; 0 groups straddle train/test, so the split is stereochemically clean"
+selectivity,candidates_weaker_than_some_antitarget_gt10x,21,,,molecules,42 shortlist,42,at least one measured anti-target is >10x more potent than MMP14
+selectivity,candidates_selective_over_all_measured_antitargets,0,,,molecules,42 shortlist,42,THE HEADLINE NEGATIVE RESULT: no compound is >10x MMP14-selective over every anti-target it was measured against
+selectivity,candidates_with_3to10x_window,1,,,molecules,42 shortlist,42,CHEMBL16520 only (d 0.59/0.80/0.00)
+selectivity,candidates_nonselective_lt3x,6,,,molecules,42 shortlist,42,
+selectivity,candidates_no_antitarget_data,5,,,molecules,42 shortlist,42,"a blank cell means NOT MEASURED, never 'selective'"
+selectivity,measured_antitarget_pairs,88,,,compound-target pairs,MMP2/9/13 x 42,88,88 of a possible 126; coverage is incomplete and uneven across the three isoforms
+selectivity,delta_pIC50_MMP2_median,-0.82,,,log units,positive = MMP14-preferring,33,"mean -0.78, sd 0.80, range -2.70 to 0.59"
+selectivity,delta_pIC50_MMP9_median,-0.66,,,log units,positive = MMP14-preferring,30,"mean -0.55, sd 0.63, range -1.83 to 0.80"
+selectivity,delta_pIC50_MMP13_median,-1.04,,,log units,positive = MMP14-preferring,25,"mean -1.18, sd 1.02, range -3.81 to 0.46"
+shortlist,n_tier_A_potent_permeable,24,,,molecules,,24,"pIC50 8.01-9.52, MW 315-498, 19 distinct scaffolds"
+shortlist,n_tier_B_potent_flagged,8,,,molecules,,8,"pIC50 8.11-8.82, MW 466-568, 8 distinct scaffolds"
+shortlist,n_tier_C_moderate,6,,,molecules,,6,"pIC50 6.51-7.00, MW 336-473, 6 distinct scaffolds"
+shortlist,n_tier_D_weak_control,4,,,molecules,,4,"pIC50 4.71-5.10, MW 397-594, 4 distinct scaffolds"
+shortlist,distinct_scaffolds,34,,,scaffolds,42 compounds,42,
+shortlist,mw_range,315-594,,,Da,42 compounds,42,hard cap MW <= 600 and RotB <= 12 applied to every tier

@@ -1,0 +1,66 @@
+F9e -- zinc-binding group as the determinant of MMP14 selectivity
+==========================================================================
+
+molecules (ChEMBL ids)          721
+distinct canonical SMILES       721
+duplicate structures            0  (0 ids collapse)
+
+
+zinc-binding group assignment (hierarchical, first match wins):
+
+  hydroxamate    292  ( 40.5%)
+  none           209  ( 29.0%)
+  carboxylate    152  ( 21.1%)
+  sulfonamide     53  (  7.4%)
+  phosphonate     11  (  1.5%)
+  hydrazide        4  (  0.6%)
+  molecules carrying more than one ZBG motif: 305
+
+delta by primary ZBG class (molecules with >=1 measured anti-target):
+
+  class          n    min-delta median (IQR) mean-delta median      >=10x window
+  hydroxamate    289  -1.25 (-1.86 .. -0.63)   -0.90                 0/289 (0.0%)
+  none           126  -0.28 (-1.04 .. -0.00)   -0.17                 0/126 (0.0%)
+  carboxylate    92   -1.63 (-2.47 .. -0.99)   -1.02                 3/92 (3.3%)
+  sulfonamide    51   -1.93 (-2.69 .. -0.88)   -1.80                 0/51 (0.0%)
+  phosphonate    8    -0.84 (-1.20 .. -0.22)   -0.56                 0/8 (0.0%)
+  none           126  -0.28 (-1.04 .. -0.00)   -0.17                 0/126 (0.0%)
+
+hydroxamate vs non-hydroxamate (all audited molecules):
+
+  hydroxamate      n=289  min-delta med -1.25 | mean-delta med -0.90 | >=10x 0 (0.0%)
+  non-hydroxamate  n=278  min-delta med -1.04 | mean-delta med -0.73 | >=10x 4 (1.4%)
+  Mann-Whitney on mean-delta p = 0.0605
+  Fisher exact on '>=10x window' p = 0.0572  (0/289 vs 4/278)
+
+potency confound check -- non-hydroxamates are weaker, and weak
+compounds sit near the assay floor, which can inflate delta:
+
+  hydroxamate      pIC50(MMP14) median 6.26  IQR 5.48 .. 7.54
+  non-hydroxamate  pIC50(MMP14) median 5.57  IQR 4.90 .. 6.24
+
+  within potency strata (same comparison, confound removed):
+  pIC50 < 5.5  hydroxamate n=73  med -0.96  |  non-hydroxamate n=130 med -0.75  |  p=0.1491
+  5.5 - 6.5    hydroxamate n=86  med -0.86  |  non-hydroxamate n=94  med -0.62  |  p=0.2989
+  6.5 - 7.5    hydroxamate n=57  med -1.14  |  non-hydroxamate n=34  med -0.96  |  p=0.1838
+  >= 7.5       hydroxamate n=73  med -0.84  |  non-hydroxamate n=20  med -0.78  |  p=0.3426
+
+every molecule clearing a 10-fold window (after SMILES de-duplication):
+
+  CHEMBL178590   pIC50 6.78  min-delta +1.88  ZBG carboxylate  MW 276.3  n_anti 3
+  CHEMBL5402198  pIC50 6.62  min-delta +1.55  ZBG carboxylate  MW 783.3  n_anti 1
+  CHEMBL5204457  pIC50 6.35  min-delta +1.39  ZBG carboxylate  MW 769.2  n_anti 1
+  CHEMBL474925   pIC50 6.00  min-delta +1.00  ZBG hydrazide    MW 532.5  n_anti 1
+
+WHAT THIS DOES AND DOES NOT ESTABLISH:
+  * It establishes an association within ChEMBL, not a mechanism. The
+    non-hydroxamate class is smaller, weaker and assayed by fewer groups,
+    so every comparison above is reported with its n and its p, and the
+    potency-stratified block is the one to quote.
+  * It does not say a selective hydroxamate is impossible. It says that
+    in 721 curated molecules, the window-clearing compounds are the ones
+    that do not use a hydroxamate -- which is consistent with the known
+    chemistry of the S1' pocket and with the failure mode the manuscript
+    describes.
+  * Single-assay deltas (n_anti = 1) are not established selectivity.
+    Counts are reported, and the text must say so.

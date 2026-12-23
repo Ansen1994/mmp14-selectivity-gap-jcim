@@ -1,0 +1,107 @@
+1. Cancer Res. 2019 Feb 15;79(4):841-852. doi: 10.1158/0008-5472.CAN-18-0238.
+Epub  2019 Jan 3.
+
+Bicyclic Peptides as a New Modality for Imaging and Targeting of Proteins 
+Overexpressed by Tumors.
+
+Eder M(1)(2), Pavan S(3), Bauder-Wüst U(4), van Rietschoten K(3), Baranski 
+AC(1)(2), Harrison H(3), Campbell S(3), Stace CL(3), Walker EH(3), Chen L(3), 
+Bennett G(3), Mudd G(3), Schierbaum U(5), Leotta K(5), Haberkorn U(5)(6), Kopka 
+K(4), Teufel DP(7).
+
+Author information:
+(1)Department of Nuclear Medicine, University Medical Center, Faculty of 
+Medicine, University of Freiburg, Freiburg, Germany.
+(2)Division of Radiopharmaceutical Development, German Cancer Consortium (DKTK), 
+partner site Freiburg, and German Cancer Research Center (DKFZ), Heidelberg, 
+Germany.
+(3)Bicycle Therapeutics Limited, Babraham Research Campus, Cambridge, United 
+Kingdom.
+(4)Division of Radiopharmaceutical Chemistry, German Cancer Research Center 
+(DKFZ), Heidelberg, Germany.
+(5)Clinical Cooperation Unit Nuclear Medicine, German Cancer Research Center 
+(DKFZ), Heidelberg, Germany.
+(6)Department of Nuclear Medicine, Heidelberg University Hospital, Heidelberg, 
+Germany.
+(7)Bicycle Therapeutics Limited, Babraham Research Campus, Cambridge, United 
+Kingdom. danteufel@cantab.net.
+
+Molecular imaging of cancers using probes specific for tumor-associated target 
+proteins offers a powerful solution for providing information regarding 
+selection of targeted therapy, patient stratification, and response to therapy. 
+Here we demonstrate the power of bicyclic peptides as targeting probes, 
+exemplified with the tumor-overexpressed matrix metalloproteinase MT1-MMP as a 
+target. A bicyclic peptide with subnanomolar affinity towards MT1-MMP was 
+identified, and its radioconjugate showed selective tumor uptake in an HT1080 
+xenograft mouse model. Proteolytic stabilization of the peptide by chemical 
+modification significantly enhanced the in vivo tumor signal [from 2.5%ID/g to 
+12%ID/g at 1 hour post injection (p.i.)]. Studies using mouse xenograft models 
+with different cell lines show a robust correlation between tumor signals and in 
+vivo MT1-MMP expression levels. Fatty acid modification of the bicyclic peptide 
+extended its circulating half-life, resulting in increased tumor signals 
+(36%ID/g at 6 hours p.i.). Comparative work with an equipotent radiolabeled 
+MT1-MMP targeting antibody demonstrated starkly differential biodistribution and 
+tumor accumulation properties, with the tumor signal slowly increasing to 
+6.2%ID/g within 48 hours. The rapid tumor penetration characteristics of 
+bicyclic peptides, coupled with high potency and chemical versatility, thus 
+offer high-contrast imaging probes for clinical diagnostics with compelling 
+additional potential in targeted therapy.Significance: This work demonstrates 
+the potential of bicyclic peptides as a platform for the development of 
+high-contrast imaging probes for potential use in clinical cancer diagnostics 
+and molecularly targeted therapeutics.
+
+©2019 American Association for Cancer Research.
+
+DOI: 10.1158/0008-5472.CAN-18-0238
+PMID: 30606721 [Indexed for MEDLINE]
+
+
+2. Mol Cancer Ther. 2022 Jun 1;21(6):903-913. doi: 10.1158/1535-7163.MCT-21-0836.
+
+Comprehensive Surfaceome Profiling to Identify and Validate Novel Cell-Surface 
+Targets in Osteosarcoma.
+
+Wang Y(1), Tian X(2), Zhang W(1), Zhang Z(1), Lazcano R(3), Hingorani P(1), Roth 
+ME(1), Gill JD(1), Harrison DJ(1), Xu Z(1), Jusu S(1), Kannan S(1), Wang J(2), 
+Lazar AJ(3), Earley EJ(4), Erickson SW(4), Gelb T(5), Huxley P(6), Lahdenranta 
+J(5), Mudd G(6), Kurmasheva RT(7), Houghton PJ(7), Smith MA(8), Kolb EA(9), 
+Gorlick R(1).
+
+Author information:
+(1)Department of Pediatrics, Children's Cancer Hospital, The University of Texas 
+MD Anderson Cancer Center, Houston, Texas.
+(2)Department of Bioinformatics and Computational Biology, The University of 
+Texas MD Anderson Cancer Center, Houston, Texas.
+(3)Departments of Pathology & Genomic Medicine, The University of Texas MD 
+Anderson Cancer Center, Houston, Texas.
+(4)RTI International, Research Triangle Park, North Carolina.
+(5)Bicycle Therapeutics, Lexington, Massachusetts.
+(6)Bicycle Therapeutics, Babraham Research Campus, Cambridge, United Kingdom.
+(7)Greehey Children's Cancer Research Institute, The University of Texas Health 
+Science Center at San Antonio, San Antonio, Texas.
+(8)Cancer Therapy Evaluation Program, NCI, Bethesda, Maryland.
+(9)Division of Pediatric Hematology/Oncology, A.I. duPont Hospital for Children, 
+Wilmington, Delaware.
+
+Immunoconjugates targeting cell-surface antigens have demonstrated clinical 
+activity to enable regulatory approval in several solid and hematologic 
+malignancies. We hypothesize that a rigorous and comprehensive surfaceome 
+profiling approach to identify osteosarcoma-specific cell-surface antigens can 
+similarly enable development of effective therapeutics in this disease. Herein, 
+we describe an integrated proteomic and transcriptomic surfaceome profiling 
+approach to identify cell-surface proteins that are highly expressed in 
+osteosarcoma but minimally expressed on normal tissues. Using this approach, we 
+identified targets that are highly expressed in osteosarcoma. Three targets, 
+MT1-MMP, CD276, and MRC2, were validated as overexpressed in osteosarcoma. 
+Furthermore, we tested BT1769, an MT1-MMP-targeted Bicycle toxin conjugate, in 
+osteosarcoma patient-derived xenograft models. The results showed that BT1769 
+had encouraging antitumor activity, high affinity for its target, and a 
+favorable pharmacokinetic profile. This confirms the hypothesis that our 
+approach identifies novel targets with significant therapeutic potential in 
+osteosarcoma.
+
+©2022 The Authors; Published by the American Association for Cancer Research.
+
+DOI: 10.1158/1535-7163.MCT-21-0836
+PMCID: PMC9167717
+PMID: 35312779 [Indexed for MEDLINE]

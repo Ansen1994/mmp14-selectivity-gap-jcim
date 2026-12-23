@@ -1,0 +1,6 @@
+﻿gene,chembl_target,target_name,uniprot,n_IC50,n_Ki,n_pdb,n_pdb_druglike_ligand,ligand_examples,pass_chemal_filter,note
+MMP14,CHEMBL3869,Matrix metalloproteinase-14,P50281,1179,338,12,0,,yes,
+TGFBI,CHEMBL4295829,Transforming growth factor-beta-induced protein ig-h3,Q15582,0,0,10,0,,no,
+ANXA1,,,,,,,,,,no human single-protein ChEMBL target
+MMP13,CHEMBL280,Collagenase 3,P45452,3682,551,49,24,1EUB;1FLS;1FM1;1YOU;1ZTQ;2D1N,yes,
+MMP2,CHEMBL333,72 kDa type IV collagenase,P08253,5054,1363,14,2,1HOV;8H78,yes,

@@ -1,0 +1,41 @@
+F6 step 4 -- MMP-family selectivity guard
+========================================================================
+anti-targets resolved by UniProt accession (not by name):
+  MMP2   CHEMBL333     72 kDa type IV collagenase                    Homo sapiens | GENE_SYMBOL exact match 1
+  MMP9   CHEMBL321     Matrix metalloproteinase-9                    Homo sapiens | GENE_SYMBOL exact match 1
+  MMP13  CHEMBL280     Collagenase 3                                 Homo sapiens | GENE_SYMBOL exact match 1
+  MMP14  CHEMBL3869    Matrix metalloproteinase-14                   Homo sapiens | GENE_SYMBOL exact match yes
+
+delta-pIC50 = pIC50(MMP14) - pIC50(MMPx); positive = MMP14-preferring.
+10x window = delta 1.0; 3x window = delta 0.5.
+
+A_potent_cell_permeable      anti-target >10x 10, non-selective (<3x) 5, anti-target 3-10x 5, no anti-target data 3, MMP14 3-10x 1
+B_potent_permeability_risk   anti-target >10x 4, anti-target 3-10x 3, non-selective (<3x) 1
+C_moderate_series_walk       anti-target >10x 3, no anti-target data 2, anti-target 3-10x 1
+D_weak_control               anti-target >10x 4
+ALL                          anti-target >10x 21, anti-target 3-10x 9, non-selective (<3x) 6, no anti-target data 5, MMP14 3-10x 1
+
+compounds with a >10x MMP14 window over every measured anti-target: 0
+compounds with a 3-10x window: 1
+  CHEMBL16520   pIC50 8.72 | d(2/9/13) 0.59 / 0.80 / 0.00 | MW 315 TPSA 108
+
+Caveats that belong in the thesis:
+  * ChEMBL MMP2/9/13 coverage of this shortlist is incomplete; a blank
+    cell means NOT MEASURED, never 'selective'.
+  * IC50 values come from different labs, substrates and activation
+    states of the pro-enzyme. Cross-paper deltas of <0.5 log are noise.
+  * MMP1 (collagenase-1) is a major anti-target for a collagen-degradation
+    story and is NOT covered here. That gap must be stated, not hidden.
+
+WHAT THE NUMBERS MEAN, stated plainly:
+  The S1' pocket is conserved across the MMP family and almost every
+  compound in this set carries a zinc-binding hydroxamate. The result is
+  the field's known failure mode, reproduced here: no compound in the
+  shortlist has a documented >10x MMP14 window over its measured
+  anti-targets. This does NOT prove that no selective MMP14 inhibitor
+  can exist -- 5 compounds have no anti-target data at all, and the
+  shortlist was selected on MMP14 potency, which enriches pan-inhibitors.
+  It does mean a small molecule alone cannot attribute a phenotype to
+  MMP14. The attribution control must therefore be GENETIC (siMMP14 /
+  CRISPR knockdown with rescue), which our WB/IF readout can deliver,
+  with the compound used as a chemical probe alongside it.

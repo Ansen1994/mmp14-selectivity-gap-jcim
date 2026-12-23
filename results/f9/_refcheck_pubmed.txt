@@ -1,0 +1,132 @@
+1. Sci Adv. 2025 Dec 19;11(51):eadz4291. doi: 10.1126/sciadv.adz4291. Epub 2025
+Dec  19.
+
+Multicellular force coordination constructs microchannel networks for 
+barrier-free metastasis across extracellular matrix.
+
+Gao H(1)(2)(3)(4), Cheng B(2)(4)(5), Jin G(2)(4), Han Y(6), Tian Q(7), Zhou 
+Y(1)(3), Zhao X(3)(4), Liu Y(2)(4), Cao C(2)(4), Zhu L(8), Zhang J(1)(3)(4), 
+Wang L(9), Xu B(10), Guo H(11), Lin M(2)(4), Yang J(1)(3), Xu F(2)(4).
+
+Author information:
+(1)Phase I Clinical Trial Research Center, The First Affiliated Hospital of 
+Xi'an Jiaotong University, Shaanxi 710061, P.R. China.
+(2)The Key Laboratory of Biomedical Information Engineering of Ministry of 
+Education, School of Life Science and Technology, Xi'an Jiaotong University, 
+Xi'an 710049, P.R. China.
+(3)Department of Cancer Center, The First Affiliated Hospital of Xi'an Jiaotong 
+University, Shaanxi 710061, P.R. China.
+(4)Bioinspired Engineering & Biomechanics Center (BEBC), Xi'an Jiaotong 
+University, Shaanxi 710049, P.R. China.
+(5)Department of Radiology, Hainan General Hospital (Hainan Affiliated Hospital 
+of Hainan Medical University), NO. 19, Xiuhua St, Xiuying Dis, Haikou, Hainan 
+570311, P.R. China.
+(6)State Key Laboratory of Mechanics and Control of Mechanical Structures, 
+Nanjing University of Aeronautics and Astronautics, Nanjing 210016, P. R. China.
+(7)Department of Radiology, The First Affiliated Hospital of Xi'an Jiaotong 
+University, Shaanxi 710061, P.R. China.
+(8)Department of Breast Surgery, The First Affiliated Hospital of Xi'an Jiaotong 
+University, Shaanxi 710061, P.R. China.
+(9)Engineering Research Center of Personalized Anti-aging Health Product 
+Development and Transformation, Universities of Shaanxi Province, Xi'an 
+International University, Shaanxi 710077, P.R. China.
+(10)Department of Medical Oncology, National Cancer Center/National Clinical 
+Research Center for Cancer/Cancer Hospital, Chinese Academy of Medical Sciences 
+and Peking Union Medical College, Beijing 100021, P.R. China.
+(11)Department of Medical Oncology, The Second Affiliated Hospital of Xi'an 
+Jiaotong University, Xi'an 710004, P.R. China.
+
+The extracellular matrix (ECM) acts as a primary physical barrier to cancer 
+metastasis. While individual cancer cells can remodel ECM to create 
+microchannel-like paths of least resistance, this cell-centric view overlooks 
+the coordinated dynamics of multicellular communication. Here, we reveal that 
+cancer cells collaboratively reprogram ECM to construct interconnected 
+microchannel networks functioning as "superhighways" for barrier-free 
+metastasis. Combining live-cell imaging, atomic force microscopy, and optical 
+tweezers, we decode that the indispensable step in microchannel network 
+construction is organized cross-convergence of adjacent channels. The 
+convergence is precisely directed by mechanical bridges composed of aligned 
+collagen bundles between adjacent channels, which transmit orientation cues to 
+induce multicellular force coordination. Integrating single-cell sequencing and 
+off-lattice agent-based model, we identify mechanically responsive leader cells 
+enriched for integrin-RhoA/YAP signaling and matrix metalloproteinase 14, which 
+sense bridge cues and initiate cross-convergence. Collectively, our findings 
+unveil a self-organized metastatic network and its mechanobiological mechanisms, 
+offering a previously unidentified framework and potential therapeutic insights 
+for cancer metastasis.
+
+DOI: 10.1126/sciadv.adz4291
+PMCID: PMC12716403
+PMID: 41417886 [Indexed for MEDLINE]
+
+Conflict of interest statement: The authors declare that they have no competing 
+interests.
+
+
+2. J Med Chem. 2025 Sep 11;68(17):18519-18529. doi: 10.1021/acs.jmedchem.5c01304.
+ Epub 2025 Aug 25.
+
+Development and Evaluation of [(68)Ga]Ga-DOTA-BT1718: A Novel Imaging Agent 
+Targeting MT1-MMP for Malignant Tumor Diagnosis.
+
+Yang J(1)(2)(3)(4), Liu Y(1)(2)(3)(4), Tang S(1)(2)(3)(4), Ai Y(1)(2)(3)(4), Yan 
+S(1)(2)(3)(4), Zeng J(1)(2)(3)(4), Wan Q(1)(2)(3)(4), Chen L(1)(2)(3)(4), Chen 
+Y(1)(2)(3)(4), Qiu L(1)(2)(3)(4).
+
+Author information:
+(1)Department of Nuclear Medicine, Affiliated Hospital of Southwest Medical 
+University, No. 25 Taiping Street, Jiangyang District, Luzhou, Sichuan 646000, 
+People's Republic of China.
+(2)Nuclear Medicine and Molecular Imaging Key Laboratory of Sichuan Province, 
+Luzhou Sichuan 646000, People's Republic of China.
+(3)Laboratory for Targeted Radiopharmaceuticals Creation, Luzhou, Sichuan 
+646000, People's Republic of China.
+(4)Institute of Nuclear Medicine, Southwest Medical University, Luzhou, Sichuan 
+646000, People's Republic of China.
+
+Membrane-type 1 matrix metalloproteinase (MT1-MMP) is highly expressed in 
+various malignant tumors. Therefore, evaluating the expression level of MT1-MMP 
+in tumors is crucial. We designed and synthesized [68Ga]Ga-DOTA-BT1718, which 
+targets MT1-MMP, to monitor MT1-MMP expression levels in malignant tumors via 
+positron emission tomography/computed tomography. The results demonstrated that 
+[68Ga]Ga-DOTA-BT1718 exhibited a high uptake in HT1080, Capan2, and U87MG tumors 
+with high MT1-MMP expression. In contrast, it demonstrated low uptake in A549 
+tumors with low MT1-MMP expression. Notably, this difference was significant (p 
+< 0.05). Preliminary clinical translation results demonstrated that 
+[68Ga]Ga-DOTA-BT1718 exhibited significant uptake in patients with pancreatic 
+cancer and glioma, indicating its great potential for clinical application.
+
+DOI: 10.1021/acs.jmedchem.5c01304
+PMID: 40854889 [Indexed for MEDLINE]
+
+
+3. Bioanalysis. 2021 Jan;13(2):101-113. doi: 10.4155/bio-2020-0256. Epub 2021 Jan
+ 26.
+
+Development of a LC-MS/MS method for the quantification of toxic payload DM1 
+cleaved from BT1718 in a Phase I study.
+
+Gowland C(1), Berry P(1), Errington J(1), Jeffrey P(2), Bennett G(2), Godfrey 
+L(3), Pittman M(3), Niewiarowski A(3), Symeonides SN(3), Veal GJ(1).
+
+Author information:
+(1)Newcastle University Centre for Cancer, Newcastle University, Newcastle upon 
+Tyne, UK.
+(2)Bicycle Therapeutics, Cambridge, UK.
+(3)Cancer Research UK Centre for Drug Development, London, UK.
+
+Background: BT1718 is a novel bicyclic peptide anticancer drug targeting 
+membrane type I matrix metalloproteinase to release its toxic payload DM1. A 
+LC-MS/MS method was validated to quantify DM1 generated from BT1718 in a Phase 
+I/IIa clinical trial. Materials & methods: Plasma samples underwent a reduction 
+reaction to artificially cleave BT1718 into DM1 and its bicycle components. An 
+alkylation step was carried out to stabilize the reaction products, and plasma 
+proteins extracted using acetonitrile. LC-MS/MS analysis utilized a C18 column 
+and Agilent 6460 triple quadrupole mass spectrometer (Agilent, Cheshire, UK). 
+Results: The method was fully validated over a linear range of 200-50,000 ng/ml 
+BT1718, with overall precision ≤10% and accuracy 89-102%. Conclusion: A novel 
+method for quantifying DM1 yielded from BT1718 has been validated and is now 
+being utilized clinically.
+
+DOI: 10.4155/bio-2020-0256
+PMID: 33496610 [Indexed for MEDLINE]

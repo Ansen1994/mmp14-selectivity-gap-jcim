@@ -1,0 +1,51 @@
+patient,section,field_index,field,value_as_deposited,status,note,handling_in_this_paper
+BC_01,BC01,1,MDACC patient ID,21,descriptive,,patient identifier
+BC_01,BC01,2,cancer.id,BC01,descriptive,,patient identifier
+BC_01,BC01,3,cancer,BC,descriptive,,disease group (BC = breast cancer)
+BC_01,BC01,4,cancer subtype,"ER+,Her2-",descriptive,,receptor status as deposited
+BC_01,BC01,5,Resection,Curettage,descriptive,,surgical procedure
+BC_01,BC01,6,Anatomy,Metadiaphysis,descriptive,,bone site
+BC_01,BC01,7,Lesion,Lytic,analysis_variable,,used in Section 2.1 (8 lytic vs 3 mixed)
+BC_01,BC01,8,Soft tissue extension,No,analysis_variable,,used as the STE grouping (Section 2.4)
+BC_01,BC01,9,patient.id,21,descriptive,,patient identifier
+BC_01,BC01,10,gender,Female,descriptive,,sex
+BC_01,BC01,11,tissue.origin,Left Tibia,descriptive,,bone site
+BC_01,BC01,12,Race,Black,descriptive,,race as deposited
+BC_01,BC01,13,"Neoadjuvant treatment  (drug name, window, dose)","Etoposide,carboplatin,atezolizumab",flagged,non-breast regimen: etoposide-platinum-atezolizumab,flagged: annotation error; drug field not used as a variable
+BC_01,BC01,14,Neoadjuvant treatment response,progression,flagged,response recorded for the flagged regimen,flagged: response field tied to the flagged regimen
+BC_01,BC01,15,"Adjuvant treatment (drug name, window, dose)","Lurbinecttedin, docetaxel",flagged,lurbinectedin (small-cell lung) with docetaxel,flagged: annotation error; drug field not used as a variable
+BC_01,BC01,16,"Metastatic treatment  (drug name, window, dose)",na,missing_at_source,,missing at source; not imputed
+BC_01,BC01,17,Metastatic  treatment response,na,missing_at_source,,missing at source; not imputed
+BC_01,BC01,18,Seq.ID,XZ56078-XZ56079,technical,,sequencing identifier
+BC_01,BC01,19,replicate,1,technical,,technical replicate
+BC_01,BC01,20,barcodes (CMO),303,technical,,library barcode
+BC_01,BC01,21,cell numbers after demultiplexing from cellranger,894,descriptive,,section size
+BC_01,BC01,22,Neoadjuvant treatment category,Chemotherapy + Immunotherapy,flagged,derived from the flagged neoadjuvant drug field,flagged: category inherits the flag
+BC_01,BC01,23,Neoadjuvant treatment subclass,Platinum agent + Topoisomerase II inhibitor + PD-L1 immune checkpoint inhibitor,flagged,derived from the flagged neoadjuvant drug field,flagged: category inherits the flag
+BC_01,BC01,24,Adjuvant treatment category,Chemotherapy,flagged,derived from the flagged adjuvant drug field,flagged: category inherits the flag
+BC_01,BC01,25,Adjuvant treatment subclass,Taxane / antimitotic agent + DNA-binding cytotoxic agent,flagged,derived from the flagged adjuvant drug field,flagged: category inherits the flag
+BC_04,BC04,1,MDACC patient ID,23,descriptive,,patient identifier
+BC_04,BC04,2,cancer.id,BC04,descriptive,,patient identifier
+BC_04,BC04,3,cancer,BC,descriptive,,disease group (BC = breast cancer)
+BC_04,BC04,4,cancer subtype,na,missing_at_source,,missing at source; not imputed
+BC_04,BC04,5,Resection,Reaming,descriptive,,surgical procedure
+BC_04,BC04,6,Anatomy,Metaphysis,descriptive,,bone site
+BC_04,BC04,7,Lesion,Lytic,analysis_variable,,used in Section 2.1 (8 lytic vs 3 mixed)
+BC_04,BC04,8,Soft tissue extension,No,analysis_variable,,used as the STE grouping (Section 2.4)
+BC_04,BC04,9,patient.id,23,descriptive,,patient identifier
+BC_04,BC04,10,gender,Female,descriptive,,sex
+BC_04,BC04,11,tissue.origin,Acetabulum (Pelvis),descriptive,,bone site
+BC_04,BC04,12,Race,na,missing_at_source,,missing at source; not imputed
+BC_04,BC04,13,"Neoadjuvant treatment  (drug name, window, dose)",na,missing_at_source,,missing at source; not imputed
+BC_04,BC04,14,Neoadjuvant treatment response,na,missing_at_source,,missing at source; not imputed
+BC_04,BC04,15,"Adjuvant treatment (drug name, window, dose)",Tarceva,flagged,non-breast regimen: erlotinib (Tarceva),flagged: annotation error; drug field not used as a variable
+BC_04,BC04,16,"Metastatic treatment  (drug name, window, dose)","Tarceva, tagrisso (TKI)",flagged,non-breast regimen: erlotinib plus osimertinib (Tagrisso),flagged: annotation error; drug field not used as a variable
+BC_04,BC04,17,Metastatic  treatment response,Progression,flagged,response recorded for the flagged regimen,flagged: response field tied to the flagged regimen
+BC_04,BC04,18,Seq.ID,XZ58773-XZ58774,technical,,sequencing identifier
+BC_04,BC04,19,replicate,1,technical,,technical replicate
+BC_04,BC04,20,barcodes (CMO),301,technical,,library barcode
+BC_04,BC04,21,cell numbers after demultiplexing from cellranger,2243,descriptive,,section size
+BC_04,BC04,22,Neoadjuvant treatment category,Not recorded,missing_at_source,,missing at source; not imputed
+BC_04,BC04,23,Neoadjuvant treatment subclass,Not recorded,missing_at_source,,missing at source; not imputed
+BC_04,BC04,24,Adjuvant treatment category,Targeted therapy,flagged,derived from the flagged adjuvant drug field,flagged: category inherits the flag
+BC_04,BC04,25,Adjuvant treatment subclass,EGFR tyrosine kinase inhibitor,flagged,derived from the flagged adjuvant drug field,flagged: category inherits the flag

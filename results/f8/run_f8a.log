@@ -1,0 +1,68 @@
+During startup - Warning messages:
+1: Setting LC_COLLATE=C.UTF-8 failed 
+2: Setting LC_CTYPE=C.UTF-8 failed 
+3: Setting LC_MONETARY=C.UTF-8 failed 
+4: Setting LC_TIME=C.UTF-8 failed 
+Warning message:
+package 'survival' was built under R version 4.4.3 
+expression table starts at header line 76 
+characteristics lines: 16 
+clinical fields: tissue, gender, age_at_diagnosis, event_death, follow_up_duration_years_, event_metastasis, subtype, t_stage, n_stage, m_stage, regional_relapse, adjuvant_chemotherapy, regimen_caf_vs_cmf_ 
+samples: 327 
+reading expression matrix (this takes a minute) ...
+probes x samples: 54627 x 327 
+already log-scale, max 15.88 
+probes mapped to a symbol: 22172 unique symbols
+  invasion_ecm   30/30 genes
+  emt            12/12 genes
+  osteomimicry    9/ 9 genes
+  proliferation  15/15 genes
+  hypoxia         9/ 9 genes
+  ifn_response    7/ 7 genes
+  basal_stem      7/ 7 genes
+
+series matrix field shift: 83/327 samples have subtype/t_stage transposed
+  -> t_stage, subtype, n_stage, m_stage, regional_relapse are EXCLUDED
+  -> adjustment is limited to age; stage-adjusted models are not reported 
+
+events: death 83 / 327 | metastasis 83 / 327 
+median follow-up (months): 97.2 
+adjustment covariates: age_at_diagnosis 
+
+F8-a  external validation in GSE20685 (n=327 primary breast cancers)
+======================================================================
+samples 327 | death events 83 | metastasis events 83 | median follow-up 97.2 months
+adjustment: age_at_diagnosis
+
+HR is per 1 SD of the program score. p_uni = univariate Cox; p_adj = adjusted.
+
+--- overall survival ---
+variable            n     ev     HR    p_uni  HRadj    p_adj   p_lr
+invasion_ecm      327     83   1.36   0.0132   1.37   0.0115 0.0109
+emt               327     83   1.20    0.121   1.20    0.117 0.0997
+osteomimicry      327     83   1.11    0.355   1.12    0.326  0.463
+proliferation     327     83   1.23   0.0639   1.22   0.0772  0.262
+hypoxia           327     83   1.46 3.65e-05   1.45 4.13e-05 0.00036
+ifn_response      327     83   0.92    0.432   0.91     0.39 0.0717
+basal_stem        327     83   0.90    0.365   0.89    0.287  0.235
+MMP14_expr        327     83   1.25   0.0416   1.25   0.0369  0.438
+
+--- distant-metastasis-free survival ---
+variable            n     ev     HR    p_uni  HRadj    p_adj   p_lr
+invasion_ecm      327     83   1.32   0.0261   1.33     0.02 0.0177
+emt               327     83   1.19    0.133   1.20    0.122 0.0537
+osteomimicry      327     83   1.07    0.535   1.09    0.463  0.762
+proliferation     327     83   1.17    0.145   1.15    0.199  0.595
+hypoxia           327     83   1.47 2.16e-05   1.46 2.71e-05 0.00183
+ifn_response      327     83   0.93     0.51   0.92    0.428  0.115
+basal_stem        327     83   1.04    0.749   1.00    0.968  0.804
+MMP14_expr        327     83   1.24   0.0518   1.25   0.0402   0.29
+
+Reading rules agreed before looking at the numbers:
+  * If invasion_ecm is significant only univariately and collapses after
+    adjusting for stage, it is a stage/proliferation proxy, not an
+    independent invasion signal. That is the outcome that kills the story.
+  * If MMP14 alone points the WRONG way (HR<1), the target nomination is in
+    trouble and must be re-argued, exactly as happened to RAC2 before.
+  * event_metastasis is ANY distant metastasis, not bone. Passing here is
+    necessary, not sufficient, for the bone-metastasis claim. 

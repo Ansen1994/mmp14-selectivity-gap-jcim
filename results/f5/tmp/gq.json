@@ -1,0 +1,1 @@
+{"query":"{ entries(entry_ids: [\"1GKC\",\"1ITV\",\"1L6J\"]) { rcsb_id rcsb_entry_info { nonpolymer_entity_count nonpolymer_bound_components } } }"}

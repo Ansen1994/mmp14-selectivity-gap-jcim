@@ -1,0 +1,5 @@
+"endpoint","adjustment","LRT_p","HR_inv","lo","hi","p_inv"
+"os_event","age",0.0045,1.422,1.105,1.828,0.00615
+"os_event","age + stage",0.0109,1.376,1.068,1.773,0.0135
+"mfs_event","age",0.0106,1.37,1.068,1.757,0.0133
+"mfs_event","age + stage",0.0208,1.327,1.037,1.698,0.0243

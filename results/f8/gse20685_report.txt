@@ -1,0 +1,37 @@
+F8-a  external validation in GSE20685 (n=327 primary breast cancers)
+======================================================================
+samples 327 | death events 83 | metastasis events 83 | median follow-up 97.2 months
+adjustment: age_at_diagnosis
+
+HR is per 1 SD of the program score. p_uni = univariate Cox; p_adj = adjusted.
+
+--- overall survival ---
+variable            n     ev     HR    p_uni  HRadj    p_adj   p_lr
+invasion_ecm      327     83   1.36   0.0132   1.37   0.0115 0.0109
+emt               327     83   1.20    0.121   1.20    0.117 0.0997
+osteomimicry      327     83   1.11    0.355   1.12    0.326  0.463
+proliferation     327     83   1.23   0.0639   1.22   0.0772  0.262
+hypoxia           327     83   1.46 3.65e-05   1.45 4.13e-05 0.00036
+ifn_response      327     83   0.92    0.432   0.91     0.39 0.0717
+basal_stem        327     83   0.90    0.365   0.89    0.287  0.235
+MMP14_expr        327     83   1.25   0.0416   1.25   0.0369  0.438
+
+--- distant-metastasis-free survival ---
+variable            n     ev     HR    p_uni  HRadj    p_adj   p_lr
+invasion_ecm      327     83   1.32   0.0261   1.33     0.02 0.0177
+emt               327     83   1.19    0.133   1.20    0.122 0.0537
+osteomimicry      327     83   1.07    0.535   1.09    0.463  0.762
+proliferation     327     83   1.17    0.145   1.15    0.199  0.595
+hypoxia           327     83   1.47 2.16e-05   1.46 2.71e-05 0.00183
+ifn_response      327     83   0.93     0.51   0.92    0.428  0.115
+basal_stem        327     83   1.04    0.749   1.00    0.968  0.804
+MMP14_expr        327     83   1.24   0.0518   1.25   0.0402   0.29
+
+Reading rules agreed before looking at the numbers:
+  * If invasion_ecm is significant only univariately and collapses after
+    adjusting for stage, it is a stage/proliferation proxy, not an
+    independent invasion signal. That is the outcome that kills the story.
+  * If MMP14 alone points the WRONG way (HR<1), the target nomination is in
+    trouble and must be re-argued, exactly as happened to RAC2 before.
+  * event_metastasis is ANY distant metastasis, not bone. Passing here is
+    necessary, not sufficient, for the bone-metastasis claim.
